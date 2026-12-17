@@ -51,8 +51,8 @@ const DYNASTY_DATA = [
           href: "nhan-vat/phung-hung.html",
           crown: "👑", title: "Bố Cái Đại Vương",
           name: "Phùng Hưng", realName: "Phùng Hưng",
-          years: "📅 ~791 – 802 SCN",
-          note: "Thủ lĩnh Đường Lâm. Chiếm lại Tống Bình, cai trị tự trị trước khi nhà Đường phục hồi."
+          years: "📅 791 SCN",
+          note: "Thủ lĩnh Đường Lâm. Chiếm phủ trị năm 791, mất sau đó không lâu."
         },
         officials: []
       },
