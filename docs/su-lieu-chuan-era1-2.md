@@ -71,3 +71,5 @@ Tất cả nằm dưới `https://vi.wikisource.org/wiki/Đại_Việt_sử_ký_
 - `Triều_Thục/An_dương_Vương` (Giáp Thìn 257 TCN, Ba Thục, Âu Lạc, Cổ Loa, nỏ thần, Trọng Thủy)
 
 Nguồn thứ cấp: en.wikipedia.org mục An_Dương_Vương và Âu_Lạc; vnexpress.net/bi-mat-ve-no-than-lien-chau-2414166.html; lsvn.vn (bài Zing 05/01/2021 về Hùng Vương trong sử Việt).
+
+> 2026-12-17: trang An Dương Vương bỏ hai khối "Nguồn mâu thuẫn" (xuất thân; mốc năm) theo khuôn nhân vật mới. Một chi tiết trước đây chỉ nằm trên trang, giữ lại ở đây: về chuyện chống Tần, sách Trung Quốc chép người Việt giết tướng Tần là Đồ Thư mà không nêu tên An Dương Vương; gắn ông với kháng chiến chống Tần (~218–208 TCN) là cách hiểu hiện đại, chưa đối chiếu trực tiếp.
