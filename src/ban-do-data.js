@@ -183,7 +183,7 @@ const PATTERNS_CONFIG = [
     id: "pt1",
     label: "Pattern 1",
     title: "Thiên thời + Nhân hòa",
-    desc: "Tại sao các cuộc khởi nghĩa Bắc thuộc chỉ thắng tạm thời, còn Ngô Quyền thắng vĩnh viễn nhờ kết hợp triều đại suy thoái với xây dựng triều đình tự lập.",
+    desc: "Một nghìn năm Bắc thuộc không phải một đêm dài cả xứ nằm im chờ sáng. Từ Hai Bà Trưng, Bà Triệu, Lý Bí, Mai Thúc Loan, Phùng Hưng đến họ Khúc và Dương Đình Nghệ, người ta đứng dậy, bị xô ngã, rồi lại đứng dậy. Không lần nào mất trắng, vì mỗi lần đều gửi lại cho người sau một thứ gì đó: một tấm gương, một cái tên nước, một nếp làm việc. Đến Ngô Quyền năm 938 thì cái vòng ấy mới đứt.",
     span: 1  // CSS grid span (1 = normal, 2 = full width)
   },
   {
@@ -292,9 +292,11 @@ const DATABASE = {
     ],
     figures: [
       { name: "Hai Bà Trưng",    url: "nhan-vat/hai-ba-trung.html",    role: "king" },
+      { name: "Sĩ Nhiếp",        url: "nhan-vat/si-nhiep.html",        role: "official" },
       { name: "Bà Triệu",         url: "nhan-vat/ba-trieu.html",         role: "king" },
       { name: "Lý Nam Đế",        url: "nhan-vat/ly-bi.html",            role: "king" },
       { name: "Triệu Quang Phục", url: "nhan-vat/trieu-quang-phuc.html", role: "king" },
+      { name: "Mai Thúc Loan",   url: "nhan-vat/mai-thuc-loan.html",   role: "king" },
       { name: "Phùng Hưng",      url: "nhan-vat/phung-hung.html",      role: "king" },
       { name: "Khúc Thừa Dụ",   url: "nhan-vat/khuc-thua-du.html",    role: "king" },
       { name: "Dương Đình Nghệ", url: "nhan-vat/duong-dinh-nghe.html", role: "king" }
