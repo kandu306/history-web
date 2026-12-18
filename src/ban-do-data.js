@@ -291,11 +291,13 @@ const DATABASE = {
       { name: "Bài 3: 1000 Năm Bắc Thuộc", url: "bai-hoc/1000-nam-bac-thuoc.html" }
     ],
     figures: [
+      { name: "Lữ Gia",           url: "nhan-vat/lu-gia.html",           role: "official" },
       { name: "Hai Bà Trưng",    url: "nhan-vat/hai-ba-trung.html",    role: "king" },
       { name: "Sĩ Nhiếp",        url: "nhan-vat/si-nhiep.html",        role: "official" },
       { name: "Bà Triệu",         url: "nhan-vat/ba-trieu.html",         role: "king" },
       { name: "Lý Nam Đế",        url: "nhan-vat/ly-bi.html",            role: "king" },
       { name: "Triệu Quang Phục", url: "nhan-vat/trieu-quang-phuc.html", role: "king" },
+      { name: "Lý Phật Tử",       url: "nhan-vat/ly-phat-tu.html",       role: "king" },
       { name: "Mai Thúc Loan",   url: "nhan-vat/mai-thuc-loan.html",   role: "king" },
       { name: "Phùng Hưng",      url: "nhan-vat/phung-hung.html",      role: "king" },
       { name: "Khúc Thừa Dụ",   url: "nhan-vat/khuc-thua-du.html",    role: "king" },
