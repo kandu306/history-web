@@ -1,14 +1,34 @@
 /* ==========================================================================
-   DỰ ÁN LỊCH SỬ VIỆT NAM — PHONG CÁCH HỆ THỐNG DÙNG CHUNG (SHARED CSS)
+   DỰ ÁN LỊCH SỬ VIỆT NAM — HỆ THỐNG THIẾT KẾ "TẠP CHÍ THƯ TỊCH CHÀM MỰC"
+   Art Direction: Giấy trắng tinh sạch · Chàm mực #16243E · Son đỏ trầm #9E2A2B
    ========================================================================== */
+
+:root {
+  --paper: #ffffff;
+  --paper-subtle: #f8fafc;
+  --surface: #ffffff;
+  --ink: #101828;
+  --ink-secondary: #475467;
+  --ink-muted: #667085;
+  --indigo: #16243e;
+  --indigo-soft: #f0f4fa;
+  --indigo-border: #d5e0f0;
+  --cinnabar: #9e2a2b;
+  --cinnabar-dark: #7a1e1f;
+  --cinnabar-soft: #fdf2f2;
+  --bronze: #8a682c;
+  --rule: #e4e7ec;
+  --rule-strong: #d0d5dd;
+}
 
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  background-color: #faf9f7;
-  color: #1c1917;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-feature-settings: "kern" 1, "liga" 1;
 }
 
 /* ── Thanh tiến trình đọc (Reading Progress Bar) ── */
@@ -16,18 +36,195 @@ body {
   position: fixed;
   top: 0;
   left: 0;
-  height: 3px;
-  background: linear-gradient(90deg, #9b1c1c, #b45309);
+  height: 2px;
+  background: linear-gradient(90deg, var(--indigo), var(--cinnabar));
   transition: width 0.1s linear;
   z-index: 200;
   width: 0%;
 }
 
-/* ── Họa tiết phân cách (Ornament Divider) ── */
+/* ── Dấu ấn triện nhận diện (Brand Seal) ── */
+.brand-seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  background: var(--cinnabar);
+  color: #ffffff;
+  font-family: 'Noto Serif', Georgia, serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+}
+
+/* ── Thanh điều hướng ── */
+.site-nav {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--rule);
+}
+
+/* ── Chuyển động mở màn duy nhất (Intentional Motion) ── */
+@keyframes heroEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.hero-enter {
+  animation: heroEnter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Giữ tương thích với các trang con */
+.fade-in,
+.fade-section {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.fade-in.visible,
+.fade-section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-enter, .fade-in, .fade-section {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* ── Thanh cuộn tinh gọn ── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--paper-subtle);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--rule-strong);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--indigo);
+}
+
+/* ==========================================================================
+   TRANG CHỦ — TẠP CHÍ CHÀM MỰC (2-Column Editorial Grid + Era Tabs)
+   ========================================================================== */
+
+.era-tab {
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  background: #f2f4f7;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.era-tab:hover {
+  color: var(--indigo);
+  background: var(--rule);
+}
+.era-tab.active {
+  background: var(--indigo);
+  color: #ffffff;
+}
+
+.era-mag-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  scroll-margin-top: 5rem;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.era-mag-card:hover {
+  border-color: var(--indigo);
+  box-shadow: 0 12px 28px -12px rgba(22, 36, 62, 0.12);
+}
+.era-mag-card.hidden {
+  display: none !important;
+}
+
+.era-mag-card .era-header-slot > div {
+  margin-bottom: 0 !important;
+}
+.era-mag-card .era-header-slot .font-serif {
+  font-size: 1.35rem !important;
+  line-height: 1.28 !important;
+  color: var(--indigo) !important;
+  margin-top: 0.2rem;
+}
+
+.era-mag-lesson {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--indigo);
+  background: var(--indigo-soft);
+  border: 1px solid var(--indigo-border);
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.era-mag-lesson:hover {
+  background: var(--indigo);
+  color: #ffffff;
+  border-color: var(--indigo);
+}
+
+.era-mag-char {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+  background: #ffffff;
+  border: 1px solid var(--rule);
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.era-mag-char:hover {
+  color: var(--cinnabar);
+  border-color: var(--cinnabar);
+  background: var(--cinnabar-soft);
+}
+
+.era-mag-lesson.hidden,
+.era-mag-char.hidden {
+  display: none !important;
+}
+
+/* ==========================================================================
+   CÁC CLASS DÙNG CHUNG CHO TRANG CON (giữ tương thích 100%)
+   ========================================================================== */
+
 .ornament-divider {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 1.25rem;
   margin: 3rem 0;
 }
 .ornament-divider::before,
@@ -35,181 +232,106 @@ body {
   content: '';
   flex: 1;
   height: 1px;
-  background: #e7e5e4;
+  background: var(--rule);
 }
 .ornament-divider span {
-  color: #9b1c1c;
-  font-size: 1.1rem;
+  color: var(--cinnabar);
+  font-size: 0.9rem;
   line-height: 1;
+  opacity: 0.75;
 }
 
-/* ── Hiệu ứng cuộn xuất hiện (Scroll Fade-In) ── */
-.fade-in,
-.fade-section {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.55s ease, transform 0.55s ease;
-}
-.fade-in.visible,
-.fade-section.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* ── Tùy chỉnh thanh cuộn trình duyệt (Custom Scrollbar) ── */
-::-webkit-scrollbar {
-  width: 6px;
-}
-::-webkit-scrollbar-track {
-  background: #f5f4f1;
-}
-::-webkit-scrollbar-thumb {
-  background: #d6d3d1;
-  border-radius: 3px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #9b1c1c;
-}
-
-/* ── Hiệu ứng thẻ (Card Hover System) ── */
 .card-hover,
 .card {
-  transition: all 0.25s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
-.card-hover:hover,
-.card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.10);
+.card-hover:hover {
+  border-color: rgba(22, 36, 62, 0.35);
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.06);
 }
 .card {
-  background: #ffffff;
-  border: 1px solid #e7e5e4;
-  border-radius: 16px;
-  box-shadow: 0 2px 12px rgba(28, 25, 23, 0.05);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.04);
 }
-.card:hover {
-  box-shadow: 0 6px 24px rgba(28, 25, 23, 0.09);
-  transform: translateY(-1px);
-}
-
-/* ── Xếp hạng sao (Star Rating System) ── */
-.rating-bar {
-  display: flex;
-  align-items: center;
-  gap: 3px;
-}
-.rating-stars {
-  color: #f59e0b;
-  letter-spacing: -1px;
-}
-.rating-filled {
-  color: #9b1c1c;
-  font-size: 1.1rem;
-  line-height: 1;
-}
-.rating-empty {
-  color: #e7e5e4;
-  font-size: 1.1rem;
-  line-height: 1;
-  letter-spacing: -1px;
-}
-
-/* ── Liên kết trong bài viết (Article Link) ── */
+.rating-bar { display: flex; align-items: center; gap: 3px; }
+.rating-stars { color: var(--bronze); letter-spacing: -1px; }
+.rating-filled { color: var(--cinnabar); font-size: 1.1rem; line-height: 1; }
+.rating-empty { color: var(--rule); font-size: 1.1rem; line-height: 1; letter-spacing: -1px; }
 .article-link {
-  color: #9b1c1c;
+  color: var(--cinnabar);
   text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s;
+  border-bottom: 1px solid rgba(158, 42, 43, 0.28);
+  transition: border-color 0.2s ease, color 0.2s ease;
 }
 .article-link:hover {
-  border-color: #9b1c1c;
+  color: var(--cinnabar-dark);
+  border-color: var(--cinnabar);
 }
-
-/* ── Khối trích dẫn (Blockquotes) ── */
-blockquote p {
-  font-style: italic;
-}
+blockquote p { font-style: italic; }
 .quote-block {
-  border-left: 4px solid #9b1c1c;
-  background: linear-gradient(135deg, #fef2f2 0%, #fff 100%);
+  border-left: 3px solid var(--cinnabar);
+  background: var(--paper-subtle);
+  border-top: 1px solid var(--rule);
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
   padding: 1.25rem 1.5rem;
-  border-radius: 0 12px 12px 0;
+  border-radius: 0 10px 10px 0;
   margin: 1.5rem 0;
 }
-
-/* ── Danh sách có dấu tròn tùy chỉnh (Custom Bullets) ── */
-.custom-bullet {
-  list-style: none;
-  padding: 0;
-}
-.custom-bullet li {
-  display: flex;
-  gap: 0.75rem;
-  align-items: flex-start;
-  padding: 0.4rem 0;
-}
+.custom-bullet { list-style: none; padding: 0; }
+.custom-bullet li { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.4rem 0; }
 .custom-bullet li::before {
   content: '';
   display: inline-block;
   width: 6px;
   height: 6px;
-  background: #9b1c1c;
+  background: var(--cinnabar);
   border-radius: 50%;
   margin-top: 0.55rem;
   flex-shrink: 0;
 }
-
-/* ── Nhãn & Huy hiệu (Tags & Badges) ── */
 .tag {
   display: inline-flex;
   align-items: center;
   padding: 0.2rem 0.65rem;
-  border-radius: 9999px;
-  font-size: 0.7rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
 }
 .pill {
   display: inline-block;
-  padding: 0.2rem 0.75rem;
-  border-radius: 9999px;
-  font-size: 0.72rem;
+  padding: 0.2rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
 }
-.period-badge {
-  font-size: 0.65rem;
-  letter-spacing: 0.12em;
-}
+.period-badge { font-size: 0.72rem; letter-spacing: 0.02em; }
 .timeline-dot {
   width: 11px;
   height: 11px;
-  background: #9b1c1c;
-  border: 2px solid #fef2f2;
+  background: var(--cinnabar);
+  border: 2px solid var(--cinnabar-soft);
   border-radius: 50%;
   flex-shrink: 0;
 }
-
-/* ── Tiêu đề bài học (Lesson Headings) ── */
 h2.section-title {
   font-family: 'Noto Serif', Georgia, serif;
-  font-size: 1.6rem;
+  font-size: 1.65rem;
   font-weight: 700;
-  color: #1c1917;
+  color: var(--indigo);
   margin-top: 2rem;
   margin-bottom: 1rem;
-  line-height: 1.4;
+  line-height: 1.35;
 }
 h3.sub-title {
   font-family: 'Noto Serif', Georgia, serif;
-  font-size: 1.1rem;
+  font-size: 1.125rem;
   font-weight: 700;
-  color: #1c1917;
+  color: var(--ink);
   margin-bottom: 0.6rem;
 }
-
-/* ── Trang trí tiêu điểm (Hero Ornaments) ── */
 .hero-ornament {
   position: absolute;
   top: -40px;
@@ -219,198 +341,282 @@ h3.sub-title {
   opacity: 0.04;
   pointer-events: none;
 }
-@media (max-width: 640px) {
-  .hero-ornament {
-    display: none;
-  }
-}
-
-/* ── Sơ đồ Nhân quả (Fatal Chain - Đinh Bộ Lĩnh) ── */
-.fatal-chain {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem;
-}
+@media (max-width: 640px) { .hero-ornament { display: none; } }
+.fatal-chain { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
 .chain-node {
-  background: #292524;
-  border: 1px solid #44403c;
+  background: #1d2939;
+  border: 1px solid #344054;
   padding: 0.35rem 0.85rem;
   font-size: 0.82rem;
-  color: #d6d3d1;
+  color: #e4e7ec;
   border-radius: 4px;
   line-height: 1.4;
 }
 .chain-node.red {
-  background: #450a0a;
-  border-color: #9b1c1c;
-  color: #fca5a5;
+  background: #421111;
+  border-color: var(--cinnabar);
+  color: #f8b4b4;
   font-weight: 600;
 }
-.chain-arrow {
-  color: #9b1c1c;
-  font-weight: 700;
-  font-size: 0.9rem;
-}
+.chain-arrow { color: var(--cinnabar); font-weight: 700; font-size: 0.9rem; }
 @media (max-width: 640px) {
-  .fatal-chain {
-    flex-direction: column;
-    align-items: flex-start;
-  }
+  .fatal-chain { flex-direction: column; align-items: flex-start; }
 }
-
-/* ── Thiết kế tối giản và gọn gàng cho Thẻ (Compact Premium Cards) ── */
-/* Thu hẹp khoảng đệm p-6 (24px) mặc định xuống kích thước tinh tế hơn */
-a.card-hover > div.p-6,
-a.card-hover > div[class*="p-6"] {
-  padding: 1.15rem 1.25rem 1.15rem 1.25rem !important;
-}
-
-/* Thu mảnh dải màu trang trí phía trên đầu thẻ (h-2 = 8px) xuống còn 4px */
-a.card-hover > div.h-2,
-a.card-hover > div[class*="h-2"] {
-  height: 4px !important;
-}
-
-/* Giảm kích thước tiêu đề từ text-xl (20px) xuống 1.1rem (17.6px) giúp tăng mật độ thông tin */
-a.card-hover h3.font-serif {
-  font-size: 1.1rem !important;
-  line-height: 1.4 !important;
-  margin-bottom: 0.25rem !important;
-}
-
-/* Thu nhỏ mô tả/hook in nghiêng và giảm khoảng cách lề dưới */
-a.card-hover p.text-sm.italic {
-  font-size: 0.8rem !important;
-  line-height: 1.5 !important;
-  margin-bottom: 0.6rem !important;
-}
-
-/* Thu nhỏ kích cỡ của các huy hiệu/nhãn (pills/tags) bên trong thẻ */
-a.card-hover .pill,
-a.card-hover .tag {
-  font-size: 0.65rem !important;
-  padding: 0.15rem 0.5rem !important;
-}
-
-/* Giảm lề dưới của khu vực nhóm huy hiệu và khu vực đánh giá sao */
-a.card-hover div.mb-4,
-a.card-hover div.flex-wrap {
-  margin-bottom: 0.6rem !important;
-}
-
-/* Thêm đường kẻ chia mảnh tinh tế (border-t) ở chân thẻ trước nút hành động */
+a.card-hover > div.p-6, a.card-hover > div[class*="p-6"] { padding: 1.15rem 1.25rem !important; }
+a.card-hover > div.h-2, a.card-hover > div[class*="h-2"] { height: 3px !important; }
+a.card-hover h3.font-serif { font-size: 1.1rem !important; line-height: 1.4 !important; margin-bottom: 0.25rem !important; }
+a.card-hover p.text-sm.italic { font-size: 0.82rem !important; line-height: 1.55 !important; margin-bottom: 0.6rem !important; }
+a.card-hover .pill, a.card-hover .tag { font-size: 0.7rem !important; padding: 0.15rem 0.5rem !important; }
+a.card-hover div.mb-4, a.card-hover div.flex-wrap { margin-bottom: 0.6rem !important; }
 a.card-hover div.flex.items-center.justify-between:last-child {
-  border-top: 1px solid #f5f4f1;
+  border-top: 1px solid var(--paper-subtle);
   padding-top: 0.65rem;
   margin-top: 0.35rem;
 }
-
-/* ==========================================================================
-   TIMELINE TRIỀU ĐẠI — Era Chips & Tool Buttons
-   ========================================================================== */
-
-/* Chip bài học — màu trung tính */
-.era-chip-lesson {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 4px 12px;
-  border-radius: 9999px;
-  font-size: 0.72rem;
-  font-weight: 500;
-  color: #57534e;
-  background: #f5f4f1;
-  border: 1px solid #e7e5e4;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: background 0.15s, color 0.15s, border-color 0.15s;
-}
-.era-chip-lesson:hover {
-  background: #fef2f2;
-  color: #9b1c1c;
-  border-color: rgba(155,28,28,0.3);
-}
-
-/* Chip bài học — era đang học (màu đỏ nhẹ) */
-.era-chip-lesson-active {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 4px 12px;
-  border-radius: 9999px;
-  font-size: 0.72rem;
-  font-weight: 500;
-  color: #9b1c1c;
-  background: #fef2f2;
-  border: 1px solid rgba(155,28,28,0.2);
-  text-decoration: none;
-  white-space: nowrap;
-  transition: background 0.15s, color 0.15s;
-}
-.era-chip-lesson-active:hover {
-  background: #9b1c1c;
-  color: #fff;
-  border-color: #9b1c1c;
-}
-
-/* Chip nhân vật */
-.era-chip-char {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 4px 12px;
-  border-radius: 9999px;
-  font-size: 0.72rem;
-  font-weight: 500;
-  color: #44403c;
-  background: #ffffff;
-  border: 1px solid #e7e5e4;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: background 0.15s, color 0.15s, border-color 0.15s;
-}
-.era-chip-char:hover {
-  background: #fef2f2;
-  color: #9b1c1c;
-  border-color: rgba(155,28,28,0.35);
-}
-
-/* Chip sắp ra mắt (mờ, không click được) */
-.era-chip-upcoming {
-  display: inline-flex;
-  align-items: center;
-  padding: 4px 12px;
-  border-radius: 9999px;
-  font-size: 0.72rem;
-  color: #a8a29e;
-  background: #f5f4f1;
-  border: 1px solid #e7e5e4;
-  white-space: nowrap;
-  cursor: default;
-}
-
-/* Nút công cụ (Bản đồ / Vua-Quan) */
-.era-tool-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 16px;
-  border-radius: 8px;
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: #faf9f7;
-  background: #1c1917;
-  text-decoration: none;
-  transition: background 0.2s, transform 0.15s;
-  white-space: nowrap;
-}
-.era-tool-btn:hover {
-  background: #9b1c1c;
-  transform: translateY(-1px);
-}
-
-/* Ping animation cho active dot */
 @keyframes ping {
   75%, 100% { transform: scale(1.8); opacity: 0; }
+}
+
+/* ==========================================================================
+   TRANG BÀI HỌC & NHÂN VẬT (.page-article) — ĐỒNG BỘ TẠP CHÍ CHÀM MỰC
+   Áp dụng tự động cho toàn bộ 295 trang con (bai-hoc, nhan-vat, su-kien)
+   ========================================================================== */
+
+body.page-article {
+  background-color: #f4f6f9;
+  color: #101828;
+}
+
+/* ── Hướng A: Tờ đặc san trắng trên nền xám dịu + Mục lục nổi bên trái ── */
+body.page-article main {
+  max-width: 1080px;
+  margin: 1.75rem auto 2.5rem;
+  background-color: #ffffff;
+  border: 1px solid #e4e7ec;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px -12px rgba(22, 36, 62, 0.08);
+}
+body.page-article main > header {
+  max-width: 100% !important;
+  padding: 2.5rem 2.75rem 2rem !important;
+}
+.article-editorial-shell {
+  max-width: 100%;
+  margin: 0;
+  padding: 0 2.75rem 2.5rem;
+  display: grid;
+  grid-template-columns: 205px minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+.article-toc {
+  position: sticky;
+  top: 5.25rem;
+  border-left: 1px solid #e4e7ec;
+  padding-left: 0.9rem;
+  padding-top: 0.25rem;
+  max-height: calc(100vh - 6.5rem);
+  overflow-y: auto;
+}
+.article-toc-title {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #16243e;
+  margin-bottom: 0.65rem;
+}
+.article-toc-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.article-toc-link {
+  display: block;
+  padding: 0.35rem 0.5rem;
+  margin-left: -0.9rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid transparent;
+  font-size: 0.81rem;
+  line-height: 1.4;
+  color: #667085;
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.article-toc-link:hover {
+  color: #16243e;
+}
+.article-toc-link.is-active {
+  color: #9e2a2b;
+  font-weight: 600;
+  border-left-color: #9e2a2b;
+}
+.article-content-col {
+  min-width: 0;
+  max-width: 74ch;
+}
+.article-content-col > section {
+  max-width: 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  padding-top: 1.75rem !important;
+  padding-bottom: 1.75rem !important;
+  scroll-margin-top: 5.25rem;
+}
+.article-content-col > hr {
+  max-width: 100% !important;
+}
+/* Bỏ các hộp đóng khung dày đặc để chữ thở thoáng trên tờ bài trắng */
+.article-content-col > section > div.rounded-xl.border.bg-\[\#faf9f7\] {
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+}
+@media (max-width: 900px) {
+  body.page-article main {
+    margin: 0;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+    box-shadow: none;
+  }
+  body.page-article main > header {
+    padding: 2rem 1.25rem 1.5rem !important;
+  }
+  .article-editorial-shell {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 0 1.25rem 2rem;
+  }
+  .article-toc {
+    display: none;
+  }
+  .article-content-col {
+    max-width: 100%;
+  }
+}
+
+/* Bỏ họa tiết lục giác mờ cũ */
+body.page-article .hero-ornament {
+  display: none !important;
+}
+
+/* Tiêu đề chính & đề mục chuyển sang Chàm Mực #16243E sắc nét */
+body.page-article main h1,
+body.page-article main h2,
+body.page-article main h3 {
+  color: #16243e !important;
+  letter-spacing: -0.015em;
+}
+body.page-article main h1 span,
+body.page-article main h1 em {
+  color: #9e2a2b !important;
+}
+
+/* Nhãn mở đầu section (01 — ..., 02 — ...) tinh gọn, bớt ALL CAPS gắt */
+body.page-article main section > div.uppercase:first-child {
+  color: #9e2a2b !important;
+  letter-spacing: 0.08em !important;
+  font-size: 0.72rem !important;
+}
+
+/* Văn bản nội dung êm mắt, tương phản cao chuẩn đọc dài */
+body.page-article main .text-\[\#57534e\] {
+  color: #344054 !important;
+}
+body.page-article main .text-\[\#78716c\],
+body.page-article main .text-\[\#a8a29e\] {
+  color: #667085 !important;
+}
+body.page-article main .text-\[\#1c1917\] {
+  color: #16243e !important;
+}
+body.page-article main .text-\[\#9b1c1c\] {
+  color: #9e2a2b !important;
+}
+
+/* Các khối nội dung nền kem cũ -> nền giấy lạnh #f8fafc viền #e4e7ec */
+body.page-article main .bg-\[\#faf9f7\] {
+  background-color: #f8fafc !important;
+}
+body.page-article main .border-\[\#e7e5e4\],
+body.page-article main .rule-thin {
+  border-color: #e4e7ec !important;
+}
+
+/* Khối Tóm tắt / Chân dung lịch sử / Trích dẫn kết bài (nền tối cũ -> Chàm Mực #16243E) */
+body.page-article main .bg-\[\#1c1917\] {
+  background: linear-gradient(145deg, #16243e 0%, #1d3052 100%) !important;
+  color: #f8fafc !important;
+  border: 1px solid rgba(212, 180, 117, 0.25) !important;
+  box-shadow: 0 12px 30px -14px rgba(22, 36, 62, 0.35);
+}
+body.page-article main .bg-\[\#1c1917\] .text-\[\#fca5a5\] {
+  color: #fde68a !important;
+}
+body.page-article main .bg-\[\#1c1917\] .text-\[\#a8a29e\],
+body.page-article main .bg-\[\#1c1917\] .text-\[\#d6d3d1\] {
+  color: #cbd5e1 !important;
+}
+body.page-article main .bg-\[\#1c1917\] h2,
+body.page-article main .bg-\[\#1c1917\] h3 {
+  color: #ffffff !important;
+}
+
+/* Khối trích dẫn .quote-box */
+body.page-article main .quote-box {
+  border-left: 3px solid #9e2a2b !important;
+  background-color: #ffffff !important;
+  border-top: 1px solid #e4e7ec;
+  border-right: 1px solid #e4e7ec;
+  border-bottom: 1px solid #e4e7ec;
+}
+
+/* Hộp tương tác <details> ("Hỏi mình") */
+body.page-article main details {
+  background-color: #ffffff !important;
+  border: 1px solid #d5e0f0 !important;
+  border-left: 3px solid #16243e !important;
+  border-radius: 0.65rem !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+body.page-article main details:hover {
+  background-color: #f0f4fa !important;
+}
+body.page-article main details summary {
+  color: #16243e !important;
+}
+
+/* Nút liên kết "Đọc tiếp" / "Xem thêm" ở cuối bài */
+body.page-article main section:last-of-type a {
+  background-color: #f8fafc !important;
+  border-color: #d0d5dd !important;
+  color: #16243e !important;
+  border-radius: 8px !important;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+body.page-article main section:last-of-type a:hover {
+  background-color: #16243e !important;
+  border-color: #16243e !important;
+  color: #ffffff !important;
+}
+
+/* Badge số thứ tự & nhãn phân loại */
+body.page-article main .bg-\[\#fef2f2\] {
+  background-color: #f0f4fa !important;
+  color: #16243e !important;
+  border-color: #d5e0f0 !important;
+}
+body.page-article main .tag-su-kien {
+  background: #f0f4fa !important;
+  color: #16243e !important;
+  border: 1px solid #d5e0f0;
+}
+body.page-article main .tag-truyen-thuyet {
+  background: #fffbeb !important;
+  color: #8a682c !important;
+  border: 1px dashed #c49a45 !important;
+}
+body.page-article main .tag-han-che {
+  background: #fdf2f2 !important;
+  color: #9e2a2b !important;
 }

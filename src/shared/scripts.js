@@ -84,4 +84,89 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
+
+  // ── 4. Bố cục Đặc san Hướng A: Tự động tạo Mục lục nổi (Sticky TOC) + ScrollSpy cho trang Bài học & Nhân vật ──
+  if (document.body.classList.contains('page-article')) {
+    const main = document.querySelector('main');
+    if (main) {
+      const sections = Array.from(main.querySelectorAll(':scope > section'));
+      if (sections.length >= 2) {
+        const shell = document.createElement('div');
+        shell.className = 'article-editorial-shell';
+
+        const toc = document.createElement('aside');
+        toc.className = 'article-toc';
+        toc.setAttribute('aria-label', 'Mục lục bài viết');
+
+        const tocHeading = document.createElement('div');
+        tocHeading.className = 'article-toc-title';
+        tocHeading.textContent = 'Trong bài này';
+        toc.appendChild(tocHeading);
+
+        const tocNav = document.createElement('nav');
+        tocNav.className = 'article-toc-nav';
+
+        const contentCol = document.createElement('div');
+        contentCol.className = 'article-content-col';
+
+        const tocLinks = [];
+        const trackedSections = [];
+
+        // Move everything after <header> into contentCol
+        const header = main.querySelector(':scope > header');
+        const nodesToMove = [];
+        let node = header ? header.nextSibling : main.firstChild;
+        while (node) {
+          nodesToMove.push(node);
+          node = node.nextSibling;
+        }
+        nodesToMove.forEach(n => contentCol.appendChild(n));
+
+        sections.forEach((sec, idx) => {
+          if (!sec.id) sec.id = `muc-${idx + 1}`;
+          const eyebrow = sec.querySelector(':scope > div.uppercase, :scope > div.text-xs');
+          const h2 = sec.querySelector('h2');
+          let label = '';
+          if (eyebrow && eyebrow.textContent.trim().length > 0 && eyebrow.textContent.trim().length < 48) {
+            label = eyebrow.textContent.trim().replace(/\s*—\s*/g, ' · ');
+          } else if (h2) {
+            label = h2.textContent.trim();
+          }
+          if (!label) return;
+
+          const a = document.createElement('a');
+          a.href = `#${sec.id}`;
+          a.className = 'article-toc-link' + (tocLinks.length === 0 ? ' is-active' : '');
+          a.textContent = label;
+          a.dataset.tocTarget = sec.id;
+          tocNav.appendChild(a);
+          tocLinks.push(a);
+          trackedSections.push(sec);
+        });
+
+        if (tocLinks.length >= 2) {
+          toc.appendChild(tocNav);
+          shell.appendChild(toc);
+          shell.appendChild(contentCol);
+          main.appendChild(shell);
+
+          // ScrollSpy tô đậm mục đang đọc
+          if ('IntersectionObserver' in window) {
+            const setActive = (id) => {
+              tocLinks.forEach(link => {
+                link.classList.toggle('is-active', link.dataset.tocTarget === id);
+              });
+            };
+            const spy = new IntersectionObserver((entries) => {
+              const visible = entries
+                .filter(e => e.isIntersecting)
+                .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+              if (visible.length) setActive(visible[0].target.id);
+            }, { rootMargin: '-96px 0px -62% 0px', threshold: 0 });
+            trackedSections.forEach(s => spy.observe(s));
+          }
+        }
+      }
+    }
+  }
 });
