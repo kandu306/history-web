@@ -28,7 +28,7 @@ const NODES_CONFIG = [
     tagLabel: "Thời kỳ Đề kháng", tagColor: "#9b1c1c",
     period: "179 TCN – 938 SCN",
     title: "1.000 Năm Bắc Thuộc",
-    subtitle: "Làng xã tự trị chống đồng hóa & Các khởi nghĩa"
+    subtitle: "Mất rồi giành lại, nhiều lần"
   },
   {
     id: "nq",

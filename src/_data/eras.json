@@ -43,7 +43,7 @@
     "years": "179 TCN – 938 SCN",
     "cardClass": "rounded-xl border border-[#e7e5e4] bg-gradient-to-br from-[#faf9f7] to-white p-5 hover:border-[#9b1c1c]/30 hover:shadow-sm transition-all duration-300",
     "cardStyle": "",
-    "headerHtml": "<div class=\"flex items-center justify-between gap-3 mb-3.5\">\n                  <div>\n                    <div class=\"flex items-center gap-2 mb-1\">\n                      <span class=\"text-xs font-mono font-semibold text-[#9b1c1c] bg-[#fef2f2] border border-[#9b1c1c]/20 px-2 py-0.5 rounded\">ERA 2</span>\n                      <span class=\"text-[10px] text-[#78716c] font-medium\">Làng xã tự trị — 1.000 năm đề kháng và giữ gìn bản sắc</span>\n                    </div>\n                    <div class=\"font-serif text-xl font-bold text-[#1c1917]\">1.000 Năm Bắc Thuộc</div>\n                  </div>\n                </div>",
+    "headerHtml": "<div class=\"flex items-center justify-between gap-3 mb-3.5\">\n                  <div>\n                    <div class=\"flex items-center gap-2 mb-1\">\n                      <span class=\"text-xs font-mono font-semibold text-[#9b1c1c] bg-[#fef2f2] border border-[#9b1c1c]/20 px-2 py-0.5 rounded\">ERA 2</span>\n                      <span class=\"text-[10px] text-[#78716c] font-medium\">Mất rồi giành lại, nhiều lần</span>\n                    </div>\n                    <div class=\"font-serif text-xl font-bold text-[#1c1917]\">1.000 Năm Bắc Thuộc</div>\n                  </div>\n                </div>",
     "dividerAfterHeader": false,
     "groups": [
       {
@@ -68,6 +68,10 @@
         "text": "Hai Bà Trưng"
       },
       {
+        "href": "nhan-vat/si-nhiep.html",
+        "text": "Sĩ Nhiếp"
+      },
+      {
         "href": "nhan-vat/ba-trieu.html",
         "text": "Bà Triệu"
       },
@@ -78,6 +82,10 @@
       {
         "href": "nhan-vat/trieu-quang-phuc.html",
         "text": "Triệu Quang Phục"
+      },
+      {
+        "href": "nhan-vat/mai-thuc-loan.html",
+        "text": "Mai Thúc Loan"
       },
       {
         "href": "nhan-vat/phung-hung.html",
