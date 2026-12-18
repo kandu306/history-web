@@ -34,7 +34,7 @@ const NODES_CONFIG = [
     id: "nq",
     tagLabel: "Bạch Đằng vĩ đại", tagColor: "#b45309",
     period: "Năm 938 SCN",
-    title: "Ngô Quyền — Độc lập vĩnh viễn",
+    title: "Ngô Quyền — Bạch Đằng và sau đó",
     subtitle: "Khai quốc vương triều, đóng đô Cổ Loa"
   },
   {
@@ -307,15 +307,17 @@ const DATABASE = {
   },
 
   nq: {
-    category: "Mốc son vĩnh viễn",
+    category: "Mốc giành lại",
     title: "Ngô Quyền — 938 SCN",
     period: "Năm 938 SCN",
-    desc: "Ngô Quyền hạ sát phản tặc Kiều Công Tiễn và lập trận địa cọc gỗ bịt sắt trên sông Bạch Đằng dẹp tan quân Nam Hán xâm lược năm 938 SCN. Chiến thắng này chấm dứt vĩnh viễn 1.000 năm Bắc thuộc. Ông dời đô về lại Cổ Loa xưng vương vĩ đại, tuy nhiên do băng hà sớm năm 944 nên chưa kịp thiết lập hệ thống thể chế vững chắc lâu dài.",
+    desc: "Ngô Quyền hạ sát phản tặc Kiều Công Tiễn và lập trận địa cọc gỗ bịt sắt trên sông Bạch Đằng dẹp tan quân Nam Hán xâm lược năm 938 SCN. Chiến thắng này khép lại thời Bắc thuộc. Ông dời đô về lại Cổ Loa xưng vương vĩ đại, tuy nhiên do băng hà sớm năm 944 nên chưa kịp thiết lập hệ thống thể chế vững chắc lâu dài.",
     lessons: [
       { name: "Bài 4: Ngô Quyền 938", url: "bai-hoc/ngo-quyen.html" }
     ],
     figures: [
-      { name: "Ngô Quyền", url: "nhan-vat/ngo-quyen.html" }
+      { name: "Ngô Quyền", url: "nhan-vat/ngo-quyen.html" },
+      { name: "Dương Tam Kha", url: "nhan-vat/duong-tam-kha.html" },
+      { name: "Ngô Xương Văn", url: "nhan-vat/ngo-xuong-van.html" }
     ],
     lineConnections: ["line-bt-nq", "line-nq-l12"]
   },

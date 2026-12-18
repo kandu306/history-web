@@ -93,7 +93,7 @@ const DYNASTY_DATA = [
           crown: "👑", title: "Ngô Vương",
           name: "Ngô Quyền", realName: "Ngô Quyền",
           years: "📅 939 – 944 SCN",
-          note: "Chiến thắng Bạch Đằng 938. Khai sinh nền độc lập vĩnh viễn. Mất khi 47 tuổi, chưa kịp xây dựng thể chế."
+          note: "Chiến thắng Bạch Đằng 938. Khép lại thời Bắc thuộc. Mất khi 47 tuổi, chưa kịp xây dựng thể chế."
         },
         officials: []
       }
