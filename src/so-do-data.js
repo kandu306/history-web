@@ -29,7 +29,7 @@ const DYNASTY_DATA = [
       {
         king: {
           href: "nhan-vat/ly-bi.html",
-          crown: "👑", title: "Hoàng Đế Vạn Xuân",
+          crown: "👑", title: "Nam Việt Đế",
           name: "Lý Nam Đế", realName: "Lý Bí (Lý Bôn)",
           years: "📅 544 – 548 SCN",
           note: "Đuổi Thứ sử Tiêu Tư, xưng Nam Việt Đế, lập nước Vạn Xuân năm 544. Thua Trần Bá Tiên, mất năm 548."
@@ -59,10 +59,10 @@ const DYNASTY_DATA = [
       {
         king: {
           href: "nhan-vat/khuc-thua-du.html",
-          crown: "👑", title: "Tiết Độ Sứ",
+          crown: "👑", title: "Khúc Tiên chúa",
           name: "Khúc Thừa Dụ", realName: "Khúc Thừa Dụ",
-          years: "📅 905 – 907 SCN",
-          note: "Người đặt nền móng tự trị thực sự. Tiếp quản quyền lực từ nhà Đường suy tàn bằng con đường hoà bình."
+          years: "📅 Khi nhà Đường mất",
+          note: "Đời đầu của họ Khúc. Được suy tôn làm chúa khi nhà Đường mất, không sống được bao lâu (theo Lê Tung)."
         },
         officials: []
       },
@@ -72,7 +72,7 @@ const DYNASTY_DATA = [
           crown: "👑", title: "Tiết Độ Sứ",
           name: "Dương Đình Nghệ", realName: "Dương Đình Nghệ",
           years: "📅 931 – 937 SCN",
-          note: "Giải phóng Giao Châu khỏi Nam Hán. Thân phụ của Dương Vân Nga, người kết nối Đinh–Tiền Lê."
+          note: "Giải phóng Giao Châu khỏi Nam Hán. Cha vợ của Ngô Quyền, bị nha tướng Kiều Công Tiễn giết năm 937."
         },
         officials: []
       }
