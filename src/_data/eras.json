@@ -175,7 +175,7 @@
           },
           {
             "href": "bai-hoc/dinh-le.html",
-            "text": "Đinh — Lê"
+            "text": "Nhà Đinh"
           }
         ]
       }
@@ -188,6 +188,14 @@
       {
         "href": "nhan-vat/duong-van-nga.html",
         "text": "Dương Vân Nga"
+      },
+      {
+        "href": "nhan-vat/dinh-lien.html",
+        "text": "Đinh Liễn"
+      },
+      {
+        "href": "nhan-vat/nguyen-bac.html",
+        "text": "Nguyễn Bặc"
       }
     ],
     "characterLabel": "👤 Nhân vật",

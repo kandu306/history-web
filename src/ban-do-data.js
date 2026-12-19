@@ -342,10 +342,12 @@ const DATABASE = {
     period: "968–979 SCN",
     desc: "Đinh Bộ Lĩnh bằng chiến lược liên minh hôn nhân và thu phục khéo léo đã dẹp tan 12 sứ quân, lập ra nhà Đinh năm 968 SCN tại vùng thung lũng hiểm trở Hoa Lư. Ông xưng Hoàng đế (ngang hàng Trung Hoa), đặt quốc hiệu Đại Cồ Việt, xác lập 3 nền móng độc lập vững chắc: danh hiệu tự lập, bộ máy quan lại phân cấp và ngoại giao triều cống khôn ngoan.",
     lessons: [
-      { name: "Bài 6: Đinh – Lê", url: "bai-hoc/dinh-le.html" }
+      { name: "Bài 6: Nhà Đinh", url: "bai-hoc/dinh-le.html" }
     ],
     figures: [
-      { name: "Đinh Bộ Lĩnh", url: "nhan-vat/dinh-bo-linh.html" }
+      { name: "Đinh Bộ Lĩnh", url: "nhan-vat/dinh-bo-linh.html" },
+      { name: "Đinh Liễn", url: "nhan-vat/dinh-lien.html" },
+      { name: "Nguyễn Bặc", url: "nhan-vat/nguyen-bac.html" }
     ],
     lineConnections: ["line-l12-dl", "line-dl-ntl"]
   },
@@ -655,7 +657,7 @@ const DATABASE = {
     desc: "Lịch sử chỉ ra rằng khi vị anh hùng tối cao dựng nước mất sớm hoặc qua đời đột ngột mà chưa hoàn thành xây dựng thể chế và cơ chế thừa kế rõ ràng, đất nước sẽ lập tức rơi vào khủng hoảng hoặc bị ngoại bang dòm ngó. Điển hình là sau cái chết của Ngô Quyền 944 dẫn đến Loạn 12 sứ quân, và cái chết của Đinh Tiên Hoàng 979 dẫn đến đại quân Tống nam tiến. Sự có mặt dũng cảm, thực dụng của Đinh Bộ Lĩnh, Dương Vân Nga, Lê Hoàn và sau này là việc nhiếp chính vững vàng của Hoàng hậu Ỷ Lan đã cứu quốc gia kịp thời thoát khỏi hiểm cảnh.",
     lessons: [
       { name: "Bài 5: Loạn 12 Sứ Quân", url: "bai-hoc/loan-12-su-quan.html" },
-      { name: "Bài 6: Đinh – Lê", url: "bai-hoc/dinh-le.html" },
+      { name: "Bài 6: Nhà Đinh", url: "bai-hoc/dinh-le.html" },
       { name: "Bài 7: Nhà Tiền Lê", url: "bai-hoc/nha-tien-le.html" }
     ],
     figures: [
@@ -672,7 +674,7 @@ const DATABASE = {
     period: "Pattern Quy luật",
     desc: "Sách lược ngoại giao xuyên suốt 1.000 năm của các vương triều độc lập tự chủ nước Việt: Chấp nhận nhún nhường, chịu triều cống triều đình phong kiến phương Bắc (trả cái rẻ - danh vị hào nhoáng bên ngoài) để giữ lấy nền độc lập, chủ quyền nội trị thực chất bên trong (giữ cái đắt). Vua Lê Hoàn sau khi đánh bại quân Tống năm 981 đã thả tù binh và lập tức cử sứ thần sang triều cống cầu hòa để đổi lấy hòa bình bền vững.",
     lessons: [
-      { name: "Bài 6: Đinh – Lê", url: "bai-hoc/dinh-le.html" },
+      { name: "Bài 6: Nhà Đinh", url: "bai-hoc/dinh-le.html" },
       { name: "Bài 7: Nhà Tiền Lê", url: "bai-hoc/nha-tien-le.html" }
     ],
     figures: [
@@ -703,7 +705,7 @@ const DATABASE = {
     period: "Pattern Quy luật",
     desc: "Đỉnh cao của sự trưởng thành quốc gia. Các triều đại Ngô, Đinh, Tiền Lê cai trị đất nước chủ yếu bằng 'uy vũ cá nhân' của vị dũng tướng lập quốc, khiến vương triều bấp bênh dễ sụp khi vua chết. Nhà Lý lập quốc 1009 đã giải quyết triệt để bằng 'thể chế hóa': Dời đô Thăng Long mở mang giao thương phát triển, ban Hình Thư xác lập luật pháp tối cao và dựng Văn Miếu đào tạo quan lại bằng quy trình chọn lọc thực tài.",
     lessons: [
-      { name: "Bài 6: Đinh – Lê", url: "bai-hoc/dinh-le.html" },
+      { name: "Bài 6: Nhà Đinh", url: "bai-hoc/dinh-le.html" },
       { name: "Bài 8: Nhà Lý — Tổng quan", url: "bai-hoc/nha-ly-total.html" },
       { name: "Bài 9: Nhà Lý — Khai Quốc & Dời Đô", url: "bai-hoc/nha-ly-chap1.html" },
       { name: "Bài 10: Nhà Lý — Củng Cố & Mở Rộng", url: "bai-hoc/nha-ly-chap2.html" },
