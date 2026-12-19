@@ -204,7 +204,7 @@ const PATTERNS_CONFIG = [
     id: "pt4",
     label: "Pattern 4",
     title: "Trận Bạch Đằng lặp lại",
-    desc: "Mô hình cọc nhọn bịt sắt cắm sâu lòng sông Bạch Đằng là biểu tượng quân sự lặp lại xuất sắc qua 3 triều đại (Ngô Quyền 938, Lê Hoàn 981).",
+    desc: "Đóng cọc ở sông Bạch Đằng là cách đánh được dùng lại nhiều lần: Ngô Quyền 938, Lê Hoàn 981 và Trần Hưng Đạo 1288.",
     span: 1
   },
   {
@@ -356,7 +356,7 @@ const DATABASE = {
     category: "Ngoại giao Cương & Nhu",
     title: "Nhà Tiền Lê — Lê Đại Hành",
     period: "980–1009 SCN",
-    desc: "Sau khi Đinh Bộ Lĩnh bị ám sát 979, trước nguy cơ xâm lược của nhà Tống, Thái hậu Dương Vân Nga đã quyết định thực dụng: trao áo long bào cống hiến quốc gia cho Thập đạo tướng quân Lê Hoàn. Vua Lê Hoàn đánh tan quân Tống năm 981 bằng chiến thuật Bạch Đằng lặp lại, ngay lập tức cử sứ giả bang giao triều cống nhún nhường để bảo đảm hòa bình lâu dài.",
+    desc: "Đinh Tiên Hoàng và Đinh Liễn bị giết năm 979, vua nối còn thơ, quân Tống sắp sang. Các tướng đề xướng tôn Thập đạo tướng quân Lê Hoàn, Thái hậu Dương thị sai lấy áo long cổn mặc cho ông. Ông đánh lui quân Tống năm 981 rồi giữ giao hảo, nhận tước phong. Sau khi ông mất, anh em tranh ngôi, và năm 1009 ngôi vua sang họ Lý.",
     lessons: [
       { name: "Bài 7: Nhà Tiền Lê", url: "bai-hoc/nha-tien-le.html" }
     ],
@@ -687,7 +687,7 @@ const DATABASE = {
     category: "Quy Luật Lịch Sử 04",
     title: "Biểu tượng Bạch Đằng Giang",
     period: "Pattern Quy luật",
-    desc: "Sự lặp lại kỳ diệu của tri thức và chiến thuật quân sự. Sông Bạch Đằng với trận địa cắm cọc gỗ nhọn bịt sắt lợi dụng thủy triều lên xuống đã ghi nhận 2 lần chiến thắng vang dội trong thời kỳ này: Ngô Quyền đánh tan quân Nam Hán năm 938 và Lê Hoàn đánh bại quân Tống năm 981. Nó chứng tỏ tri thức quân sự được lưu truyền, kế thừa xuất sắc qua các thế hệ anh hùng cứu quốc.",
+    desc: "Sự lặp lại kỳ diệu của tri thức và chiến thuật quân sự. Sông Bạch Đằng ghi nhận 2 lần chiến thắng trong thời kỳ này: năm 938 Ngô Quyền đóng cọc đầu bịt sắt, lợi dụng thủy triều đánh tan quân Nam Hán; năm 981 Lê Hoàn cho đóng cọc ngăn sông, quân Tống phải rút lui. Nó chứng tỏ tri thức quân sự được lưu truyền, kế thừa xuất sắc qua các thế hệ anh hùng cứu quốc.",
     lessons: [
       { name: "Bài 4: Ngô Quyền 938", url: "bai-hoc/ngo-quyen.html" },
       { name: "Bài 7: Nhà Tiền Lê", url: "bai-hoc/nha-tien-le.html" }
