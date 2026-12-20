@@ -403,6 +403,7 @@ const DATABASE = {
       { name: "Nguyễn Minh Không",    url: "nhan-vat/nguyen-minh-khong.html",  role: "advisor"  },
       { name: "Lý Anh Tông",          url: "nhan-vat/ly-anh-tong.html",        role: "king"     },
       { name: "Đỗ Anh Vũ", url: "nhan-vat/do-anh-vu.html", role: "official" },
+      { name: "Dương Tự Minh", url: "nhan-vat/duong-tu-minh.html", role: "official" },
       { name: "Lý Cao Tông",          url: "nhan-vat/ly-cao-tong.html",        role: "king"     },
       { name: "Đàm Dĩ Mông", url: "nhan-vat/dam-di-mong.html", role: "official" },
       { name: "Lý Huệ Tông",          url: "nhan-vat/ly-hue-tong.html",        role: "king"     },

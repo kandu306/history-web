@@ -229,23 +229,24 @@ const DYNASTY_DATA = [
           crown: "👑", title: "Lý Thần Tông — Nhân Vật Bản Lề",
           name: "Lý Thần Tông", realName: "Lý Dương Hoán",
           years: "📅 1128 – 1138 SCN",
-          note: "Hoàng đế thứ 5. Thiếu nghị lực tự rèn, bạo bệnh \"hóa hổ\" năm 1136. Băng hà năm 23 tuổi, để lại ngai vàng cho ấu chúa 3 tuổi."
+          note: "Hoàng đế thứ 5. Con nuôi Lý Nhân Tông. Bệnh nặng năm 1136, truyền thuyết kể là hóa hổ. Mất năm 23 tuổi, để lại vua mới 3 tuổi."
         },
         officials: [
-          { href: "nhan-vat/nguyen-minh-khong.html", iconClass: "icon-advisor", icon: "🧘", roleClass: "role-advisor", role: "Quốc Sư · Thiền Sư", name: "Nguyễn Minh Không", desc: "Chữa bệnh \"hóa hổ\" cho vua, được phong Quốc Sư. Ông tổ nghề đúc đồng Việt Nam" }
+          { href: "nhan-vat/nguyen-minh-khong.html", iconClass: "icon-advisor", icon: "🧘", roleClass: "role-advisor", role: "Quốc Sư · Thiền Sư", name: "Nguyễn Minh Không", desc: "Chữa bệnh \"hóa hổ\" cho vua, được phong Quốc Sư (1136). Mất năm 1141" }
         ]
       },
       {
         king: {
           href: "nhan-vat/ly-anh-tong.html",
-          crown: "👑", title: "Lý Anh Tông — Minh Quân & Sai Lầm Chí Mạng",
+          crown: "👑", title: "Lý Anh Tông — Vua Ba Tuổi & Lời Di Chiếu",
           name: "Lý Anh Tông", realName: "Lý Thiên Tộ",
           years: "📅 1138 – 1175 SCN",
-          note: "Lên ngôi năm 3 tuổi, trị vì 37 năm. Lập thương cảng Vân Đồn (1149), Tống công nhận An Nam Quốc (1164). Sai lầm kế vị: lập con 2 tuổi làm người kế thừa."
+          note: "Lên ngôi năm 3 tuổi, trị vì 37 năm. Lập thương cảng Vân Đồn (1149), Tống phong An Nam quốc vương (1164). Phế con lớn, gửi con 3 tuổi cho Tô Hiến Thành."
         },
         officials: [
-          { href: "nhan-vat/to-hien-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Phó · Trụ Cột Pháp Trị", name: "Tô Hiến Thành", desc: "Dẹp loạn Thân Lợi (1141), chỉ huy biên cương, từ chối hối lộ khi hấp hối — biểu tượng công bằng tuyệt đối" },
-          { href: "nhan-vat/do-anh-vu.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Úy Phụ Chính", name: "Đỗ Anh Vũ", desc: "Dẹp Thân Lợi 1141. Lộng quyền, trả thù những người đã bắt mình" }
+          { href: "nhan-vat/to-hien-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Phó · Trụ Cột Pháp Trị", name: "Tô Hiến Thành", desc: "Bắt Thân Lợi (1141), thái úy 1159, từ chối vàng của thái hậu 1175, tiến cử Trần Trung Tá 1179" },
+          { href: "nhan-vat/do-anh-vu.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Úy Phụ Chính", name: "Đỗ Anh Vũ", desc: "Dẹp Thân Lợi 1141. Lộng quyền, trả thù những người đã bắt mình" },
+          { href: "nhan-vat/duong-tu-minh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thủ Lĩnh Phú Lương · Phò Mã", name: "Dương Tự Minh", desc: "Giữ các khe động biên giới, đánh Đàm Hữu Lượng 1145, bị đày sau vụ bắt Đỗ Anh Vũ" }
         ]
       },
       {
