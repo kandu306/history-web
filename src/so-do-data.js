@@ -218,7 +218,7 @@ const DYNASTY_DATA = [
         },
         officials: [
           { href: "nhan-vat/hoang-hau-y-lan.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Linh Nhân Thái Hậu", name: "Ỷ Lan", desc: "Trông việc nước khi vua đi đánh Chiêm (1069). Làm thái hậu từ 1073, sau vụ bức chết Dương thái hậu" },
-          { href: "nhan-vat/le-van-thinh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Trạng Nguyên · Thái Sư", name: "Lê Văn Thịnh", desc: "Trạng nguyên đầu tiên. Đàm phán biên giới với nhà Tống. Bị hạ bệ vì vụ án \"hóa hổ\"" },
+          { href: "nhan-vat/le-van-thinh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Đỗ Đầu Khoa 1075 · Thái Sư", name: "Lê Văn Thịnh", desc: "Đỗ đầu khoa thi đầu tiên. Đàm phán biên giới với nhà Tống. Bị hạ bệ vì vụ án \"hóa hổ\"" },
           { href: "nhan-vat/ly-dao-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Sư · Thái Phó", name: "Lý Đạo Thành", desc: "Giúp vua nhỏ 1072, ra coi Nghệ An 1073, trở lại làm thái phó 1074" },
           { href: "nhan-vat/ly-thuong-kiet.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Đại Tướng · Chiến Lược Gia", name: "Lý Thường Kiệt", desc: "Tiên phát chế nhân — tấn công Tống 1075, trận sông Như Nguyệt 1077. Tác giả Nam quốc sơn hà" }
         ]
