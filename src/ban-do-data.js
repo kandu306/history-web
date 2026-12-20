@@ -391,7 +391,7 @@ const DATABASE = {
       { name: "Nùng Trí Cao",          url: "nhan-vat/nung-tri-cao.html",       role: "enemy"    },
       { name: "Thiền Sư Vạn Hạnh",   url: "nhan-vat/thien-su-van-hanh.html",  role: "advisor"  },
       { name: "Lý Thánh Tông",        url: "nhan-vat/ly-thanh-tong.html",      role: "king"     },
-      { name: "Hoàng Hậu Ỷ Lan",     url: "nhan-vat/hoang-hau-y-lan.html",    role: "queen"    },
+      { name: "Ỷ Lan",     url: "nhan-vat/hoang-hau-y-lan.html",    role: "queen"    },
       { name: "Lý Nhân Tông",         url: "nhan-vat/ly-nhan-tong.html",       role: "king"     },
       { name: "Lê Văn Thịnh",         url: "nhan-vat/le-van-thinh.html",       role: "official" },
       { name: "Quách Quỳ (Nhà Tống)", url: "nhan-vat/quach-quy.html",          role: "enemy"    },
@@ -663,7 +663,7 @@ const DATABASE = {
     figures: [
       { name: "Đinh Bộ Lĩnh",    url: "nhan-vat/dinh-bo-linh.html" },
       { name: "Dương Vân Nga",    url: "nhan-vat/duong-van-nga.html" },
-      { name: "Hoàng Hậu Ỷ Lan", url: "nhan-vat/hoang-hau-y-lan.html" }
+      { name: "Ỷ Lan", url: "nhan-vat/hoang-hau-y-lan.html" }
     ],
     lineConnections: []
   },
@@ -716,7 +716,7 @@ const DATABASE = {
       { name: "Lý Thái Tông",        url: "nhan-vat/ly-thai-tong.html" },
       { name: "Thiền Sư Vạn Hạnh",  url: "nhan-vat/thien-su-van-hanh.html" },
       { name: "Lý Thánh Tông",       url: "nhan-vat/ly-thanh-tong.html" },
-      { name: "Hoàng Hậu Ỷ Lan",    url: "nhan-vat/hoang-hau-y-lan.html" },
+      { name: "Ỷ Lan",    url: "nhan-vat/hoang-hau-y-lan.html" },
       { name: "Lý Nhân Tông",        url: "nhan-vat/ly-nhan-tong.html" },
       { name: "Lê Văn Thịnh",        url: "nhan-vat/le-van-thinh.html" }
     ],
