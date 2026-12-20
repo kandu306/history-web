@@ -252,10 +252,10 @@ const DYNASTY_DATA = [
       {
         king: {
           href: "nhan-vat/ly-cao-tong.html",
-          crown: "👑", title: "Lý Cao Tông — Tội Nhân Vương Triều",
+          crown: "👑", title: "Lý Cao Tông — Cơ Nghiệp Suy Từ Đây",
           name: "Lý Cao Tông", realName: "Lý Long Trát",
           years: "📅 1175 – 1210 SCN",
-          note: "Lên ngôi năm 3 tuổi. Trưởng thành tự chủ trị quốc theo kiểu tệ nhất: bỏ bê triều chính, ăn chơi xa xỉ, để loạn khởi nghĩa nông dân bùng phát khắp nơi — khai mào suy vong nhà Lý."
+          note: "Lên ngôi năm 3 tuổi. Xây cất, chơi bời, quan buôn kiện bán chức; đói kém, giặc cướp nổi khắp nơi. Chạy loạn lên Quy Hóa năm 1209."
         },
         officials: [
           { href: "nhan-vat/dam-di-mong.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Phó · Thái Bảo", name: "Đàm Dĩ Mông", desc: "Đứng đầu triều trong những năm loạn lạc. Đánh roi người tố cáo mình" }
@@ -268,11 +268,12 @@ const DYNASTY_DATA = [
           crown: "👑",
           title: "Lý Huệ Tông — Vua Bù Nhìn Cuối Cùng", titleStyle: "color:#fca5a5;",
           name: "Lý Huệ Tông", nameStyle: "color:white;",
-          realName: "Lý Sảm · Pháp danh: Huệ Quang", realNameStyle: "color:#d6d3d1;",
+          realName: "Lý Sảm · Nhà Trần gọi: Huệ Quang thái sư", realNameStyle: "color:#d6d3d1;",
           years: "📅 1210 – 1224 SCN", yearsStyle: "background:rgba(0,0,0,0.3); color:#fca5a5;",
-          note: "Bị họ Trần thao túng hoàn toàn từ ngày đầu lên ngôi. Mắc bệnh tâm thần (\"phát cuồng\"), bị ép nhường ngôi cho con gái 7 tuổi, đi tu rồi bị bức tử 1226. Kết thúc 216 năm Nhà Lý.", noteStyle: "color:#d6d3d1;"
+          note: "Lấy con gái họ Trần khi chạy loạn 1209. Mắc bệnh, truyền ngôi cho con gái rồi xuất gia 1224, bị ép tự thắt cổ năm 1226.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
+          { href: "nhan-vat/to-trung-tu.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Úy Phụ Chính", name: "Tô Trung Từ", desc: "Cậu của Trần thị. Nắm quyền đầu đời Huệ Tông, bị giết năm 1211" },
           { href: "nhan-vat/tran-tu-khanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Úy Phụ Chính", name: "Trần Tự Khánh", desc: "Anh hoàng hậu Trần thị. Nắm việc nước khi vua mắc bệnh" },
           { href: "nhan-vat/doan-thuong.html", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy", role: "Thủ Lĩnh Châu Hồng", name: "Đoàn Thượng", desc: "Xưng vương một cõi, không theo nhà Trần, bị giết năm 1228" },
           { href: "nhan-vat/nguyen-non.html", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy", role: "Thủ Lĩnh Bắc Giang", name: "Nguyễn Nộn", desc: "Từ cư sĩ chùa Phù Đổng thành Đại Thắng Vương, mất 1229" }
@@ -289,7 +290,7 @@ const DYNASTY_DATA = [
           years: "📅 1224 – 1225 SCN", yearsStyle: "background:rgba(0,0,0,0.3); color:#c4b5fd;",
           note: "Nữ hoàng đầu tiên và duy nhất lịch sử Việt Nam. Lên ngôi 7 tuổi. Nhường ngôi cho Trần Cảnh năm 1225 — chính thức kết thúc 216 năm nhà Lý.", noteStyle: "color:#ddd6fe;"
         },
-        officials: [{ noOfficials: "Con cờ bi kịch: bị Trần Thủ Độ đạo diễn toàn bộ. Sau khi nhường ngôi, trở thành Hoàng hậu nhà Trần." }]
+        officials: [{ noOfficials: "Việc nhường ngôi do Trần Thủ Độ thu xếp khi bà còn là trẻ nhỏ. Sau khi nhường ngôi, trở thành Hoàng hậu nhà Trần." }]
       }
     ]
   },
