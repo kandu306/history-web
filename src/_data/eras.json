@@ -312,6 +312,10 @@
         "text": "Lê Phụng Hiểu"
       },
       {
+        "href": "nhan-vat/ly-nhat-quang.html",
+        "text": "Lý Nhật Quang"
+      },
+      {
         "href": "nhan-vat/nung-tri-cao.html",
         "text": "Nùng Trí Cao"
       },
@@ -326,6 +330,10 @@
       {
         "href": "nhan-vat/hoang-hau-y-lan.html",
         "text": "Ỷ Lan"
+      },
+      {
+        "href": "nhan-vat/ly-dao-thanh.html",
+        "text": "Lý Đạo Thành"
       },
       {
         "href": "nhan-vat/ly-nhan-tong.html",
@@ -356,12 +364,32 @@
         "text": "Lý Anh Tông"
       },
       {
+        "href": "nhan-vat/do-anh-vu.html",
+        "text": "Đỗ Anh Vũ"
+      },
+      {
         "href": "nhan-vat/ly-cao-tong.html",
         "text": "Lý Cao Tông"
       },
       {
+        "href": "nhan-vat/dam-di-mong.html",
+        "text": "Đàm Dĩ Mông"
+      },
+      {
         "href": "nhan-vat/ly-hue-tong.html",
         "text": "Lý Huệ Tông"
+      },
+      {
+        "href": "nhan-vat/tran-tu-khanh.html",
+        "text": "Trần Tự Khánh"
+      },
+      {
+        "href": "nhan-vat/doan-thuong.html",
+        "text": "Đoàn Thượng"
+      },
+      {
+        "href": "nhan-vat/nguyen-non.html",
+        "text": "Nguyễn Nộn"
       }
     ],
     "characterLabel": "👤 Nhân vật",

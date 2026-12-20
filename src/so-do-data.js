@@ -192,6 +192,7 @@ const DYNASTY_DATA = [
         },
         officials: [
           { href: "nhan-vat/le-phung-hieu.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Đại Danh Tướng Cấm Vệ", name: "Lê Phụng Hiểu", desc: "Một mình xông vào cửa Quảng Phúc, chém chết Vũ Đức Vương, cứu ngai vàng Loạn Tam Vương 1028" },
+          { href: "nhan-vat/ly-nhat-quang.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Tri Châu Nghệ An", name: "Lý Nhật Quang", desc: "Thu thuế, lập trại, chứa lương ở Nghệ An. Được gia phong tước vương năm 1044" },
           { href: "nhan-vat/nung-tri-cao.html", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy", role: "Thủ Lĩnh Đối Kháng", name: "Nùng Trí Cao", desc: "3 lần lập quốc, vây hãm Quảng Châu 50 ngày — đối thủ nội địa buộc nhà Lý dùng đến quân sự" }
         ]
       },
@@ -218,6 +219,7 @@ const DYNASTY_DATA = [
         officials: [
           { href: "nhan-vat/hoang-hau-y-lan.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Thái Hậu Nhiếp Chính", name: "Ỷ Lan", desc: "Nhiếp chính 1072–1076 khi vua còn nhỏ. Quyền lực đỉnh cao" },
           { href: "nhan-vat/le-van-thinh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Trạng Nguyên · Thái Sư", name: "Lê Văn Thịnh", desc: "Trạng nguyên đầu tiên. Đàm phán biên giới với nhà Tống. Bị hạ bệ vì vụ án \"hóa hổ\"" },
+          { href: "nhan-vat/ly-dao-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Sư · Thái Phó", name: "Lý Đạo Thành", desc: "Giúp vua nhỏ 1072, ra coi Nghệ An 1073, trở lại làm thái phó 1074" },
           { href: "nhan-vat/ly-thuong-kiet.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Đại Tướng · Chiến Lược Gia", name: "Lý Thường Kiệt", desc: "Tiên phát chế nhân — tấn công Tống 1075, trận sông Như Nguyệt 1077. Tác giả Nam quốc sơn hà" }
         ]
       },
@@ -242,7 +244,8 @@ const DYNASTY_DATA = [
           note: "Lên ngôi năm 3 tuổi, trị vì 37 năm. Lập thương cảng Vân Đồn (1149), Tống công nhận An Nam Quốc (1164). Sai lầm kế vị: lập con 2 tuổi làm người kế thừa."
         },
         officials: [
-          { href: "nhan-vat/to-hien-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Phó · Trụ Cột Pháp Trị", name: "Tô Hiến Thành", desc: "Dẹp loạn Thân Lợi (1142), chỉ huy biên cương, từ chối hối lộ khi hấp hối — biểu tượng công bằng tuyệt đối" }
+          { href: "nhan-vat/to-hien-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Phó · Trụ Cột Pháp Trị", name: "Tô Hiến Thành", desc: "Dẹp loạn Thân Lợi (1142), chỉ huy biên cương, từ chối hối lộ khi hấp hối — biểu tượng công bằng tuyệt đối" },
+          { href: "nhan-vat/do-anh-vu.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Úy Phụ Chính", name: "Đỗ Anh Vũ", desc: "Dẹp Thân Lợi 1141. Lộng quyền, trả thù những người đã bắt mình" }
         ]
       },
       {
@@ -253,7 +256,9 @@ const DYNASTY_DATA = [
           years: "📅 1175 – 1210 SCN",
           note: "Lên ngôi năm 3 tuổi. Trưởng thành tự chủ trị quốc theo kiểu tệ nhất: bỏ bê triều chính, ăn chơi xa xỉ, để loạn khởi nghĩa nông dân bùng phát khắp nơi — khai mào suy vong nhà Lý."
         },
-        officials: [{ noOfficials: "Không có đại thần nổi bật (triều đình đã rệu rã)" }]
+        officials: [
+          { href: "nhan-vat/dam-di-mong.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Phó · Thái Bảo", name: "Đàm Dĩ Mông", desc: "Đứng đầu triều trong những năm loạn lạc. Đánh roi người tố cáo mình" }
+        ]
       },
       {
         king: {
@@ -266,7 +271,11 @@ const DYNASTY_DATA = [
           years: "📅 1210 – 1224 SCN", yearsStyle: "background:rgba(0,0,0,0.3); color:#fca5a5;",
           note: "Bị họ Trần thao túng hoàn toàn từ ngày đầu lên ngôi. Mắc bệnh tâm thần (\"phát cuồng\"), bị ép nhường ngôi cho con gái 7 tuổi, đi tu rồi bị bức tử 1226. Kết thúc 216 năm Nhà Lý.", noteStyle: "color:#d6d3d1;"
         },
-        officials: [{ noOfficials: "Không có thực quyền; họ Trần (Trần Thủ Độ) nắm toàn bộ triều đình" }]
+        officials: [
+          { href: "nhan-vat/tran-tu-khanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Úy Phụ Chính", name: "Trần Tự Khánh", desc: "Anh hoàng hậu Trần thị. Nắm việc nước khi vua mắc bệnh" },
+          { href: "nhan-vat/doan-thuong.html", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy", role: "Thủ Lĩnh Châu Hồng", name: "Đoàn Thượng", desc: "Xưng vương một cõi, không theo nhà Trần, bị giết năm 1228" },
+          { href: "nhan-vat/nguyen-non.html", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy", role: "Thủ Lĩnh Bắc Giang", name: "Nguyễn Nộn", desc: "Từ cư sĩ chùa Phù Đổng thành Đại Thắng Vương, mất 1229" }
+        ]
       },
       {
         king: {
