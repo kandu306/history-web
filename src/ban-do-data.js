@@ -372,7 +372,7 @@ const DATABASE = {
     category: "Kỷ nguyên văn hiến",
     title: "Nhà Lý — Thời kỳ Thịnh Trị",
     period: "1009–1225 SCN",
-    desc: "Nhà Lý dời đô về Thăng Long phát triển giao thương cởi mở, kết hợp văn hóa Phật giáo khoan hòa, tạo nên kỷ nguyên văn hiến hoàng kim. Triều đại này giải quyết triệt để tính bấp bênh của Đinh-Tiền Lê bằng cách 'thể chế hóa' đất nước: dời đô phát triển kinh tế (Lý Thái Tổ), ban Hình thư lập pháp (Lý Thánh Tông), và xây dựng Văn Miếu (1070) đào tạo hiền tài bằng thực học, giúp vương triều tự vận hành ổn định lâu dài.",
+    desc: "Nhà Lý dời đô về Thăng Long phát triển giao thương cởi mở, kết hợp văn hóa Phật giáo khoan hòa, tạo nên kỷ nguyên văn hiến hoàng kim. Triều đại này giải quyết triệt để tính bấp bênh của Đinh-Tiền Lê bằng cách 'thể chế hóa' đất nước: dời đô phát triển kinh tế (Lý Thái Tổ), ban Hình thư lập pháp (Lý Thái Tông, 1042), và xây dựng Văn Miếu (1070) đào tạo hiền tài bằng thực học, giúp vương triều tự vận hành ổn định lâu dài.",
     lessons: [
       { name: "Bài 8: Nhà Lý — Tổng quan", url: "bai-hoc/nha-ly-total.html" },
       { name: "Bài 9: Nhà Lý — Khai Quốc & Dời Đô", url: "bai-hoc/nha-ly-chap1.html" },

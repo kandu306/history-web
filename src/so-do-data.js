@@ -217,7 +217,7 @@ const DYNASTY_DATA = [
           note: "Lên ngôi năm 7 tuổi. Trị vì 56 năm — dài nhất Nhà Lý. Chiến thắng Tống 1075–1077, lập khoa thi đầu tiên."
         },
         officials: [
-          { href: "nhan-vat/hoang-hau-y-lan.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Thái Hậu Nhiếp Chính", name: "Ỷ Lan", desc: "Nhiếp chính 1072–1076 khi vua còn nhỏ. Quyền lực đỉnh cao" },
+          { href: "nhan-vat/hoang-hau-y-lan.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Linh Nhân Thái Hậu", name: "Ỷ Lan", desc: "Trông việc nước khi vua đi đánh Chiêm (1069). Làm thái hậu từ 1073, sau vụ bức chết Dương thái hậu" },
           { href: "nhan-vat/le-van-thinh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Trạng Nguyên · Thái Sư", name: "Lê Văn Thịnh", desc: "Trạng nguyên đầu tiên. Đàm phán biên giới với nhà Tống. Bị hạ bệ vì vụ án \"hóa hổ\"" },
           { href: "nhan-vat/ly-dao-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Sư · Thái Phó", name: "Lý Đạo Thành", desc: "Giúp vua nhỏ 1072, ra coi Nghệ An 1073, trở lại làm thái phó 1074" },
           { href: "nhan-vat/ly-thuong-kiet.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Đại Tướng · Chiến Lược Gia", name: "Lý Thường Kiệt", desc: "Tiên phát chế nhân — tấn công Tống 1075, trận sông Như Nguyệt 1077. Tác giả Nam quốc sơn hà" }
@@ -244,7 +244,7 @@ const DYNASTY_DATA = [
           note: "Lên ngôi năm 3 tuổi, trị vì 37 năm. Lập thương cảng Vân Đồn (1149), Tống công nhận An Nam Quốc (1164). Sai lầm kế vị: lập con 2 tuổi làm người kế thừa."
         },
         officials: [
-          { href: "nhan-vat/to-hien-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Phó · Trụ Cột Pháp Trị", name: "Tô Hiến Thành", desc: "Dẹp loạn Thân Lợi (1142), chỉ huy biên cương, từ chối hối lộ khi hấp hối — biểu tượng công bằng tuyệt đối" },
+          { href: "nhan-vat/to-hien-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Phó · Trụ Cột Pháp Trị", name: "Tô Hiến Thành", desc: "Dẹp loạn Thân Lợi (1141), chỉ huy biên cương, từ chối hối lộ khi hấp hối — biểu tượng công bằng tuyệt đối" },
           { href: "nhan-vat/do-anh-vu.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thái Úy Phụ Chính", name: "Đỗ Anh Vũ", desc: "Dẹp Thân Lợi 1141. Lộng quyền, trả thù những người đã bắt mình" }
         ]
       },

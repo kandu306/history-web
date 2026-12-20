@@ -89,6 +89,28 @@ Chip trong `src/_data/eras.json` phải chèn đúng vị trí theo năm hoạt 
 
 ---
 
+---
+
+## ✍️ QUY TẮC 4: GIỌNG VĂN — không cụt, không cộc (user yêu cầu 2026-12-20)
+
+Áp dụng cho MỌI trang nhân vật và bài học viết từ nay.
+
+| Phần | Độ dài (từ, tính theo khoảng trắng) |
+|---|---|
+| Mỗi "Bài học cho mình" (không tính "Hỏi mình") | 80–110 |
+| Mỗi mục 3 Gốc / 3 Độc | 80–120 |
+| Mỗi khối Bối cảnh | 55–90 |
+| Mỗi câu "Hỏi mình" | 30–55, hai đến ba câu gợi nhẹ |
+
+- Viết thành đoạn kể liền mạch: việc sử chép → cách đọc của người viết → liên hệ.
+- "Hỏi mình" là lời mời nghĩ, KHÔNG tra hỏi hay ra lệnh.
+- Mục sử không có gì: vẫn nói thẳng, giải thích vì sao không kết luận được.
+- Đủ độ dài bằng cách giải thích, KHÔNG bằng sự kiện bịa thêm; không dài lê thê.
+- Trước khi đưa user đọc: đếm từ từng phần, phần nào dưới mức thì viết lại.
+- Viết nhiều trang một lượt là lúc dễ cụt nhất: chia đợt nhỏ, đếm sau mỗi đợt.
+
+---
+
 ## ⚠️ Trang ngoại lệ (không qua layout):
 - `src/nhan-vat/to-hien-thanh.html` — `layout: false`, còn dùng design cũ (nợ kỹ thuật, chờ restyle)
 - `src/ban-do.html`, `src/so-do-trieu-dinh.html` — trang standalone giữ nguyên trạng
