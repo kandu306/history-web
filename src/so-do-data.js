@@ -382,7 +382,7 @@ const DYNASTY_DATA = [
           { href: "nhan-vat/pham-ngu-lao.html", iconClass: "icon-official", icon: "🗡️", roleClass: "role-official", role: "Điện Súy Thượng Tướng Quân", name: "Phạm Ngũ Lão", desc: "Điện súy thượng tướng quân · Con rể nuôi Trần Hưng Đạo · Tác giả \"Thuật hoài\"" },
           { href: "nhan-vat/tran-binh-trong.html", iconClass: "icon-official", icon: "🔥", roleClass: "role-official", role: "Danh Tướng · Khí Tiết Bất Diệt", name: "Trần Bình Trọng", desc: "\"Thà làm ma nước Nam chứ không làm vương đất Bắc\" · Mất năm 1285" },
           { href: "nhan-vat/yet-kieu-da-tuong.html", iconClass: "icon-official", icon: "⚓", roleClass: "role-official", role: "Gia Nô Hưng Đạo Vương · Người Hùng Vô Danh", name: "Yết Kiêu & Dã Tượng", desc: "Giữ thuyền đợi chủ ở Bãi Tân; can Hưng Đạo Vương đừng làm theo kế giành ngôi" },
-          { href: "nhan-vat/huyen-tran-cong-chua.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Công Chúa · Đóa Hoa Mở Cõi", name: "Huyền Trân Công Chúa", desc: "Gả cho vua Chiêm Chế Mân, mang về 2 châu Ô Lý (Huế ngày nay) không tốn một giọt máu" }
+          { href: "nhan-vat/huyen-tran-cong-chua.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Công Chúa · Hoàng Hậu Chiêm Thành", name: "Huyền Trân Công Chúa", desc: "Gả cho vua Chiêm Chế Mân năm 1306, sính lễ là đất hai châu Ô, Lý; được đón về năm 1308" }
         ]
       },
       {
@@ -391,11 +391,11 @@ const DYNASTY_DATA = [
           crown: "👑", title: "Minh Quân Thức Tỉnh Từ Men Rượu",
           name: "Trần Anh Tông", realName: "Trần Thuyên · 1276 – 1320 SCN",
           years: "📅 1293 – 1314 (trị vì)",
-          note: "Từ kẻ nghiện rượu suýt bị phế truất, lột xác thành minh quân nghiêm khắc nhất triều Trần. Trọng dụng Đoàn Nhữ Hài, Mạc Đĩnh Chi, Chu Văn An. Kỷ nguyên \"văn trị\" cực thịnh."
+          note: "Sửa mình sau lần say rượu suýt mất ngôi năm 1299. Dùng người theo tài, trong đó có Đoàn Nhữ Hài, Mạc Đĩnh Chi. Được sử khen là đời thái bình."
         },
         officials: [
-          { href: "nhan-vat/doan-nhu-hai.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Tể Tướng · Thần Đồng Trị Quốc", name: "Đoàn Nhữ Hài", desc: "Làm quan năm 14 tuổi. Một mình dụ hàng vua Chiêm Chế Chí 1312 — không tốn một mũi tên" },
-          { href: "nhan-vat/mac-dinh-chi.html", iconClass: "icon-official", icon: "🖋️", roleClass: "role-official", role: "Lưỡng Quốc Trạng Nguyên", name: "Mạc Đĩnh Chi", desc: "Trạng nguyên xấu xí nhưng thiên tài. Làm vua Tống phải phục khi ứng đối bài thơ Thương nhân đêm mưa" }
+          { href: "nhan-vat/doan-nhu-hai.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Đại Thần · Sứ Chiêu Dụ", name: "Đoàn Nhữ Hài", desc: "Thảo biểu cứu vua năm 1299, đi sứ Chiêm Thành, dụ hàng Chế Chí 1312, chết ở trận Ai Lao 1335" },
+          { href: "nhan-vat/mac-dinh-chi.html", iconClass: "icon-official", icon: "🖋️", roleClass: "role-official", role: "Trạng Nguyên · Sứ Thần", name: "Mạc Đĩnh Chi", desc: "Đỗ trạng nguyên 1304, đi sứ nhà Nguyên nổi tiếng nhanh trí, làm quan rất liêm khiết" }
         ]
       },
       {
