@@ -423,7 +423,7 @@ const DATABASE = {
     period: "1225 – 1400 SCN",
     desc: "Vương triều thành lập bởi bàn tay sắt của Thái sư Trần Thủ Độ — người thu xếp cuộc đổi ngôi năm 1225 bằng lễ nhường ngôi, không qua một trận đánh. Nhà Trần đối mặt ngay với bóng ma Mông Cổ và 3 lần đánh bại đế chế hùng mạnh nhất thế giới. Chiến thắng Đông Bộ Đầu (1258), Hàm Tử Quan và Bạch Đằng Giang (1288) là kỳ tích quân sự vĩ đại nhất Đại Việt.",
     lessons: [
-      { name: "Nhà Trần - Khai Triều & Chuyển Giao Máu Lửa", url: "bai-hoc/nha-tran-chap1.html" },
+      { name: "Nhà Trần - Khai Triều: Giữ Một Ngôi Vua Mới", url: "bai-hoc/nha-tran-chap1.html" },
       { name: "Nhà Trần - 3 Lần Kháng Chiến Chống Mông-Nguyên", url: "bai-hoc/nha-tran-chap2.html" },
       { name: "Nhà Trần - Thịnh Trị & Văn Hoá (1288–1341)", url: "bai-hoc/nha-tran-chap3.html" },
       { name: "Sự kiện 1299: Trần Nhân Tông lên Yên Tử", url: "bai-hoc/tran-nhan-tong-yen-tu.html" },

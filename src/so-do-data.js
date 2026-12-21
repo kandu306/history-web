@@ -331,18 +331,18 @@ const DYNASTY_DATA = [
           crown: "👑", title: "Hoàng Đế Khai Triều — Vị Vua Giác Ngộ",
           name: "Trần Thái Tông", realName: "Trần Cảnh · 1218 – 1277 SCN",
           years: "📅 1225 – 1258 (trị vì)",
-          note: "Lên ngôi 8 tuổi. Tự cầm gươm đánh tan Mông Cổ 1258 (Đông Bộ Đầu). Nhường ngôi viết Khóa Hư Lục — nền móng Thiền phái Trúc Lâm Yên Tử."
+          note: "Lên ngôi 8 tuổi. Tự làm tướng ra trận và phản công thắng quân Mông Cổ 1258. Truyền ngôi cho con, làm thượng hoàng; tác giả Khóa hư lục."
         },
         officials: [
-          { href: "nhan-vat/tran-thu-do.html", iconClass: "icon-official", icon: "🧠", roleClass: "role-official", role: "Thái Sư — Kiến Trúc Sư Trưởng", name: "Trần Thủ Độ", desc: "Quyền thần định hình Nhà Trần. Đạo diễn lật đổ Nhà Lý không đổ máu. \"Đầu thần chưa rơi xuống đất...\"" },
+          { href: "nhan-vat/tran-thu-do.html", iconClass: "icon-official", icon: "🧠", roleClass: "role-official", role: "Thái Sư — Kiến Trúc Sư Trưởng", name: "Trần Thủ Độ", desc: "Sắp đặt cuộc nhường ngôi 1225, ép chết vua cũ Lý Huệ Tông, giữ phép nghiêm. \"Đầu tôi chưa rơi xuống đất...\"" },
           { href: "nhan-vat/tran-thi-dung.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Linh Từ Quốc Mẫu", name: "Trần Thị Dung", desc: "Vợ Trần Thủ Độ, anh hùng hậu phương kháng Mông Cổ 1258" },
           { href: "nhan-vat/ly-chieu-hoang.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Hoàng Hậu Đầu Tiên · Vợ Đầu", name: "Lý Chiêu Hoàng", desc: "Nữ hoàng cuối nhà Lý, nhường ngôi 1225. Bị phế 1237, tái giá với Lê Phụ Trần" },
-          { href: "nhan-vat/le-phu-tran.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Dũng Tướng · Cứu Chúa", name: "Lê Phụ Trần", desc: "Xé ván thuyền che tên cứu vua tại Bình Lệ Nguyên 1258. Được giao gả Lý Chiêu Hoàng" },
+          { href: "nhan-vat/le-phu-tran.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Dũng Tướng · Cứu Chúa", name: "Lê Phụ Trần", desc: "Can vua lui ở Bình Lệ Nguyên 1258, đi sau lấy ván thuyền che tên. Được vua gả công chúa Chiêu Thánh" },
           {
             href: "nhan-vat/tran-lieu.html",
             iconStyle: "background:rgba(180,83,9,0.1); color:#b45309; border:1px solid rgba(180,83,9,0.25);", icon: "⚠️",
-            roleStyle: "color:#b45309;", role: "An Sinh Vương · Anh trai vua Thái Tông",
-            name: "Trần Liễu", desc: "Bị cướp vợ 1237. Lời nguyền \"lấy lại thiên hạ\" → người con là Trần Quốc Tuấn"
+            roleStyle: "color:#b45309;", role: "Yên Sinh Vương · Anh trai vua Thái Tông",
+            name: "Trần Liễu", desc: "Mất vợ về tay em 1237, nổi quân rồi hàng. Dặn con là Trần Quốc Tuấn giành thiên hạ, con không nghe"
           }
         ]
       },
