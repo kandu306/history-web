@@ -356,7 +356,7 @@ const DYNASTY_DATA = [
         },
         officials: [
           { href: "nhan-vat/tran-quang-khai.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thượng Tướng Thái Sư", name: "Trần Quang Khải", desc: "Thắng trận Chương Dương 1285. Tác giả bài thơ ngày trở lại kinh" },
-          { href: "nhan-vat/an-tu-cong-chua.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Công Chúa · Hy Sinh Thầm Lặng", name: "An Tư Công Chúa", desc: "Em gái Trần Thánh Tông. Dâng vào doanh trại Thoát Hoan 1285 — mua thời gian rút lui" }
+          { href: "nhan-vat/an-tu-cong-chua.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Công Chúa Nhà Trần", name: "An Tư Công Chúa", desc: "Em gái út Trần Thánh Tông. Bị đưa đến Thoát Hoan đầu năm 1285 để làm nhẹ nạn nước" }
         ]
       },
       {
@@ -369,8 +369,8 @@ const DYNASTY_DATA = [
         },
         officials: [
           { href: "nhan-vat/tran-hung-dao.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Quốc Công Tiết Chế · Tổng Chỉ Huy", name: "Trần Hưng Đạo", desc: "Quốc công tiết chế, thắng Bạch Đằng 1288. Tác giả Hịch tướng sĩ; không làm theo lời cha giành ngôi" },
-          { href: "nhan-vat/tran-khanh-du.html", iconClass: "icon-official", icon: "⚓", roleClass: "role-official", role: "Nhân Huệ Vương · Đề Đốc Thủy Quân", name: "Trần Khánh Dư", desc: "Tiêu diệt đoàn thuyền lương Mông Cổ tại Vân Đồn (1288) — nước cờ quyết định" },
-          { href: "nhan-vat/tran-quoc-toan.html", iconClass: "icon-official", icon: "🏴", roleClass: "role-official", role: "Hoài Văn Hầu · Anh Hùng Thiếu Niên", name: "Trần Quốc Toản", desc: "15 tuổi bóp nát quả cam · Tự lập 1.000 quân · Hy sinh 18 tuổi" },
+          { href: "nhan-vat/tran-khanh-du.html", iconClass: "icon-official", icon: "⚓", roleClass: "role-official", role: "Nhân Huệ Vương · Đề Đốc Thủy Quân", name: "Trần Khánh Dư", desc: "Đánh tan thuyền lương quân Nguyên ở Vân Đồn; cũng bị sử chê tham" },
+          { href: "nhan-vat/tran-quoc-toan.html", iconClass: "icon-official", icon: "🏴", roleClass: "role-official", role: "Hoài Văn Hầu · Anh Hùng Thiếu Niên", name: "Trần Quốc Toản", desc: "Bóp nát quả cam ở Bình Than · Lập quân hơn nghìn người với cờ sáu chữ" },
           {
             href: "nhan-vat/tran-ich-tac.html",
             cardClass: "official-card", cardStyle: "border-color:rgba(155,28,28,0.25); background:rgba(155,28,28,0.04);",
@@ -378,10 +378,10 @@ const DYNASTY_DATA = [
             roleStyle: "color:#9b1c1c;", role: "Chiêu Quốc Vương → Phản Quốc",
             name: "Trần Ích Tắc", desc: "Hàng quân Nguyên 1285, được phong An Nam quốc vương · Đương thời gọi là \"Ả Trần\""
           },
-          { href: "nhan-vat/tran-nhat-duat.html", iconClass: "icon-official", icon: "🏯", roleClass: "role-official", role: "Chiêu Văn Vương · Quái Kiệt Ngoại Giao", name: "Trần Nhật Duật", desc: "Dẹp loạn không đổ máu — tay không vào sào huyệt. Trận Hàm Tử dùng tàn quân Tống làm đòn tâm lý" },
-          { href: "nhan-vat/pham-ngu-lao.html", iconClass: "icon-official", icon: "🗡️", roleClass: "role-official", role: "Điện Súy Thượng Tướng Quân", name: "Phạm Ngũ Lão", desc: "Từ người đan sọt thành Đại tướng bất bại · Con rể Trần Hưng Đạo · Tác giả \"Thuật hoài\"" },
-          { href: "nhan-vat/tran-binh-trong.html", iconClass: "icon-official", icon: "🔥", roleClass: "role-official", role: "Danh Tướng · Khí Tiết Bất Diệt", name: "Trần Bình Trọng", desc: "\"Ta thà làm ma nước Nam, chứ không thèm làm vương đất Bắc!\" · Hy sinh 26 tuổi ở bãi Thiên Mạc" },
-          { href: "nhan-vat/yet-kieu-da-tuong.html", iconClass: "icon-official", icon: "⚓", roleClass: "role-official", role: "Gia Nô Hưng Đạo Vương · Người Hùng Vô Danh", name: "Yết Kiêu & Dã Tượng", desc: "Đục thuyền giặc dưới đáy sông · Cắm thuyền đợi chủ tướng ở Bãi Tân lúc giặc truy sát" },
+          { href: "nhan-vat/tran-nhat-duat.html", iconClass: "icon-official", icon: "🏯", roleClass: "role-official", role: "Chiêu Văn Vương · Quái Kiệt Ngoại Giao", name: "Trần Nhật Duật", desc: "Thu phục Trịnh Giác Mật không tốn mũi tên. Ở Hàm Tử có người Tống cùng đánh" },
+          { href: "nhan-vat/pham-ngu-lao.html", iconClass: "icon-official", icon: "🗡️", roleClass: "role-official", role: "Điện Súy Thượng Tướng Quân", name: "Phạm Ngũ Lão", desc: "Điện súy thượng tướng quân · Con rể nuôi Trần Hưng Đạo · Tác giả \"Thuật hoài\"" },
+          { href: "nhan-vat/tran-binh-trong.html", iconClass: "icon-official", icon: "🔥", roleClass: "role-official", role: "Danh Tướng · Khí Tiết Bất Diệt", name: "Trần Bình Trọng", desc: "\"Thà làm ma nước Nam chứ không làm vương đất Bắc\" · Mất năm 1285" },
+          { href: "nhan-vat/yet-kieu-da-tuong.html", iconClass: "icon-official", icon: "⚓", roleClass: "role-official", role: "Gia Nô Hưng Đạo Vương · Người Hùng Vô Danh", name: "Yết Kiêu & Dã Tượng", desc: "Giữ thuyền đợi chủ ở Bãi Tân; can Hưng Đạo Vương đừng làm theo kế giành ngôi" },
           { href: "nhan-vat/huyen-tran-cong-chua.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Công Chúa · Đóa Hoa Mở Cõi", name: "Huyền Trân Công Chúa", desc: "Gả cho vua Chiêm Chế Mân, mang về 2 châu Ô Lý (Huế ngày nay) không tốn một giọt máu" }
         ]
       },
