@@ -352,10 +352,10 @@ const DYNASTY_DATA = [
           crown: "👑", title: "Anh Hùng Thầm Lặng · Người Dọn Đường Vĩ Đại",
           name: "Trần Thánh Tông", realName: "Trần Hoảng · 1240 – 1290 SCN",
           years: "📅 1258 – 1278 (trị vì)",
-          note: "Xóa thù nhà để đoàn kết gia tộc. Tổ chức Hội nghị Diên Hồng. Thái Thượng Hoàng trụ cột trong cả 3 lần kháng chiến."
+          note: "Giữ hòa thuận trong tôn thất. Làm thượng hoàng qua hai lần chống Nguyên, mở hội nghị Diên Hồng, đốt hòm biểu xin hàng."
         },
         officials: [
-          { href: "nhan-vat/tran-quang-khai.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thượng Tướng Thái Sư", name: "Trần Quang Khải", desc: "Đại thắng Chương Dương – Hàm Tử (1285). Tác giả Tụng giá hoàn kinh sư" },
+          { href: "nhan-vat/tran-quang-khai.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thượng Tướng Thái Sư", name: "Trần Quang Khải", desc: "Thắng trận Chương Dương 1285. Tác giả bài thơ ngày trở lại kinh" },
           { href: "nhan-vat/an-tu-cong-chua.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Công Chúa · Hy Sinh Thầm Lặng", name: "An Tư Công Chúa", desc: "Em gái Trần Thánh Tông. Dâng vào doanh trại Thoát Hoan 1285 — mua thời gian rút lui" }
         ]
       },
@@ -365,10 +365,10 @@ const DYNASTY_DATA = [
           crown: "👑", title: "Điều Ngự Giác Hoàng · Vua Của Các Vị Vua",
           name: "Trần Nhân Tông", realName: "Trần Khâm · 1258 – 1308 SCN",
           years: "📅 1278 – 1293 (trị vì)",
-          note: "Lãnh đạo đánh tan Mông Cổ 2 lần. Đốt rương thư đầu hàng — đại xá toàn quốc. Nhường ngôi tuổi 35, lập Thiền phái Trúc Lâm Yên Tử. \"Cư trần lạc đạo.\""
+          note: "Làm vua qua hai lần chống Nguyên. Truyền ngôi năm 1293, tu ở Yên Tử, tổ thứ nhất phái Trúc Lâm. \"Cư trần lạc đạo.\""
         },
         officials: [
-          { href: "nhan-vat/tran-hung-dao.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Quốc Công Tiết Chế · Tổng Chỉ Huy", name: "Trần Hưng Đạo", desc: "Thiên tài quân sự — chỉ huy 3 lần kháng chiến. Tác giả Hịch Tướng Sĩ bất hủ" },
+          { href: "nhan-vat/tran-hung-dao.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Quốc Công Tiết Chế · Tổng Chỉ Huy", name: "Trần Hưng Đạo", desc: "Quốc công tiết chế, thắng Bạch Đằng 1288. Tác giả Hịch tướng sĩ; không làm theo lời cha giành ngôi" },
           { href: "nhan-vat/tran-khanh-du.html", iconClass: "icon-official", icon: "⚓", roleClass: "role-official", role: "Nhân Huệ Vương · Đề Đốc Thủy Quân", name: "Trần Khánh Dư", desc: "Tiêu diệt đoàn thuyền lương Mông Cổ tại Vân Đồn (1288) — nước cờ quyết định" },
           { href: "nhan-vat/tran-quoc-toan.html", iconClass: "icon-official", icon: "🏴", roleClass: "role-official", role: "Hoài Văn Hầu · Anh Hùng Thiếu Niên", name: "Trần Quốc Toản", desc: "15 tuổi bóp nát quả cam · Tự lập 1.000 quân · Hy sinh 18 tuổi" },
           {
@@ -376,7 +376,7 @@ const DYNASTY_DATA = [
             cardClass: "official-card", cardStyle: "border-color:rgba(155,28,28,0.25); background:rgba(155,28,28,0.04);",
             iconStyle: "background:rgba(155,28,28,0.12); color:#9b1c1c; border:1px solid rgba(155,28,28,0.3);", icon: "⚠️",
             roleStyle: "color:#9b1c1c;", role: "Chiêu Quốc Vương → Phản Quốc",
-            name: "Trần Ích Tắc", desc: "Đầu hàng Mông Cổ 1285 · \"Ả Trần\" · Tương phản với Trần Hưng Đạo"
+            name: "Trần Ích Tắc", desc: "Hàng quân Nguyên 1285, được phong An Nam quốc vương · Đương thời gọi là \"Ả Trần\""
           },
           { href: "nhan-vat/tran-nhat-duat.html", iconClass: "icon-official", icon: "🏯", roleClass: "role-official", role: "Chiêu Văn Vương · Quái Kiệt Ngoại Giao", name: "Trần Nhật Duật", desc: "Dẹp loạn không đổ máu — tay không vào sào huyệt. Trận Hàm Tử dùng tàn quân Tống làm đòn tâm lý" },
           { href: "nhan-vat/pham-ngu-lao.html", iconClass: "icon-official", icon: "🗡️", roleClass: "role-official", role: "Điện Súy Thượng Tướng Quân", name: "Phạm Ngũ Lão", desc: "Từ người đan sọt thành Đại tướng bất bại · Con rể Trần Hưng Đạo · Tác giả \"Thuật hoài\"" },
