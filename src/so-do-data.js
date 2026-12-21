@@ -404,9 +404,9 @@ const DYNASTY_DATA = [
           crown: "👑", title: "Minh Quân Tự Chặt Cột Thu Lôi",
           name: "Trần Minh Tông", realName: "Trần Mạnh · 1300 – 1357 SCN",
           years: "📅 1314 – 1329 (trị vì)",
-          note: "Chính sách văn trị xuất sắc, trọng dụng hiền tài. Sai lầm lịch sử 1328: nghe lời nịnh thần, bức tử cha vợ Trần Quốc Chẩn — chặt đứt \"cột thu lôi\" của triều đại."
+          note: "Được khen trung hậu, giữ phép nước. Năm 1328 tin lời vu cáo, bắt cha vợ là Trần Quốc Chẩn phải chết; vài năm sau mới rõ là oan."
         },
-        officials: [{ noOfficials: "Vụ án Trần Quốc Chẩn (1328): nịnh thần Trần Khắc Chung khai thác điểm mù của vua" }]
+        officials: [{ noOfficials: "Vụ án Trần Quốc Chẩn (1328): Văn Hiến hầu mua lời vu cáo, Trần Khắc Chung khuyên vua ra tay" }]
       },
       {
         king: {
@@ -414,7 +414,7 @@ const DYNASTY_DATA = [
           crown: "👑", title: "Quân Cờ Trên Bàn Cờ",
           name: "Trần Hiến Tông", realName: "Trần Vượng · 1319 – 1341 SCN",
           years: "📅 1329 – 1341 (trị vì)",
-          note: "Lên ngôi năm 10 tuổi sau vụ án Trần Quốc Chẩn. Thượng hoàng Minh Tông nắm toàn bộ thực quyền. Mất năm 22 tuổi không con trai — mở đường cho Trần Dụ Tông lên ngôi."
+          note: "Lên ngôi năm 1329 khi còn nhỏ, sau vụ án Trần Quốc Chẩn. Thượng hoàng Minh Tông quyết việc nước. Mất năm 1341, thọ 23 tuổi."
         },
         officials: [{ noOfficials: "Chưa bao giờ thực sự cầm quyền; Thượng hoàng Minh Tông quyết hết mọi việc" }]
       },
@@ -427,10 +427,10 @@ const DYNASTY_DATA = [
           name: "Trần Dụ Tông", nameStyle: "color:white;",
           realName: "Trần Hạo · 1336 – 1369 SCN", realNameStyle: "color:#d6d3d1;",
           years: "📅 1341 – 1369 (trị vì)", yearsStyle: "background:rgba(0,0,0,0.3); color:#fca5a5;",
-          note: "28 năm trị vì = 28 năm ăn chơi trác táng. Đánh bạc, bỏ bê triều chính, tướng lĩnh bất lực trước Chiêm Thành. Băng hà không con trai — mở ra cuộc tranh vị khốc liệt.", noteStyle: "color:#d6d3d1;"
+          note: "Buổi đầu chính sự tốt, từ đời Đại Trị chơi bời quá độ. Mất mùa, giặc cướp nhiều. Mất không con, để chiếu đón Dương Nhật Lễ vào nối ngôi.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/chu-van-an.html", iconClass: "icon-advisor", icon: "🎓", roleClass: "role-advisor", role: "Quốc Tử Giám Tế Tửu · Vạn Thế Sư Biểu", name: "Chu Văn An", desc: "Dâng Thất Trảm Sớ đòi chém 7 nịnh thần — không được, từ quan lên núi. Biểu tượng khí tiết sĩ phu Đại Việt" }
+          { href: "nhan-vat/chu-van-an.html", iconClass: "icon-advisor", icon: "🎓", roleClass: "role-advisor", role: "Tư Nghiệp Quốc Tử Giám", name: "Chu Văn An", desc: "Tư nghiệp Quốc Tử Giám, dâng sớ xin chém bảy kẻ nịnh, không được đáp, treo mũ về Chí Linh" }
         ]
       },
       {
