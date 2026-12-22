@@ -440,9 +440,9 @@ const DYNASTY_DATA = [
           crown: "👑",
           title: "Cái Áo Không Làm Nên Thầy Tu", titleStyle: "color:#c4b5fd;",
           name: "Dương Nhật Lễ", nameStyle: "color:white;",
-          realName: "Trần Nhật Lễ · ~1349 – 1371 SCN", realNameStyle: "color:#ddd6fe;",
+          realName: "Trần Nhật Lễ · ? – 1370 SCN", realNameStyle: "color:#ddd6fe;",
           years: "📅 1369 – 1370 (trị vì)", yearsStyle: "background:rgba(0,0,0,0.3); color:#c4b5fd;",
-          note: "Con nhà hát xướng mang danh hoàng tộc. Khi vừa lên ngôi lập tức trả thù — đổi quốc hiệu, giết tông thất. Bị lật đổ sau 14 tháng bởi Trần Nghệ Tông.", noteStyle: "color:#ddd6fe;"
+          note: "Con người phường hát, được Cung Túc Vương nhận làm con. Giết thái hậu Hiển Từ, muốn đổi về họ Dương. Năm 1370 bị các hoàng thân phế rồi giết.", noteStyle: "color:#ddd6fe;"
         },
         officials: [{ noOfficials: "Chính biến ngắn ngủi; không có hồ sơ quan thần được ghi nhận" }]
       },
@@ -453,13 +453,13 @@ const DYNASTY_DATA = [
           crown: "👑",
           title: "Kẻ Đào Huyệt Cho Gia Tộc", titleStyle: "color:#fca5a5;",
           name: "Trần Nghệ Tông", nameStyle: "color:white;",
-          realName: "Trần Phủ · 1321 – 1395 SCN", realNameStyle: "color:#d6d3d1;",
-          years: "📅 1370 – 1372 (trị vì); Thái thượng hoàng 1372–1395", yearsStyle: "background:rgba(0,0,0,0.3); color:#fca5a5;",
-          note: "Lên ngôi sau khi lật đổ Dương Nhật Lễ. Nhường ngôi sớm nhưng nắm thực quyền 25 năm. Sai lầm chí mạng: một tay nâng đỡ Hồ Quý Ly — người sẽ xóa sổ nhà Trần.", noteStyle: "color:#d6d3d1;"
+          realName: "Trần Phủ · 1321 – 1394 SCN", realNameStyle: "color:#d6d3d1;",
+          years: "📅 1370 – 1372 (trị vì); Thái thượng hoàng 1372–1394", yearsStyle: "background:rgba(0,0,0,0.3); color:#fca5a5;",
+          note: "Lên ngôi sau khi phế Dương Nhật Lễ. Nhường ngôi năm 1372, vẫn quyết việc nước đến khi mất. Tin dùng Lê Quý Ly, người về sau lấy ngôi nhà Trần.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/tran-khat-chan.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thượng Tướng · Ngôi Sao Băng Cuối Cùng", name: "Trần Khát Chân", desc: "Hạ Chế Bồng Nga tại Hải Triều (1390). Lập mưu ám sát Hồ Quý Ly nhưng thất bại — bị xử tử cùng hơn 370 người năm 1399" },
-          { href: "nhan-vat/che-bong-nga.html", cardClass: "official-card enemy-card", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy", role: "Vua Chiêm Thành · Ngoại Xâm", name: "Chế Bồng Nga", desc: "3 lần đốt phá Thăng Long (1371–1389) — ác mộng của cuối Nhà Trần. Bị Trần Khát Chân hạ tại Hải Triều năm 1390" }
+          { href: "nhan-vat/tran-khat-chan.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thượng Tướng · Ngôi Sao Băng Cuối Cùng", name: "Trần Khát Chân", desc: "Giết được Chế Bồng Nga ở Hải Triều (1390). Năm 1399 mưu trừ Hồ Quý Ly không thành, bị giết cùng hơn 370 người" },
+          { href: "nhan-vat/che-bong-nga.html", cardClass: "official-card enemy-card", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy", role: "Vua Chiêm Thành · Ngoại Xâm", name: "Chế Bồng Nga", desc: "Nhiều lần đánh vào Đại Việt, có lúc vào tận Thăng Long, thắng Trần Duệ Tông năm 1377. Tử trận ở Hải Triều năm 1390" }
         ]
       }
     ]
@@ -485,7 +485,7 @@ const DYNASTY_DATA = [
           name: "Bộ Ba Vua Bù Nhìn", nameStyle: "color:white;",
           realName: "Trần Phế Đế · Trần Thuận Tông · Trần Thiếu Đế", realNameStyle: "color:#d6d3d1;",
           years: "📅 1377 – 1400 SCN", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
-          note: "Ba mảnh đời bi thảm khép lại 175 năm Nhà Trần. Phế Đế bị cha ruột bức tử. Thuận Tông bị cha vợ thắt cổ. Thiếu Đế bị ông ngoại cướp ngôi khi 3 tuổi — chính thức chấm dứt triều đại.", noteStyle: "color:#d6d3d1;"
+          note: "Phế Đế bị bác là thượng hoàng Nghệ Tông cho thắt cổ. Thuận Tông bị cha vợ sai người giết. Thiếu Đế lên ngôi lúc 3 tuổi, mất ngôi về tay ông ngoại năm 1400.", noteStyle: "color:#d6d3d1;"
         },
         officials: [{ noOfficials: "Nạn nhân cấu trúc. Không có thực quyền; Hồ Quý Ly kiểm soát toàn bộ triều đình" }]
       }
