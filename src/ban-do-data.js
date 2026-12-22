@@ -519,7 +519,8 @@ const DATABASE = {
     period: "1407 – 1413 SCN",
     desc: "Vương triều kháng chiến do Giản Định Đế Trần Ngỗi và Trùng Quang Đế Trần Quý Khoáng lãnh đạo chống quân Minh xâm lược. Thắng lớn ở trận Bô Cô (1408) lẫy lừng nhưng rồi bị rạn nứt do Giản Định Đế nghi kỵ sát hại Đặng Tất và Nguyễn Cảnh Chân.",
     lessons: [
-      { name: "Nhà Hậu Trần — Kháng Chiến Bi Tráng 4 Năm", url: "bai-hoc/nha-hau-tran.html" }
+      { name: "Chương 1: Giản Định Đế và trận Bô Cô", url: "bai-hoc/nha-hau-tran.html" },
+      { name: "Chương 2: Trùng Quang Đế", url: "bai-hoc/nha-hau-tran-trung-quang.html" }
     ],
     figures: [
       { name: "Giản Định Đế",     url: "nhan-vat/tran-ngoi.html",        role: "king"     },
