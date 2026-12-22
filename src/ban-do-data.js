@@ -527,7 +527,8 @@ const DATABASE = {
       { name: "Trùng Quang Đế",   url: "nhan-vat/tran-quy-khoang.html", role: "king"     },
       { name: "Đặng Tất",          url: "nhan-vat/dang-tat.html",         role: "official" },
       { name: "Nguyễn Cảnh Chân", url: "nhan-vat/nguyen-canh-chan.html", role: "official" },
-      { name: "Nguyễn Cảnh Dị",   url: "nhan-vat/nguyen-canh-di.html",   role: "official" }
+      { name: "Nguyễn Cảnh Dị",   url: "nhan-vat/nguyen-canh-di.html",   role: "official" },
+      { name: "Đặng Dung",          url: "nhan-vat/dang-dung.html",        role: "official" }
     ],
     lineConnections: []
   },

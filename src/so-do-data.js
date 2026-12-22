@@ -570,7 +570,7 @@ const DYNASTY_DATA = [
         },
         officials: [
           { href: "nhan-vat/dang-tat.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Quốc Công · Đại tướng", name: "Đặng Tất", desc: "Tướng tài Nhà Hậu Trần, chỉ huy đại thắng Bô Cô (12/1408) đánh tan quân Minh. Bị Giản Định Đế nghi kỵ sát hại năm 1409." },
-          { href: "nhan-vat/nguyen-canh-chan.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Tán Tương Quân Vụ · Đại thần", name: "Nguyễn Cảnh Chân", desc: "Mưu sĩ, đại thần trụ cột Nhà Hậu Trần cùng Đặng Tất tạo nên chiến thắng Bô Cô. Bị Giản Định Đế giết hại cùng Đặng Tất." }
+          { href: "nhan-vat/nguyen-canh-chan.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Tham Mưu Quân Sự", name: "Nguyễn Cảnh Chân", desc: "Mưu sĩ, đại thần trụ cột Nhà Hậu Trần cùng Đặng Tất tạo nên chiến thắng Bô Cô. Bị Giản Định Đế giết hại cùng Đặng Tất." }
         ]
       },
       {
@@ -585,7 +585,8 @@ const DYNASTY_DATA = [
           note: "Cháu nội vua Trần Nghệ Tông. Được Đặng Dung & Nguyễn Cảnh Dị rước lên ngôi năm 1409. Hàn gắn nghĩa quân, tôn Giản Định Đế làm Thái Thượng Hoàng, kiên cường kháng Minh đến phút cuối rồi tuẫn tiết.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/nguyen-canh-di.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Danh Tướng · Tán Tương Quân Vụ", name: "Nguyễn Cảnh Dị", desc: "Con trai Nguyễn Cảnh Chân. Gạt thù riêng phò Trùng Quang Đế tiếp tục kháng Minh. Bị giặc bắt 1413, chửi mắng quân Minh vuốt mặt rồi hy sinh bi tráng." }
+          { href: "nhan-vat/nguyen-canh-di.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thái Bảo", name: "Nguyễn Cảnh Dị", desc: "Con trai Nguyễn Cảnh Chân. Gạt thù riêng phò Trùng Quang Đế tiếp tục kháng Minh. Bị bắt đầu năm 1414, mắng thẳng vào mặt Trương Phụ rồi bị giết." },
+          { href: "nhan-vat/dang-dung.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Đồng Bình Chương Sự", name: "Đặng Dung", desc: "Con trai Đặng Tất. Phò Trùng Quang Đế, đêm đánh úp dinh Trương Phụ ở Thái Đà năm 1413." }
         ]
       }
     ]

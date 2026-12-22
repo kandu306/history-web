@@ -36,3 +36,17 @@ Lịch sử Việt Nam, tập 3, Tạ Ngọc Liễn chủ biên, NXB Khoa học 
   Trang ghi "sang phương bắc".
 - Người gửi thư năm 1391 được coi là cùng một Đặng Tất (trùng tên, Châu Hóa,
   cùng Hoàng Hối Khanh); ĐVSKTT không nói thẳng.
+
+## Đợt 2: Trùng Quang, Cảnh Chân, Cảnh Dị, Đặng Dung
+
+Nguồn thêm: ĐVSKTT tr. 41–42 (lời tổng luận), 415, 437, 443; LSVN3 tr. 83–95.
+
+- Cha Trùng Quang: tr. 462 in "Mẫn Vương Ngọc"; tr. 420 chép Trang Định đại vương Ngạc bị giết rồi giáng làm Mẫn vương. Coi là một người.
+- Nguyễn Cảnh Chân tr. 415 (tiến cử, 1389), tr. 437 và 443 (thời Hồ) và thời Hậu Trần: sử không nói thẳng là một người; trang coi là một và ghi rõ.
+- Nguyễn Cảnh Dị, Đặng Dung bị bắt: Toàn thư (tr. 469) ghi "tháng 2" sau việc tháng 10/1413; Minh sử kỷ sự bản mạt ghi tháng Giêng 1414.
+- Đặng Dung chết: Toàn thư chỉ kể vua và Nguyễn Súy nhảy xuống nước; Cương mục nói Đặng Dung chết theo.
+- Kết cục vua và Súy: Minh Thái Tông thực lục chép bị giải về Yên Kinh rồi giết (tháng 8/1414).
+- Đích giải đi: LSVN3 ghi Yên Kinh, chú thích bản Toàn thư sửa là Kim Lăng.
+- Nguyệt Thường 1411: chỉ sử nhà Minh chép.
+- Bài thơ "Cảm hoài" mang tên Đặng Dung: chưa kiểm từ nguồn gốc, chưa đưa lên trang.
+- Chú thích ĐVSKTT tr. 483 (Minh sử): Lê Lợi từng làm Kim ngô tướng quân của Trần Quý Khoáng; chưa đưa lên trang.
