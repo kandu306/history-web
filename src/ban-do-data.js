@@ -77,7 +77,7 @@ const NODES_CONFIG = [
     tagLabel: "Cải cách vượt thời đại", tagColor: "#9b1c1c",
     period: "1400–1407 SCN",
     title: "Nhà Hồ — Sụp Đổ Vì Mất Lòng Dân",
-    subtitle: "Tiền giấy, hạn điền, súng thần công — không có lòng dân"
+    subtitle: "Tiền giấy, hạn điền, sổ hộ — thua quân Minh năm 1407"
   },
   {
     id: "nha_hau_tran",
@@ -498,10 +498,11 @@ const DATABASE = {
     lessons: [
       { name: "Nhà Hồ — Tổng Quan", url: "bai-hoc/nha-ho-tong-quan.html" },
       { name: "Chương 1: Lấy Ngôi Và Dựng Lại Phép Nước", url: "bai-hoc/nha-ho-chap1.html" },
-      { name: "Kháng Chiến Chống Minh (1407)", url: "bai-hoc/nha-ho-sup-do-1407.html" }
+      { name: "Chương 2: Chống Quân Minh (1405–1407)", url: "bai-hoc/nha-ho-sup-do-1407.html" }
     ],
     figures: [
       { name: "Hồ Quý Ly",       url: "nhan-vat/ho-quy-ly.html",       role: "king"     },
+      { name: "Hồ Hán Thương",   url: "nhan-vat/ho-han-thuong.html",   role: "king"     },
       { name: "Hồ Nguyên Trừng", url: "nhan-vat/ho-nguyen-trung.html", role: "official" }
     ],
     lineConnections: []

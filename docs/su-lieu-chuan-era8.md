@@ -30,3 +30,19 @@ Lịch sử Việt Nam, tập 3, Tạ Ngọc Liễn chủ biên, NXB Khoa học 
   Thi nghĩa bằng quốc âm. Câu này còn trên sơ đồ (sửa ở đợt 3).
 - Tháng bị bắt: LSVN3 tr. 60 cũng chép tháng 11/1407. Mốc "giữa năm" dựa vào
   Minh sử (dẫn ở chú thích ĐVSKTT tr. 453, tháng 6).
+
+## Đợt 2
+
+| Dữ kiện | Nguồn |
+|---|---|
+| Cớ Thiêm Bình, sứ giả dò xét, đòi đất | LSVN3 tr. 49–50; ĐVSKTT tr. 440–442 |
+| Chuẩn bị phòng giữ, bàn đánh hay hòa | LSVN3 tr. 50–52; ĐVSKTT tr. 441–444 |
+| Chiến tranh 1406–1407 | ĐVSKTT tr. 445–454; LSVN3 tr. 52–60 |
+| Hồ Nguyên Trừng | ĐVSKTT tr. 424, 431, 433, 442, 444–454, 464 |
+| Hồ Hán Thương | ĐVSKTT tr. 433–454 |
+
+- Quân số 80 vạn: cả ĐVSKTT tr. 447 và LSVN3 tr. 55 đều chép; trang ghi là con số
+  không coi là chắc.
+- Năm sinh, năm mất Nguyên Trừng và việc làm súng cho nhà Minh: chưa đọc được
+  nguồn. "Mộng ông tập" (chú thích ĐVSKTT tr. 565) và "Nam Ông mộng lục" (thư mục
+  LSVN tập 2).

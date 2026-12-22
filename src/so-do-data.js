@@ -525,11 +525,24 @@ const DYNASTY_DATA = [
           name: "Hồ Quý Ly", nameStyle: "color:white;",
           realName: "Lê Quý Ly → Hồ Quý Ly · 1336 – 1407 SCN", realNameStyle: "color:#d6d3d1;",
           years: "📅 1400 – 1401 (trị vì) · 30 năm nắm quyền thực sự", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
-          note: "Tầm nhìn cải cách vượt thế kỷ: tiền giấy, hạn điền, thi chữ Nôm. Nhưng cướp ngôi bằng máu, cai trị bằng sợ hãi. Khi nhà Minh đến, không ai đứng ra bảo vệ ông.", noteStyle: "color:#d6d3d1;"
+          note: "Tầm nhìn cải cách vượt thế kỷ: tiền giấy, hạn điền, sổ hộ, phép thi mới. Nhưng lấy ngôi bằng máu và dùng hình phạt nặng. Năm 1407 nhà Hồ thua quân Minh, ông bị bắt.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/ho-nguyen-trung.html", iconClass: "icon-official", icon: "⚙️", roleClass: "role-official", role: "Tướng quốc · Kỹ sư thiên tài", name: "Hồ Nguyên Trừng", desc: "Con trai cả — chế tạo súng thần công tiên tiến nhất Đông Nam Á. Tự nhường ngôi thái tử cho em. Câu nói bất hủ: \"Thần không sợ đánh, chỉ sợ lòng dân không theo.\"" }
+          { href: "nhan-vat/ho-nguyen-trung.html", iconClass: "icon-official", icon: "⚙️", roleClass: "role-official", role: "Tả tướng quốc", name: "Hồ Nguyên Trừng", desc: "Con trưởng Hồ Quý Ly, cầm quân chống Minh. Ông nói: \"Thần không ngại đánh, chỉ sợ lòng dân có theo hay không theo thôi.\"" }
         ]
+      },
+      {
+        king: {
+          href: "nhan-vat/ho-han-thuong.html",
+          cardStyle: "border-color: rgba(155,28,28,0.5); background: linear-gradient(135deg, #0d0505 0%, #1a0505 100%); color: white;",
+          crown: "👑",
+          title: "Vua Thứ Hai Nhà Hồ", titleStyle: "color:#fca5a5;",
+          name: "Hồ Hán Thương", nameStyle: "color:white;",
+          realName: "Con Hồ Quý Ly, cháu ngoại Trần Minh Tông", realNameStyle: "color:#d6d3d1;",
+          years: "📅 Trị vì: 1400 – 1407", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
+          note: "Lên ngôi cuối năm 1400, cùng thượng hoàng coi chính sự. Thời ông có sổ hộ, đường thiên lý và cuộc chiến chống Minh. Bị bắt năm 1407.", noteStyle: "color:#d6d3d1;"
+        },
+        officials: []
       }
     ]
   },
