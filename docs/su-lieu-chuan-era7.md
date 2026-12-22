@@ -22,3 +22,10 @@ Nguồn: Đại Việt sử ký toàn thư, bản NXB Thời Đại 2013. Số t
 
 - Ngày Chiêu Hoàng nhường ngôi: Toàn thư (kỷ Lý, tr. 262) ghi ngày 11 tháng
   Chạp; kỷ Trần (tr. 264) ghi ngày 12. Trang chỉ ghi "tháng 12".
+
+## Trang sự kiện 1288: chỗ Toàn thư chép lẫn (không đưa lên trang)
+
+- Toàn thư (tr. 314–315) chép thuyền lương Trương Văn Hổ đến Bạch Đằng và đắm trên cọc, bắt được Áo Lỗ Xích, Thoát Hoan bị thổ quan bắt đem dâng.
+- Chú thích bản dịch và Nguyên sử: Văn Hổ mất thuyền từ tháng 12 năm Đinh Hợi rồi chạy về Quỳnh Châu; Áo Lỗ Xích là tướng bộ, không ở Bạch Đằng; Thoát Hoan chạy thoát, không bị bắt.
+- Trang sự kiện chỉ giữ phần cọc, con nước, việc bắt Ô Mã Nhi.
+- Hướng đi của thủy quân Ô Mã Nhi: Toàn thư chép đến Bạch Đằng để đón thuyền lương; trang theo hướng đang rút về nước (chú thích bản dịch, dẫn Nguyên sử và An Nam chí lược, tr. 315).
