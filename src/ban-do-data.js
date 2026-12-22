@@ -494,9 +494,10 @@ const DATABASE = {
     category: "Triều đại",
     title: "Nhà Hồ (Đại Ngu)",
     period: "1400 – 1407 SCN",
-    desc: "Triều đại ngắn nhất nhưng cải cách nhất lịch sử Việt Nam. Hồ Quý Ly đưa ra tiền giấy, hạn điền, thi chữ Nôm đi trước thời đại 200 năm. Sụp đổ chỉ sau 7 năm vì không có lòng dân — khi nhà Minh đến, không ai đứng ra bảo vệ.",
+    desc: "Bảy năm, hai đời vua. Hồ Quý Ly và con đổi nhiều phép nước: tiền giấy, hạn ruộng, sổ hộ, thuế mới. Năm 1407 nhà Hồ thua quân Minh, trong lúc lòng nhiều người đã xa triều đình.",
     lessons: [
       { name: "Nhà Hồ — Tổng Quan", url: "bai-hoc/nha-ho-tong-quan.html" },
+      { name: "Chương 1: Lấy Ngôi Và Dựng Lại Phép Nước", url: "bai-hoc/nha-ho-chap1.html" },
       { name: "Kháng Chiến Chống Minh (1407)", url: "bai-hoc/nha-ho-sup-do-1407.html" }
     ],
     figures: [
