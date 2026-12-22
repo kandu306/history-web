@@ -796,6 +796,25 @@
             "text": "1409–1414 · Chương 2: Trùng Quang Đế đánh đến cùng"
           }
         ]
+      },
+      {
+        "label": "📅 Sự kiện nổi bật",
+        "labelClass": "text-[10px] font-bold uppercase tracking-[0.12em] text-[#b45309] mb-2.5",
+        "chipClass": "era-chip-lesson",
+        "items": [
+          {
+            "href": "bai-hoc/tran-bo-co-1408.html",
+            "text": "1408 · Trận Bô Cô"
+          },
+          {
+            "href": "bai-hoc/vu-giet-dang-tat-1409.html",
+            "text": "1409 · Giết Đặng Tất Và Nguyễn Cảnh Chân"
+          },
+          {
+            "href": "bai-hoc/tran-thai-da-1413.html",
+            "text": "1413 · Trận Thái Đà"
+          }
+        ]
       }
     ],
     "characters": [
@@ -822,6 +841,14 @@
       {
         "href": "nhan-vat/dang-dung.html",
         "text": "Đặng Dung"
+      },
+      {
+        "href": "nhan-vat/nguyen-suy.html",
+        "text": "Nguyễn Súy"
+      },
+      {
+        "href": "nhan-vat/nguyen-bieu.html",
+        "text": "Nguyễn Biểu"
       }
     ],
     "characterLabel": "👤 Nhân vật",

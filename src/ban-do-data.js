@@ -82,9 +82,9 @@ const NODES_CONFIG = [
   {
     id: "nha_hau_tran",
     tagLabel: "Kháng chiến bi tráng", tagColor: "#7a1f1f",
-    period: "1407–1413 SCN",
-    title: "Nhà Hậu Trần — Kháng Chiến Bi Tráng 4 Năm",
-    subtitle: "Thắng Bô Cô vang dội · Vua nghi kỵ giết công thần · Tiền đề Lam Sơn"
+    period: "1407–1414 SCN",
+    title: "Nhà Hậu Trần — Hai Đời Vua Đánh Quân Minh",
+    subtitle: "Thắng Bô Cô · Giết công thần · Đánh đến năm 1414"
   },
   {
     id: "nha_hau_le",
@@ -516,11 +516,14 @@ const DATABASE = {
   nha_hau_tran: {
     category: "Triều đại",
     title: "Nhà Hậu Trần",
-    period: "1407 – 1413 SCN",
-    desc: "Vương triều kháng chiến do Giản Định Đế Trần Ngỗi và Trùng Quang Đế Trần Quý Khoáng lãnh đạo chống quân Minh xâm lược. Thắng lớn ở trận Bô Cô (1408) lẫy lừng nhưng rồi bị rạn nứt do Giản Định Đế nghi kỵ sát hại Đặng Tất và Nguyễn Cảnh Chân.",
+    period: "1407 – 1414 SCN",
+    desc: "Vương triều kháng chiến do Giản Định Đế Trần Ngỗi và Trùng Quang Đế Trần Quý Khoáng lãnh đạo chống quân Minh xâm lược. Thắng lớn ở trận Bô Cô (1408), rồi chia rẽ khi Giản Định Đế giết Đặng Tất và Nguyễn Cảnh Chân (1409). Trùng Quang Đế đánh tiếp đến khi bị bắt.",
     lessons: [
       { name: "Chương 1: Giản Định Đế và trận Bô Cô", url: "bai-hoc/nha-hau-tran.html" },
-      { name: "Chương 2: Trùng Quang Đế", url: "bai-hoc/nha-hau-tran-trung-quang.html" }
+      { name: "Chương 2: Trùng Quang Đế", url: "bai-hoc/nha-hau-tran-trung-quang.html" },
+      { name: "Sự kiện 1408: Trận Bô Cô", url: "bai-hoc/tran-bo-co-1408.html" },
+      { name: "Sự kiện 1409: Giết hai công thần", url: "bai-hoc/vu-giet-dang-tat-1409.html" },
+      { name: "Sự kiện 1413: Trận Thái Đà", url: "bai-hoc/tran-thai-da-1413.html" }
     ],
     figures: [
       { name: "Giản Định Đế",     url: "nhan-vat/tran-ngoi.html",        role: "king"     },
@@ -528,7 +531,9 @@ const DATABASE = {
       { name: "Đặng Tất",          url: "nhan-vat/dang-tat.html",         role: "official" },
       { name: "Nguyễn Cảnh Chân", url: "nhan-vat/nguyen-canh-chan.html", role: "official" },
       { name: "Nguyễn Cảnh Dị",   url: "nhan-vat/nguyen-canh-di.html",   role: "official" },
-      { name: "Đặng Dung",          url: "nhan-vat/dang-dung.html",        role: "official" }
+      { name: "Đặng Dung",          url: "nhan-vat/dang-dung.html",        role: "official" },
+      { name: "Nguyễn Súy",        url: "nhan-vat/nguyen-suy.html",       role: "official" },
+      { name: "Nguyễn Biểu",       url: "nhan-vat/nguyen-bieu.html",      role: "official" }
     ],
     lineConnections: []
   },

@@ -552,7 +552,7 @@ const DYNASTY_DATA = [
   // ─────────────────────────────────────────────────
   {
     id: "era-hau-tran",
-    label: "Nhà Hậu Trần · Kháng chiến chống Minh lần 1 (1407 – 1413 SCN)",
+    label: "Nhà Hậu Trần · Kháng chiến chống Minh lần 1 (1407 – 1414 SCN)",
     labelStyle: "background: #7a1f1f;",
     eraBlockStyle: "border-top: 2px dashed rgba(122,31,31,0.3); padding-top: 2rem;",
     dividerBefore: null,
@@ -566,11 +566,11 @@ const DYNASTY_DATA = [
           name: "Trần Ngỗi — Giản Định Đế", nameStyle: "color:white;",
           realName: "Trần Ngỗi · ? – 1410 SCN", realNameStyle: "color:#d6d3d1;",
           years: "📅 Trị vì: 1407 – 1409", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
-          note: "Con trai thứ vua Trần Nghệ Tông. Dựng ngọn cờ kháng chiến chống Minh tại Nghệ An, đại thắng Bô Cô (1408). Sau nghi kỵ sát hại hai trụ cột Đặng Tất & Nguyễn Cảnh Chân khiến nghĩa quân chia rẽ.", noteStyle: "color:#d6d3d1;"
+          note: "Con trai thứ vua Trần Nghệ Tông. Lên ngôi ở Mô Độ, châu Trường Yên, thắng trận Bô Cô (1408). Sau nghe lời gièm, giết Đặng Tất và Nguyễn Cảnh Chân khiến nghĩa quân chia rẽ.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/dang-tat.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Quốc Công · Đại tướng", name: "Đặng Tất", desc: "Tướng tài Nhà Hậu Trần, chỉ huy đại thắng Bô Cô (12/1408) đánh tan quân Minh. Bị Giản Định Đế nghi kỵ sát hại năm 1409." },
-          { href: "nhan-vat/nguyen-canh-chan.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Tham Mưu Quân Sự", name: "Nguyễn Cảnh Chân", desc: "Mưu sĩ, đại thần trụ cột Nhà Hậu Trần cùng Đặng Tất tạo nên chiến thắng Bô Cô. Bị Giản Định Đế giết hại cùng Đặng Tất." }
+          { href: "nhan-vat/dang-tat.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Quốc Công · Đại tướng", name: "Đặng Tất", desc: "Tướng tài Nhà Hậu Trần, thắng trận Bô Cô (tháng Chạp âm lịch năm 1408). Bị Giản Định Đế nghe lời gièm mà giết năm 1409." },
+          { href: "nhan-vat/nguyen-canh-chan.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Tham Mưu Quân Sự", name: "Nguyễn Cảnh Chân", desc: "Giữ việc tham mưu quân sự cho Giản Định Đế. Bị giết cùng Đặng Tất năm 1409." }
         ]
       },
       {
@@ -581,12 +581,14 @@ const DYNASTY_DATA = [
           title: "Trùng Quang Đế · Vua Kháng Chiến Bi Tráng", titleStyle: "color:#fca5a5;",
           name: "Trần Quý Khoáng — Trùng Quang Đế", nameStyle: "color:white;",
           realName: "Trần Quý Khoáng · ? – 1414 SCN", realNameStyle: "color:#d6d3d1;",
-          years: "📅 Trị vì: 1409 – 1413", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
-          note: "Cháu nội vua Trần Nghệ Tông. Được Đặng Dung & Nguyễn Cảnh Dị rước lên ngôi năm 1409. Hàn gắn nghĩa quân, tôn Giản Định Đế làm Thái Thượng Hoàng, kiên cường kháng Minh đến phút cuối rồi tuẫn tiết.", noteStyle: "color:#d6d3d1;"
+          years: "📅 Trị vì: 1409 – 1414", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
+          note: "Cháu nội vua Trần Nghệ Tông. Được Đặng Dung & Nguyễn Cảnh Dị rước lên ngôi năm 1409. Hàn gắn nghĩa quân, tôn Giản Định Đế làm Thái Thượng Hoàng, đánh quân Minh đến khi bị bắt, nhảy xuống nước trên đường giải đi.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/nguyen-canh-di.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thái Bảo", name: "Nguyễn Cảnh Dị", desc: "Con trai Nguyễn Cảnh Chân. Gạt thù riêng phò Trùng Quang Đế tiếp tục kháng Minh. Bị bắt đầu năm 1414, mắng thẳng vào mặt Trương Phụ rồi bị giết." },
-          { href: "nhan-vat/dang-dung.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Đồng Bình Chương Sự", name: "Đặng Dung", desc: "Con trai Đặng Tất. Phò Trùng Quang Đế, đêm đánh úp dinh Trương Phụ ở Thái Đà năm 1413." }
+          { href: "nhan-vat/nguyen-canh-di.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thái Bảo", name: "Nguyễn Cảnh Dị", desc: "Con trai Nguyễn Cảnh Chân. Phò Trùng Quang Đế tiếp tục đánh quân Minh. Bị bắt đầu năm 1414, mắng thẳng vào mặt Trương Phụ rồi bị giết." },
+          { href: "nhan-vat/dang-dung.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Đồng Bình Chương Sự", name: "Đặng Dung", desc: "Con trai Đặng Tất. Phò Trùng Quang Đế, đêm đánh úp dinh Trương Phụ ở Thái Đà năm 1413." },
+          { href: "nhan-vat/nguyen-suy.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thái Phó", name: "Nguyễn Súy", desc: "Đánh úp bắt Giản Định Đế đưa về hợp nhất hai phe. Trên đường bị giải đi, đánh người giám thủ rồi nhảy xuống nước." },
+          { href: "nhan-vat/nguyen-bieu.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Đài Quan · Sứ Giả", name: "Nguyễn Biểu", desc: "Đi sứ cầu phong năm 1413, bị giữ lại, mắng thẳng Trương Phụ và bị giết." }
         ]
       }
     ]

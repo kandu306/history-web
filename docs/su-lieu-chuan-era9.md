@@ -50,3 +50,13 @@ Nguồn thêm: ĐVSKTT tr. 41–42 (lời tổng luận), 415, 437, 443; LSVN3 t
 - Nguyệt Thường 1411: chỉ sử nhà Minh chép.
 - Bài thơ "Cảm hoài" mang tên Đặng Dung: chưa kiểm từ nguồn gốc, chưa đưa lên trang.
 - Chú thích ĐVSKTT tr. 483 (Minh sử): Lê Lợi từng làm Kim ngô tướng quân của Trần Quý Khoáng; chưa đưa lên trang.
+
+## Đợt 3: Nguyễn Súy, Nguyễn Biểu, ba trang sự kiện
+
+- Nguyễn Súy: ĐVSKTT tr. 42, 457 (chú thích), 460–471, 475. Nguyễn Biểu: tr. 468, 470.
+- Nguyễn Súy bị bắt ở châu Nam Linh: theo Minh sử (chú thích tr. 469). Minh Thái Tông thực lục chép bị giải về Yên Kinh và giết.
+- Đoàn sứ Hồ Ngạn Thần: ĐVSKTT đặt năm 1411, LSVN3 tr. 89 đặt cuối 1410.
+- Bô Cô: ĐVSKTT ghi ngày 14 tháng Chạp, quân Minh 5 vạn, chết hơn 10 vạn; LSVN3 ghi 4 vạn, cho số 10 vạn là phóng đại.
+- Nguyễn Biểu trong số thủ lĩnh Lục Na 1407 (LSVN3 tr. 78): chưa rõ có phải cùng người.
+- Chuyện truyền tụng và thơ về Nguyễn Biểu: chưa kiểm từ nguồn gốc, không đưa lên trang.
+- Trận Thái Đà: LSVN3 tr. 94 gọi là kênh Sái Già; chú thích dẫn Minh sử đặt ở sông Ái Tử, chép quân Trùng Quang thua to.
