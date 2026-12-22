@@ -46,3 +46,19 @@ Lịch sử Việt Nam, tập 3, Tạ Ngọc Liễn chủ biên, NXB Khoa học 
 - Năm sinh, năm mất Nguyên Trừng và việc làm súng cho nhà Minh: chưa đọc được
   nguồn. "Mộng ông tập" (chú thích ĐVSKTT tr. 565) và "Nam Ông mộng lục" (thư mục
   LSVN tập 2).
+
+## Đợt 3 (trang sự kiện)
+
+| Dữ kiện | Nguồn |
+|---|---|
+| Tiền giấy 1396 và 1403 | ĐVSKTT tr. 425–426, 436–438, 448; LSVN3 tr. 37–38, 46 |
+| Tây Đô | ĐVSKTT tr. 426–429, 436; LSVN3 tr. 36–37 |
+| Hạn điền, hạn gia nô | ĐVSKTT tr. 428–430, 435–436; LSVN3 tr. 38, 45 |
+| Chiêm Thành 1400–1403 | ĐVSKTT tr. 435–440; LSVN3 tr. 47–48 |
+| Đa Bang | ĐVSKTT tr. 426, 444–449; LSVN3 tr. 50–58 |
+
+- LSVN3 tr. 46 ghi tiền giấy "đã được 4 năm" tính đến 1403; thực là 7 năm. Trang
+  ghi "bảy năm sau".
+- ĐVSKTT tr. 426 đặt việc Bố Đông dâng sách vào lúc "năm Bính Tuất, xây thành Đa
+  Bang", còn tr. 444 chép đắp thành trong năm Ất Dậu. Trang không gắn năm cho lời
+  đề nghị.

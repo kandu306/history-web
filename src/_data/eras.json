@@ -699,7 +699,7 @@
     "years": "1400 – 1407 SCN",
     "cardClass": "rounded-xl border border-[#9b1c1c]/30 bg-gradient-to-br from-[#fef2f2] to-[#faf9f7] p-5",
     "cardStyle": "",
-    "headerHtml": "<div class=\"flex items-center justify-between gap-3 mb-3.5\">\n                  <div>\n                    <div class=\"flex items-center gap-2 mb-1\">\n                      <span class=\"text-xs font-mono font-semibold text-[#9b1c1c] bg-[#fef2f2] border border-[#9b1c1c]/20 px-2 py-0.5 rounded\">ERA 8</span>\n                      <span class=\"text-[10px] text-[#78716c] font-medium\">Cải cách vượt thời đại — Sụp đổ vì mất lòng dân</span>\n                    </div>\n                    <div class=\"font-serif text-xl font-bold text-[#1c1917]\">Nhà Hồ (Đại Ngu)</div>\n                  </div>\n                </div>",
+    "headerHtml": "<div class=\"flex items-center justify-between gap-3 mb-3.5\">\n                  <div>\n                    <div class=\"flex items-center gap-2 mb-1\">\n                      <span class=\"text-xs font-mono font-semibold text-[#9b1c1c] bg-[#fef2f2] border border-[#9b1c1c]/20 px-2 py-0.5 rounded\">ERA 8</span>\n                      <span class=\"text-[10px] text-[#78716c] font-medium\">Cải cách dồn dập, thua quân Minh</span>\n                    </div>\n                    <div class=\"font-serif text-xl font-bold text-[#1c1917]\">Nhà Hồ (Đại Ngu)</div>\n                  </div>\n                </div>",
     "dividerAfterHeader": false,
     "groups": [
       {
@@ -718,6 +718,37 @@
           {
             "href": "bai-hoc/nha-ho-sup-do-1407.html",
             "text": "1405–1407 · Chống Quân Minh"
+          }
+        ]
+      },
+      {
+        "label": "📅 Sự kiện nổi bật",
+        "labelClass": "text-[10px] font-bold uppercase tracking-[0.12em] text-[#b45309] mb-2.5",
+        "chipClass": "era-chip-lesson",
+        "items": [
+          {
+            "href": "bai-hoc/tien-giay-1396.html",
+            "text": "1396 · Phát Hành Tiền Giấy"
+          },
+          {
+            "href": "bai-hoc/xay-thanh-tay-do-1397.html",
+            "text": "1397 · Xây Thành Tây Đô"
+          },
+          {
+            "href": "bai-hoc/han-dien-han-no-1397.html",
+            "text": "1397–1401 · Hạn Điền Và Hạn Nô"
+          },
+          {
+            "href": "bai-hoc/cu-chot-ha-cua-ho-quy-ly.html",
+            "text": "1400 · Cú Chốt Hạ Của Hồ Quý Ly"
+          },
+          {
+            "href": "bai-hoc/danh-chiem-thanh-1402.html",
+            "text": "1402 · Đánh Chiêm Thành"
+          },
+          {
+            "href": "bai-hoc/that-thu-da-bang-1407.html",
+            "text": "1407 · Thất Thủ Đa Bang"
           }
         ]
       }

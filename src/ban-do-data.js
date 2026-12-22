@@ -498,7 +498,12 @@ const DATABASE = {
     lessons: [
       { name: "Nhà Hồ — Tổng Quan", url: "bai-hoc/nha-ho-tong-quan.html" },
       { name: "Chương 1: Lấy Ngôi Và Dựng Lại Phép Nước", url: "bai-hoc/nha-ho-chap1.html" },
-      { name: "Chương 2: Chống Quân Minh (1405–1407)", url: "bai-hoc/nha-ho-sup-do-1407.html" }
+      { name: "Chương 2: Chống Quân Minh (1405–1407)", url: "bai-hoc/nha-ho-sup-do-1407.html" },
+      { name: "Sự kiện 1396: Phát Hành Tiền Giấy", url: "bai-hoc/tien-giay-1396.html" },
+      { name: "Sự kiện 1397: Xây Thành Tây Đô", url: "bai-hoc/xay-thanh-tay-do-1397.html" },
+      { name: "Sự kiện 1397: Hạn Điền Và Hạn Nô", url: "bai-hoc/han-dien-han-no-1397.html" },
+      { name: "Sự kiện 1402: Đánh Chiêm Thành", url: "bai-hoc/danh-chiem-thanh-1402.html" },
+      { name: "Sự kiện 1407: Thất Thủ Đa Bang", url: "bai-hoc/that-thu-da-bang-1407.html" }
     ],
     figures: [
       { name: "Hồ Quý Ly",       url: "nhan-vat/ho-quy-ly.html",       role: "king"     },
