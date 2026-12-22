@@ -29,3 +29,7 @@ Nguồn: Đại Việt sử ký toàn thư, bản NXB Thời Đại 2013. Số t
 - Chú thích bản dịch và Nguyên sử: Văn Hổ mất thuyền từ tháng 12 năm Đinh Hợi rồi chạy về Quỳnh Châu; Áo Lỗ Xích là tướng bộ, không ở Bạch Đằng; Thoát Hoan chạy thoát, không bị bắt.
 - Trang sự kiện chỉ giữ phần cọc, con nước, việc bắt Ô Mã Nhi.
 - Hướng đi của thủy quân Ô Mã Nhi: Toàn thư chép đến Bạch Đằng để đón thuyền lương; trang theo hướng đang rút về nước (chú thích bản dịch, dẫn Nguyên sử và An Nam chí lược, tr. 315).
+
+## Trang sự kiện nhà Lý: chỗ sử lệch (không đưa lên trang)
+
+- Loạn ba vương 1028: sách Viện Sử học coi cả ba là con Thái Tổ; Toàn thư (tr. 157) chép con của Dực Thánh Vương đã làm tổng quản từ đầu triều. Trang chỉ gọi là "ba vương".

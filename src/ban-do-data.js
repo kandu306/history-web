@@ -379,7 +379,15 @@ const DATABASE = {
       { name: "Bài 10: Nhà Lý — Củng Cố & Mở Rộng", url: "bai-hoc/nha-ly-chap2.html" },
       { name: "Bài 11: Nhà Lý — Kháng Chiến Chống Tống", url: "bai-hoc/nha-ly-chap3.html" },
       { name: "Bài 12: Nhà Lý — Xây Dựng Văn Hóa & Thể Chế", url: "bai-hoc/nha-ly-chap4.html" },
-      { name: "Bài 13: Nhà Lý — Suy Tàn & Chuyển Giao", url: "bai-hoc/nha-ly-chap5.html" }
+      { name: "Bài 13: Nhà Lý — Suy Tàn & Chuyển Giao", url: "bai-hoc/nha-ly-chap5.html" },
+      { name: "Sự kiện 1010: Dời Đô Về Thăng Long", url: "bai-hoc/doi-do-thang-long-1010.html" },
+      { name: "Sự kiện 1028: Loạn Ba Vương", url: "bai-hoc/loan-ba-vuong-1028.html" },
+      { name: "Sự kiện 1070: Lập Văn Miếu", url: "bai-hoc/lap-van-mieu-1070.html" },
+      { name: "Sự kiện 1075: Đánh Thành Ung", url: "bai-hoc/danh-thanh-ung-1075.html" },
+      { name: "Sự kiện 1077: Phòng Tuyến Như Nguyệt", url: "bai-hoc/phong-tuyen-nhu-nguyet-1077.html" },
+      { name: "Sự kiện 1096: Vụ Án Hồ Dâm Đàm", url: "bai-hoc/vu-an-ho-dam-dam-1096.html" },
+      { name: "Sự kiện 1209: Loạn Quách Bốc", url: "bai-hoc/loan-quach-boc-1209.html" },
+      { name: "Sự kiện 1225: Chiêu Hoàng Nhường Ngôi", url: "bai-hoc/ly-chieu-hoang-nhuong-ngoi.html" }
     ],
     figures: [
       { name: "Lý Công Uẩn",         url: "nhan-vat/ly-cong-uan.html",        role: "king"     },

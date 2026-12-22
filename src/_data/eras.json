@@ -280,6 +280,45 @@
             "text": "Chương 5"
           }
         ]
+      },
+      {
+        "label": "📅 Sự kiện nổi bật",
+        "labelClass": "text-[10px] font-bold uppercase tracking-[0.12em] text-[#b45309] mb-2.5",
+        "chipClass": "era-chip-lesson",
+        "items": [
+          {
+            "href": "bai-hoc/doi-do-thang-long-1010.html",
+            "text": "1010 · Dời Đô Về Thăng Long"
+          },
+          {
+            "href": "bai-hoc/loan-ba-vuong-1028.html",
+            "text": "1028 · Loạn Ba Vương"
+          },
+          {
+            "href": "bai-hoc/lap-van-mieu-1070.html",
+            "text": "1070 · Lập Văn Miếu"
+          },
+          {
+            "href": "bai-hoc/danh-thanh-ung-1075.html",
+            "text": "1075 · Đánh Thành Ung"
+          },
+          {
+            "href": "bai-hoc/phong-tuyen-nhu-nguyet-1077.html",
+            "text": "1077 · Phòng Tuyến Như Nguyệt"
+          },
+          {
+            "href": "bai-hoc/vu-an-ho-dam-dam-1096.html",
+            "text": "1096 · Vụ Án Hồ Dâm Đàm"
+          },
+          {
+            "href": "bai-hoc/loan-quach-boc-1209.html",
+            "text": "1209 · Loạn Quách Bốc"
+          },
+          {
+            "href": "bai-hoc/ly-chieu-hoang-nhuong-ngoi.html",
+            "text": "1225 · Chiêu Hoàng Nhường Ngôi"
+          }
+        ]
       }
     ],
     "characters": [
