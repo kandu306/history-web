@@ -335,6 +335,7 @@ const DYNASTY_DATA = [
         },
         officials: [
           { href: "nhan-vat/tran-thu-do.html", iconClass: "icon-official", icon: "🧠", roleClass: "role-official", role: "Thái Sư — Kiến Trúc Sư Trưởng", name: "Trần Thủ Độ", desc: "Sắp đặt cuộc nhường ngôi 1225, ép chết vua cũ Lý Huệ Tông, giữ phép nghiêm. \"Đầu tôi chưa rơi xuống đất...\"" },
+          { href: "nhan-vat/tran-thua.html", iconClass: "icon-official", icon: "🏠", roleClass: "role-official", role: "Thượng Hoàng Đầu Nhà Trần", name: "Trần Thừa", desc: "Cha của Trần Thái Tông. Làm thượng hoàng từ 1226 đến khi mất năm 1234" },
           { href: "nhan-vat/tran-thi-dung.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Linh Từ Quốc Mẫu", name: "Trần Thị Dung", desc: "Vợ Trần Thủ Độ, anh hùng hậu phương kháng Mông Cổ 1258" },
           { href: "nhan-vat/ly-chieu-hoang.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Hoàng Hậu Đầu Tiên · Vợ Đầu", name: "Lý Chiêu Hoàng", desc: "Nữ hoàng cuối nhà Lý, nhường ngôi 1225. Bị phế 1237, tái giá với Lê Phụ Trần" },
           { href: "nhan-vat/le-phu-tran.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Dũng Tướng · Cứu Chúa", name: "Lê Phụ Trần", desc: "Can vua lui ở Bình Lệ Nguyên 1258, đi sau lấy ván thuyền che tên. Được vua gả công chúa Chiêu Thánh" },
@@ -356,6 +357,7 @@ const DYNASTY_DATA = [
         },
         officials: [
           { href: "nhan-vat/tran-quang-khai.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Thượng Tướng Thái Sư", name: "Trần Quang Khải", desc: "Thắng trận Chương Dương 1285. Tác giả bài thơ ngày trở lại kinh" },
+          { href: "nhan-vat/le-van-huu.html", iconClass: "icon-official", icon: "🖋️", roleClass: "role-official", role: "Sử Quan", name: "Lê Văn Hưu", desc: "Đỗ bảng nhãn 1247, dâng Đại Việt sử ký 30 quyển năm 1272" },
           { href: "nhan-vat/an-tu-cong-chua.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Công Chúa Nhà Trần", name: "An Tư Công Chúa", desc: "Em gái út Trần Thánh Tông. Bị đưa đến Thoát Hoan đầu năm 1285 để làm nhẹ nạn nước" }
         ]
       },
@@ -395,7 +397,8 @@ const DYNASTY_DATA = [
         },
         officials: [
           { href: "nhan-vat/doan-nhu-hai.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Đại Thần · Sứ Chiêu Dụ", name: "Đoàn Nhữ Hài", desc: "Thảo biểu cứu vua năm 1299, đi sứ Chiêm Thành, dụ hàng Chế Chí 1312, chết ở trận Ai Lao 1335" },
-          { href: "nhan-vat/mac-dinh-chi.html", iconClass: "icon-official", icon: "🖋️", roleClass: "role-official", role: "Trạng Nguyên · Sứ Thần", name: "Mạc Đĩnh Chi", desc: "Đỗ trạng nguyên 1304, đi sứ nhà Nguyên nổi tiếng nhanh trí, làm quan rất liêm khiết" }
+          { href: "nhan-vat/mac-dinh-chi.html", iconClass: "icon-official", icon: "🖋️", roleClass: "role-official", role: "Trạng Nguyên · Sứ Thần", name: "Mạc Đĩnh Chi", desc: "Đỗ trạng nguyên 1304, đi sứ nhà Nguyên nổi tiếng nhanh trí, làm quan rất liêm khiết" },
+          { href: "nhan-vat/phap-loa-huyen-quang.html", iconClass: "icon-advisor", icon: "🪷", roleClass: "role-advisor", role: "Tổ Thứ Hai, Thứ Ba Phái Trúc Lâm", name: "Pháp Loa & Huyền Quang", desc: "Hai người nối dòng thiền của Trần Nhân Tông" },
         ]
       },
       {
@@ -430,6 +433,7 @@ const DYNASTY_DATA = [
           note: "Buổi đầu chính sự tốt, từ đời Đại Trị chơi bời quá độ. Mất mùa, giặc cướp nhiều. Mất không con, để chiếu đón Dương Nhật Lễ vào nối ngôi.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
+          { href: "nhan-vat/truong-han-sieu.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Đại Thần · Văn Sĩ", name: "Trương Hán Siêu", desc: "Tác giả Bạch Đằng giang phú. Trấn giữ châu Hóa năm 1353, mất năm 1354" },
           { href: "nhan-vat/chu-van-an.html", iconClass: "icon-advisor", icon: "🎓", roleClass: "role-advisor", role: "Tư Nghiệp Quốc Tử Giám", name: "Chu Văn An", desc: "Tư nghiệp Quốc Tử Giám, dâng sớ xin chém bảy kẻ nịnh, không được đáp, treo mũ về Chí Linh" }
         ]
       },
@@ -461,6 +465,16 @@ const DYNASTY_DATA = [
           { href: "nhan-vat/tran-khat-chan.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thượng Tướng · Ngôi Sao Băng Cuối Cùng", name: "Trần Khát Chân", desc: "Giết được Chế Bồng Nga ở Hải Triều (1390). Năm 1399 mưu trừ Hồ Quý Ly không thành, bị giết cùng hơn 370 người" },
           { href: "nhan-vat/che-bong-nga.html", cardClass: "official-card enemy-card", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy", role: "Vua Chiêm Thành · Ngoại Xâm", name: "Chế Bồng Nga", desc: "Nhiều lần đánh vào Đại Việt, có lúc vào tận Thăng Long, thắng Trần Duệ Tông năm 1377. Tử trận ở Hải Triều năm 1390" }
         ]
+      },
+      {
+        king: {
+          href: "nhan-vat/tran-due-tong.html",
+          crown: "👑", title: "Ông Vua Chết Giữa Trận Chà Bàn",
+          name: "Trần Duệ Tông", realName: "Trần Kính · 1337 – 1377 SCN",
+          years: "📅 1372 – 1377 (trị vì)",
+          note: "Em Nghệ Tông. Sửa quân, đóng thuyền rồi thân chinh Chiêm Thành; không nghe lời can, tử trận năm 1377."
+        },
+        officials: [{ noOfficials: "Thượng hoàng Nghệ Tông vẫn còn đó; Lê Quý Ly được giao việc quân" }]
       }
     ]
   },
