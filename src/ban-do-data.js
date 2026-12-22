@@ -426,6 +426,8 @@ const DATABASE = {
       { name: "Nhà Trần - Khai Triều: Giữ Một Ngôi Vua Mới", url: "bai-hoc/nha-tran-chap1.html" },
       { name: "Nhà Trần - 3 Lần Kháng Chiến Chống Mông-Nguyên", url: "bai-hoc/nha-tran-chap2.html" },
       { name: "Nhà Trần - Thịnh Trị & Văn Hoá (1288–1341)", url: "bai-hoc/nha-tran-chap3.html" },
+      { name: "Sự kiện 1225: Chiêu Hoàng Nhường Ngôi", url: "bai-hoc/ly-chieu-hoang-nhuong-ngoi.html" },
+      { name: "Sự kiện 1237: Trần Liễu Nổi Quân", url: "bai-hoc/vu-doi-vo-tran-lieu.html" },
       { name: "Sự kiện 1299: Trần Nhân Tông lên Yên Tử", url: "bai-hoc/tran-nhan-tong-yen-tu.html" },
       { name: "Sự kiện 1301: Du Ngoạn Phương Nam", url: "bai-hoc/du-ngoan-phuong-nam.html" },
       { name: "Sự kiện 1307: Vụ Cướp Dâu Huyền Trân", url: "bai-hoc/cuop-dau-huyen-tran.html" },

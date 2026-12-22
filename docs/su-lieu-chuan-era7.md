@@ -17,3 +17,8 @@ Nguồn: Đại Việt sử ký toàn thư, bản NXB Thời Đại 2013. Số t
   Trang ghi là "tạm hiểu".
 - Huyền Quang: Lịch sử Việt Nam tập 2 ghi đi tu năm 19 tuổi; sách Truyền Thuyết
   Việt Nam dẫn Tam tổ thực lục nói ngoài 50 tuổi mới xuất gia.
+
+## Sự kiện 1225, 1237
+
+- Ngày Chiêu Hoàng nhường ngôi: Toàn thư (kỷ Lý, tr. 262) ghi ngày 11 tháng
+  Chạp; kỷ Trần (tr. 264) ghi ngày 12. Trang chỉ ghi "tháng 12".

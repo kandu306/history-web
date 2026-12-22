@@ -439,10 +439,18 @@
         ]
       },
       {
-        "label": "📌 Sự kiện nổi bật — Chương 3",
+        "label": "📅 Sự kiện nổi bật",
         "labelClass": "text-[10px] font-bold uppercase tracking-[0.12em] text-[#b45309] mb-2.5",
         "chipClass": "era-chip-lesson",
         "items": [
+          {
+            "href": "bai-hoc/ly-chieu-hoang-nhuong-ngoi.html",
+            "text": "1225 · Chiêu Hoàng Nhường Ngôi"
+          },
+          {
+            "href": "bai-hoc/vu-doi-vo-tran-lieu.html",
+            "text": "1237 · Trần Liễu Nổi Quân"
+          },
           {
             "href": "bai-hoc/tran-nhan-tong-yen-tu.html",
             "text": "1299 · Trúc Lâm Yên Tử"
@@ -462,14 +470,7 @@
           {
             "href": "bai-hoc/vu-an-tran-quoc-chan.html",
             "text": "1328 · Vụ Án Trần Quốc Chẩn"
-          }
-        ]
-      },
-      {
-        "label": "📌 Sự kiện nổi bật — Chương 4",
-        "labelClass": "text-[10px] font-bold uppercase tracking-[0.12em] text-[#b45309] mb-2.5",
-        "chipClass": "era-chip-lesson",
-        "items": [
+          },
           {
             "href": "bai-hoc/ky-nguyen-sa-doa-tran-du-tong.html",
             "text": "1341 · Kỷ Nguyên Sa Đọa & Thất Trảm Sớ"
