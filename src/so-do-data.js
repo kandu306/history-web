@@ -618,7 +618,11 @@ const DYNASTY_DATA = [
         officials: [
           { href: "nhan-vat/nguyen-trai.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Quân sư · Ức Trai", name: "Nguyễn Trãi", desc: "Viết thư dụ hàng tướng Minh và soạn Bình Ngô đại cáo. Bị tru di tam tộc 1442 vì vụ án Lệ Chi Viên — minh oan 22 năm sau khi chết." },
           { href: "nhan-vat/le-lai.html", iconClass: "icon-official", icon: "🛡️", roleClass: "role-official", role: "Tướng tâm phúc · Lũng Nhai", name: "Lê Lai", desc: "Khoác áo bào giả làm Lê Lợi, dẫn 500 quân cảm tử xông vào trại giặc Minh chịu chết để cứu nghĩa quân. Dân gian truyền câu cúng Lê Lai trước Lê Lợi." },
-          { href: "nhan-vat/nguyen-chich.html", iconClass: "icon-official", icon: "🗺️", roleClass: "role-official", role: "Thiếu úy · Tướng Lam Sơn", name: "Nguyễn Chích", desc: "Tướng Lam Sơn. Năm 1424 bàn kế vào Nghệ An lấy làm gốc rồi mới lấy Đông Đô, mở ra bước ngoặt của cuộc chiến." }
+          { href: "nhan-vat/nguyen-chich.html", iconClass: "icon-official", icon: "🗺️", roleClass: "role-official", role: "Thiếu úy · Tướng Lam Sơn", name: "Nguyễn Chích", desc: "Tướng Lam Sơn. Năm 1424 bàn kế vào Nghệ An lấy làm gốc rồi mới lấy Đông Đô, mở ra bước ngoặt của cuộc chiến." },
+          { href: "nhan-vat/tran-nguyen-han.html", iconClass: "icon-official", icon: "🛡️", roleClass: "role-official", role: "Tả tướng quốc", name: "Trần Nguyên Hãn", desc: "Lấy Tân Bình, Thuận Hóa, hạ thành Xương Giang. Bị nghi mưu phản, tự trầm năm 1429." },
+          { href: "nhan-vat/pham-van-xao.html", iconClass: "icon-official", icon: "🛡️", roleClass: "role-official", role: "Thái bảo", name: "Phạm Văn Xảo", desc: "Chặn viện binh từ Vân Nam, đánh tan quân Mộc Thạnh. Bị giết năm 1431 vì vua nghi." },
+          { href: "nhan-vat/nguyen-xi.html", iconClass: "icon-official", icon: "🛡️", roleClass: "role-official", role: "Công thần bốn triều", name: "Nguyễn Xí", desc: "Bị bắt ở Mi Động rồi trốn về. Năm 1460 cùng các đại thần phế Nghi Dân." },
+          { href: "nhan-vat/dinh-liet.html", iconClass: "icon-official", icon: "🛡️", roleClass: "role-official", role: "Thái sư đời Thánh Tông", name: "Đinh Liệt", desc: "Cháu gọi Lê Lợi bằng cậu. Từng bị giam, được tha, đi tiên phong đánh Chiêm Thành." }
         ]
       },
       {

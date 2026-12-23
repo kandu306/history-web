@@ -904,6 +904,25 @@
             "text": "↳ 1516–1527 · Triều Đình Tan Rã & Mạc Soán Ngôi"
           }
         ]
+      },
+      {
+        "label": "📅 Sự kiện nổi bật",
+        "labelClass": "text-[10px] font-bold uppercase tracking-[0.12em] text-[#b45309] mb-2.5",
+        "chipClass": "era-chip-lesson",
+        "items": [
+          {
+            "href": "bai-hoc/tran-tot-dong-chuc-dong-1426.html",
+            "text": "1426 · Trận Tốt Động – Chúc Động"
+          },
+          {
+            "href": "bai-hoc/tran-chi-lang-xuong-giang-1427.html",
+            "text": "1427 · Trận Chi Lăng – Xương Giang"
+          },
+          {
+            "href": "bai-hoc/hoi-the-dong-quan-1427.html",
+            "text": "1427 · Hội Thề Đông Quan"
+          }
+        ]
       }
     ],
     "characters": [
@@ -922,6 +941,22 @@
       {
         "href": "nhan-vat/nguyen-chich.html",
         "text": "Nguyễn Chích"
+      },
+      {
+        "href": "nhan-vat/tran-nguyen-han.html",
+        "text": "Trần Nguyên Hãn"
+      },
+      {
+        "href": "nhan-vat/pham-van-xao.html",
+        "text": "Phạm Văn Xảo"
+      },
+      {
+        "href": "nhan-vat/nguyen-xi.html",
+        "text": "Nguyễn Xí"
+      },
+      {
+        "href": "nhan-vat/dinh-liet.html",
+        "text": "Đinh Liệt"
       },
       {
         "href": "nhan-vat/le-thai-tong.html",

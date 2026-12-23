@@ -551,7 +551,10 @@ const DATABASE = {
       { name: "└ 1497–1505 · Lê Hiến Tông & Lê Túc Tông", url: "bai-hoc/nha-hau-le-chap4-cum1-le-hien-tong.html" },
       { name: "└ 1505–1509 · Lê Uy Mục — Vua Quỷ", url: "bai-hoc/nha-hau-le-chap4-cum2-le-uy-muc.html" },
       { name: "└ 1510–1516 · Lê Tương Dực — Vua Lợn", url: "bai-hoc/nha-hau-le-chap4-cum3-le-tuong-duc.html" },
-      { name: "└ 1516–1527 · Triều Đình Tan Rã & Mạc Soán Ngôi", url: "bai-hoc/nha-hau-le-chap4-cum4-trieu-dinh-tan-ra.html" }
+      { name: "└ 1516–1527 · Triều Đình Tan Rã & Mạc Soán Ngôi", url: "bai-hoc/nha-hau-le-chap4-cum4-trieu-dinh-tan-ra.html" },
+      { name: "Sự kiện 1426: Trận Tốt Động – Chúc Động", url: "bai-hoc/tran-tot-dong-chuc-dong-1426.html" },
+      { name: "Sự kiện 1427: Chi Lăng – Xương Giang", url: "bai-hoc/tran-chi-lang-xuong-giang-1427.html" },
+      { name: "Sự kiện 1427: Hội thề Đông Quan", url: "bai-hoc/hoi-the-dong-quan-1427.html" }
     ],
     figures: [
       { name: "Lê Lợi",          url: "nhan-vat/le-loi.html",          role: "king"     },
@@ -560,6 +563,10 @@ const DATABASE = {
       { name: "Nguyễn Trãi",     url: "nhan-vat/nguyen-trai.html",     role: "advisor"  },
       { name: "Lê Lai",          url: "nhan-vat/le-lai.html",          role: "official" },
       { name: "Nguyễn Chích",    url: "nhan-vat/nguyen-chich.html",    role: "official" },
+      { name: "Trần Nguyên Hãn", url: "nhan-vat/tran-nguyen-han.html", role: "official" },
+      { name: "Phạm Văn Xảo", url: "nhan-vat/pham-van-xao.html", role: "official" },
+      { name: "Nguyễn Xí", url: "nhan-vat/nguyen-xi.html", role: "official" },
+      { name: "Đinh Liệt", url: "nhan-vat/dinh-liet.html", role: "official" },
       { name: "Lê Sát",          url: "nhan-vat/le-sat.html",          role: "official" },
       { name: "Thân Nhân Trung", url: "nhan-vat/than-nhan-trung.html", role: "advisor"  },
       { name: "Lương Thế Vinh",  url: "nhan-vat/luong-the-vinh.html",  role: "advisor"  },
