@@ -710,12 +710,12 @@ const DYNASTY_DATA = [
           name: "Lê Tương Dực", nameStyle: "color:white;",
           realName: "Lê Oanh · 1494 – 1516 SCN", realNameStyle: "color:#d6d3d1;",
           years: "📅 Trị vì: 1510 – 1516 · 6 năm", yearsStyle: "background:rgba(0,0,0,0.4); color:#86efac;",
-          note: "Lật đổ Lê Uy Mục — hành động đúng, nhưng sau đó sa vào hưởng lạc. Ra lệnh xây Cửu Trùng Đài cực kỳ xa hoa. Bị thần tử Trịnh Duy Sản sát hại — lần đầu tiên trong Lê Sơ, vua bị thần tử giết.", noteStyle: "color:#d6d3d1;"
+          note: "Lật đổ Lê Uy Mục — hành động đúng, nhưng sau đó sa vào hưởng lạc. Ra lệnh xây Cửu Trùng Đài cực kỳ xa hoa. Bị thần tử Trịnh Duy Sản sát hại.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/vu-nhu-to.html", iconClass: "icon-advisor", icon: "🏛️", roleClass: "role-advisor", role: "Kiến Trúc Sư · Bi kịch trí thức", name: "Vũ Như Tô", desc: "Thiên tài kiến trúc bị ép xây Cửu Trùng Đài. Từ chối thì bị xử tử, chấp nhận thì cùng chết khi loạn nổ ra 1516. Bi kịch điển hình của trí thức trong tay vua tệ." },
-          { href: "nhan-vat/trinh-duy-san.html", iconClass: "icon-enemy", icon: "⚔️", roleClass: "role-enemy", role: "Quyền Thần · Kẻ sát vua", name: "Trịnh Duy Sản", desc: "Đại thần nắm quyền thực tế. Thiết lập precedent nguy hiểm: thần tử có thể giết vua khi vua \"đủ tệ\". Mở đầu giai đoạn triều đình tan rã." },
-          { href: "nhan-vat/tran-cao.html", iconClass: "icon-enemy", icon: "🗡️", roleClass: "role-enemy", role: "Nông dân khởi nghĩa", name: "Trần Cảo", desc: "Nổi dậy 1516, tự xưng là con cháu nhà Trần. Kéo quân về kinh thành, gây sụp đổ triều đình Lê Tương Dực — viên gạch domino đầu tiên." }
+          { href: "nhan-vat/vu-nhu-to.html", iconClass: "icon-advisor", icon: "🏛️", roleClass: "role-advisor", role: "Thợ xây · Điện trăm nóc", name: "Vũ Như Tô", desc: "Người thợ ở Cẩm Giàng, dựng mẫu điện trăm nóc bằng mía, khuyên vua xây và được làm đô đốc. Vua bị giết năm 1516, ông cũng bị giết và bỏ xác ở chợ." },
+          { href: "nhan-vat/trinh-duy-san.html", iconClass: "icon-enemy", icon: "⚔️", roleClass: "role-enemy", role: "Tướng cầm quân · Giết vua", name: "Trịnh Duy Sản", desc: "Tướng từng đâm chết Trần Tuân để cứu triều đình, năm 1516 sai người giết vua Tương Dực rồi lập Chiêu Tông. Cuối năm ấy bị quân Trần Cảo bắt giết." },
+          { href: "nhan-vat/tran-cao.html", iconClass: "icon-enemy", icon: "🗡️", roleClass: "role-enemy", role: "Thủ lĩnh nổi dậy", name: "Trần Cảo", desc: "Nổi dậy ở Đông Triều năm 1516, tự xưng dòng dõi nhà Trần, chiếm kinh thành sau khi Tương Dực bị giết. Bị đánh bật, ông truyền ngôi cho con rồi đi tu." }
         ]
       },
       {
@@ -727,10 +727,10 @@ const DYNASTY_DATA = [
           name: "Lê Chiêu Tông", nameStyle: "color:white;",
           realName: "Lê Y · 1506 – 1526 SCN", realNameStyle: "color:#d6d3d1;",
           years: "📅 Trị vì: 1516 – 1522 · 6 năm", yearsStyle: "background:rgba(0,0,0,0.4); color:#86efac;",
-          note: "Được Trịnh Duy Sản đưa lên ngôi làm bình phong. Thực quyền nằm trong tay đại thần. Bị Mạc Đăng Dung phế truất 1522 — sau đó chạy trốn, bị bắt và giết.", noteStyle: "color:#d6d3d1;"
+          note: "Được Trịnh Duy Sản đưa lên ngôi làm bình phong. Thực quyền nằm trong tay đại thần. Năm 1522 chạy khỏi kinh để thoát Mạc Đăng Dung; bị phế năm 1523, bị bắt về năm 1525 và bị giết năm 1526.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/mac-dang-dung.html", iconClass: "icon-enemy", icon: "⚔️", roleClass: "role-enemy", role: "Đại Thần → Soán ngôi", name: "Mạc Đăng Dung", desc: "Leo lên từ đô vật → cấm vệ quân → đại tướng nhờ dẹp loạn Trần Cảo. Kiên nhẫn tích lũy quyền lực hơn 10 năm trước khi soán ngôi 1527." }
+          { href: "nhan-vat/mac-dang-dung.html", iconClass: "icon-enemy", icon: "⚔️", roleClass: "role-enemy", role: "Đại Thần → Soán ngôi", name: "Mạc Đăng Dung", desc: "Người đánh cá ở Cổ Trai, đỗ lực sĩ, gom dần binh quyền giữa lúc các tướng diệt nhau, lập vua rồi phế vua và lấy ngôi năm 1527." }
         ]
       },
       {
@@ -745,7 +745,7 @@ const DYNASTY_DATA = [
           note: "Em ruột Lê Chiêu Tông, được Mạc Đăng Dung đưa lên làm bù nhìn hoàn toàn. Năm 1527 bị ép \"tự nguyện nhường ngôi\" trong lễ dàn dựng — sau đó bị buộc tự vẫn. Kết thúc 99 năm Lê Sơ.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/nguyen-kim.html", iconClass: "icon-official", icon: "🏴", roleClass: "role-official", role: "Công Thần Trung Hưng · Người giữ ngọn lửa", name: "Nguyễn Kim", desc: "Quan Hậu Lê chạy vào Nam, quy tụ lực lượng trung thành ở Ai Lao. Lập Lê Trang Tông 1533 — khởi đầu Nhà Lê Trung Hưng đối trọng với nhà Mạc. Cha vợ của Trịnh Kiểm." }
+          { href: "nhan-vat/nguyen-kim.html", iconClass: "icon-official", icon: "🏴", roleClass: "role-official", role: "Công Thần Trung Hưng · Người giữ ngọn lửa", name: "Nguyễn Kim", desc: "Võ quan nhà Lê chạy sang Ai Lao, lập Lê Trang Tông, mở đầu thời Lê trung hưng đối lại nhà Mạc. Cha vợ của Trịnh Kiểm." }
         ]
       }
     ]

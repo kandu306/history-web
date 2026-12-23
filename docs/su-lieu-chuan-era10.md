@@ -121,3 +121,17 @@ khối "nguồn lệch"; bảng này là chỗ lưu.
 | Hoàng hậu Trần Thị Tùng | tr. 762 chép "chết sớm", tr. 770 chép tự thắt cổ năm 1509 | Theo tr. 770 |
 | Cái chết Uy Mục | Uống thuốc độc; thuyết khác: bị giết ở quán Bắc sứ | Theo thuyết chính |
 | Tháng chọn thái tử 1499 | Tờ dụ đề ngày 27 sau mục tháng giêng; tr. 758 ghi tháng 3 lập | Ghi "đầu năm", lễ lập tháng 12 |
+
+## Đợt 6b
+
+| Việc | Các chỗ chép khác nhau | Trang dùng |
+|---|---|---|
+| Mạc Đăng Dung mất | Toàn thư: ngày 22 tháng 8 năm 1541. Đại Việt thông sử: ngày 27 (Ất Hợi), đoạn khác ghi ngày Nhâm Tuất phát bệnh; thọ 59 tuổi. | Chỉ ghi tháng 8 năm 1541 |
+| Đất nộp nhà Minh năm 1540 | Toàn thư kể sáu động (Tê Phù, Kim Lặc, Cổ Sâm, Liễu Cát, An Lương, La Phù); Thông sử kể bốn (Tư Lẫm, Kim Lặc, Cổ Sâm, Liễu Cát); tờ tâu của Mao Bá Ôn nói bốn động. | "Mấy động ở châu Vĩnh An" |
+| Ai đòi giết Chử Khải, Trịnh Hựu, Ngô Bính (1518) | Toàn thư: bộ tướng Trần Chân đòi, vua theo lời Đàm Cử. Thông sử: Đăng Dung mạo lời yêu sách. | Nêu cả hai, ghi rõ nguồn |
+| Thân thế Nguyễn Kim | Toàn thư: có thuyết là con Nguyễn Hoằng Dụ. Thông sử: Nguyễn Cam, em Hoằng Dụ. | Nêu cả hai ở mục nguồn |
+| Lập Lê Trang Tông | Toàn thư: tháng 12 năm 1532 lập (quyển 15), tháng giêng 1533 lên ngôi ở Ai Lao (quyển 16). Thông sử, truyện Mạc Đăng Dung: mùa xuân 1533, không nêu Nguyễn Kim; truyện Mạc Đăng Doanh: tháng 12 năm 1532, có Nguyễn Cam, khớp Toàn thư. | Theo Toàn thư |
+| Trần Chân | Quê: La Ninh (Toàn thư), La Khê (Cương mục). Đoạn giết năm 1518 ghi "6 người" nhưng kể năm tên. | La Ninh; "mấy người trong phe" |
+| Trần Cảo | Cương mục chép là Trần Cao. | Trần Cảo |
+| Hạ độc Nguyễn Kim | Toàn thư: Trung Hậu hầu, không rõ tên. Trang `duong-chap-nhat` hiện tả Dương Chấp Nhất là tướng thời Trịnh Tùng, không nhắc việc đầu độc; cần soát lại trang ấy. | Gọi tước hiệu, không dẫn link |
+| Lương Đắc Bằng là thầy Nguyễn Bỉnh Khiêm | Toàn thư không chép trong các đoạn có tên ông; chưa đối chiếu nguồn khác. | Ghi là chưa đối chiếu |

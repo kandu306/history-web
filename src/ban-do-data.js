@@ -591,6 +591,8 @@ const DATABASE = {
       { name: "Mạc Đăng Dung",   url: "nhan-vat/mac-dang-dung.html",   role: "king"     },
       { name: "Nguyễn Kim",      url: "nhan-vat/nguyen-kim.html",      role: "official" },
       { name: "Trần Cảo",        url: "nhan-vat/tran-cao.html",        role: "enemy"    },
+      { name: "Trần Chân",       url: "nhan-vat/tran-chan.html",       role: "official" },
+      { name: "Lương Đắc Bằng",  url: "nhan-vat/luong-dac-bang.html",  role: "advisor"  },
       { name: "Nguyễn Phục", url: "nhan-vat/nguyen-phuc.html", role: "official" }
     ],
     lineConnections: []
