@@ -111,3 +111,13 @@ khối "nguồn lệch"; bảng này là chỗ lưu.
 
 - Phần 1497–1527 dựa vào ĐVSKTT; chưa đối chiếu Lịch sử Việt Nam tập 3.
 - Đoạn về Vũ Như Tô chỉ theo sử; chưa đối chiếu nguồn khác.
+
+## Đợt 6a (năm vua 1497–1527): chỗ lệch giữ ở đây, không đưa lên trang
+
+| Việc | Chỗ lệch | Cách xử lý trên trang |
+|---|---|---|
+| Tuổi Tương Dực | Toàn thư ghi thọ 24, năm sinh 1495 và năm mất 1516 không khớp | Không nêu tuổi |
+| Tuổi Chiêu Tông | Sinh 1506; khi lên ngôi chép 14 tuổi; khi mất chép thọ 26 | Ghi năm sinh, không nêu tuổi |
+| Hoàng hậu Trần Thị Tùng | tr. 762 chép "chết sớm", tr. 770 chép tự thắt cổ năm 1509 | Theo tr. 770 |
+| Cái chết Uy Mục | Uống thuốc độc; thuyết khác: bị giết ở quán Bắc sứ | Theo thuyết chính |
+| Tháng chọn thái tử 1499 | Tờ dụ đề ngày 27 sau mục tháng giêng; tr. 758 ghi tháng 3 lập | Ghi "đầu năm", lễ lập tháng 12 |
