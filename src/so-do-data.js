@@ -793,7 +793,8 @@ const DYNASTY_DATA = [
           note: "Đỉnh cao Nhà Mạc. 22 khoa thi liên tục 3 năm/lần. Cảng Vân Đồn thương mại sôi động. Thuế nhẹ, hình phạt khoan hòa. Được chính sử đối thủ thừa nhận. Mất 1540 — khởi đầu suy yếu.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/phung-khac-khoan.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Trạng Bùng · Sứ thần tài ba", name: "Phùng Khắc Khoan", desc: "Học trò Nguyễn Bỉnh Khiêm. Ban đầu phục vụ Nhà Mạc, sau theo Lê Trung Hưng. Đi sứ Trung Hoa 1597 — mang về kỹ thuật trồng ngô, đổi 'thất bại ngoại giao' thành 'thắng lợi nông nghiệp'." }
+          { href: "nhan-vat/phung-khac-khoan.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Trạng Bùng · Sứ thần tài ba", name: "Phùng Khắc Khoan", desc: "Học trò Nguyễn Bỉnh Khiêm. Ban đầu phục vụ Nhà Mạc, sau theo Lê Trung Hưng. Đi sứ Trung Hoa 1597 — mang về kỹ thuật trồng ngô, đổi 'thất bại ngoại giao' thành 'thắng lợi nông nghiệp'." },
+          { href: "nhan-vat/duong-chap-nhat.html", iconClass: "icon-official", icon: "🏴", roleClass: "role-official", role: "Tướng Mạc · Trá hàng", name: "Dương Chấp Nhất", desc: "Hoạn quan, tước Trung Hậu hầu, từng trấn giữ Thanh Hóa cho nhà Mạc. Ra hàng nhà Lê năm 1543, rồi năm 1545 bỏ thuốc độc giết Nguyễn Kim và trốn về." }
         ]
       },
       {
@@ -808,8 +809,7 @@ const DYNASTY_DATA = [
           note: "Thừa hưởng Nhà Mạc đã bị bào mòn 60 năm chiến tranh tiêu hao. Nội bộ tranh giành, nguồn lực phân tán. Bị Trịnh Tùng đánh chiếm Thăng Long 1592, bị bắt và xử tử — kết thúc Nhà Mạc tại Thăng Long.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/trinh-tung.html", iconClass: "icon-enemy", icon: "⚔️", roleClass: "role-enemy", role: "Chúa Trịnh · Kẻ kết thúc Nhà Mạc", name: "Trịnh Tùng", desc: "Con trai Trịnh Kiểm. Đánh chiếm Thăng Long 1592, kết thúc Nhà Mạc. Ép vua Lê Kính Tông tự vẫn 1619. Lập mô hình Chúa-Vua tồn tại 200 năm — thực quyền không cần ngai vàng." },
-          { href: "nhan-vat/duong-chap-nhat.html", iconClass: "icon-official", icon: "🏴", roleClass: "role-official", role: "Tướng Mạc · Chiến đến cùng", name: "Dương Chấp Nhất", desc: "Tướng trung thành nhà Mạc, chiến đấu đến những ngày cuối cùng. Đại diện cho tầng lớp quan lại và tướng lĩnh Nhà Mạc bị lịch sử phe thắng cuộc cố tình xóa mờ." }
+          { href: "nhan-vat/trinh-tung.html", iconClass: "icon-enemy", icon: "⚔️", roleClass: "role-enemy", role: "Chúa Trịnh · Kẻ kết thúc Nhà Mạc", name: "Trịnh Tùng", desc: "Con trai Trịnh Kiểm. Đánh chiếm Thăng Long 1592, kết thúc Nhà Mạc. Ép vua Lê Kính Tông tự vẫn 1619. Lập mô hình Chúa-Vua tồn tại 200 năm — thực quyền không cần ngai vàng." }
         ]
       }
     ]

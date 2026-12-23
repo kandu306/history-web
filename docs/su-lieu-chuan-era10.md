@@ -133,5 +133,5 @@ khối "nguồn lệch"; bảng này là chỗ lưu.
 | Lập Lê Trang Tông | Toàn thư: tháng 12 năm 1532 lập (quyển 15), tháng giêng 1533 lên ngôi ở Ai Lao (quyển 16). Thông sử, truyện Mạc Đăng Dung: mùa xuân 1533, không nêu Nguyễn Kim; truyện Mạc Đăng Doanh: tháng 12 năm 1532, có Nguyễn Cam, khớp Toàn thư. | Theo Toàn thư |
 | Trần Chân | Quê: La Ninh (Toàn thư), La Khê (Cương mục). Đoạn giết năm 1518 ghi "6 người" nhưng kể năm tên. | La Ninh; "mấy người trong phe" |
 | Trần Cảo | Cương mục chép là Trần Cao. | Trần Cảo |
-| Hạ độc Nguyễn Kim | Toàn thư: Trung Hậu hầu, không rõ tên. Trang `duong-chap-nhat` hiện tả Dương Chấp Nhất là tướng thời Trịnh Tùng, không nhắc việc đầu độc; cần soát lại trang ấy. | Gọi tước hiệu, không dẫn link |
+| Hạ độc Nguyễn Kim | Toàn thư: Trung Hậu hầu, không rõ tên. Đại Việt thông sử cũng chỉ gọi tước hiệu. Lịch sử Việt Nam tập 4 ghi Dương Chấp Nhất. Trang cũ (tướng trung thành chiến đấu đến cuối) không có nguồn, đã viết lại. | Dùng tên, ghi rõ theo nguồn nào |
 | Lương Đắc Bằng là thầy Nguyễn Bỉnh Khiêm | Toàn thư không chép trong các đoạn có tên ông; chưa đối chiếu nguồn khác. | Ghi là chưa đối chiếu |
