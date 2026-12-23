@@ -93,3 +93,21 @@ khối "nguồn lệch"; bảng này là chỗ lưu.
   Năm sinh, mất lấy theo đó.
 - Thời Thánh Tông còn nhiều việc chưa đưa vào: khảo khóa, quân đội, kinh tế,
   đối chiếu số quân các đợt đánh phía tây 1479.
+
+## Đợt 5 — Chương 1497–1527, tổng quan, bốn trang sự kiện
+
+| Việc | Lệch thế nào | Trang đang viết |
+|---|---|---|
+| Ai lập Uy Mục | ĐVSKTT tr. 759: Túc Tông dụ chọn Tuấn; tr. 760–761: Kính phi mưu lập, Nhữ Vi đóng cửa thành | Ghi cả hai |
+| Ngày quân Lê Oanh tiến | tr. 768–771: tháng 11–12/1509; tr. 773: tháng 10 | "Cuối 1509" |
+| Cái chết Uy Mục | tr. 771: uống thuốc độc; thuyết khác: Nguyễn Văn Lang giết | Ghi cả hai |
+| Người thân Lê Oanh bị giết | tr. 770 chép "cha" (đã mất từ trước); chú dịch theo Cương mục: mẹ | Chỉ ghi anh và em |
+| Tuổi Chiêu Tông khi lên ngôi | tr. 794: 14; tr. 798: sinh 1506 | "Còn nhỏ" |
+| Năm mất Hiến Tông | tr. 757 bản quét in 1506 | 1504 |
+| Lê trung hưng | tr. 829: lập Lê Ninh tháng 12 Nhâm Thìn (1532) | "cuối 1532, thường tính từ 1533" |
+| Trần Cảo / Trần Cao | Cương mục chép Trần Cao | Trần Cảo |
+
+## Chưa kiểm chứng (đợt 5)
+
+- Phần 1497–1527 dựa vào ĐVSKTT; chưa đối chiếu Lịch sử Việt Nam tập 3.
+- Đoạn về Vũ Như Tô chỉ theo sử; chưa đối chiếu nguồn khác.
