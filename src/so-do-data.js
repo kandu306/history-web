@@ -634,12 +634,27 @@ const DYNASTY_DATA = [
           name: "Lê Thái Tông", nameStyle: "color:white;",
           realName: "Lê Nguyên Long · 1423 – 1442 SCN", realNameStyle: "color:#d6d3d1;",
           years: "📅 Trị vì: 1433 – 1442", yearsStyle: "background:rgba(0,0,0,0.4); color:#86efac;",
-          note: "Lên ngôi 11 tuổi, ép quyền thần Lê Sát tự tử năm 15 tuổi. Mở khoa thi Nho học đầu tiên 1442. Chết đột ngột tại Lệ Chi Viên năm 20 tuổi — kéo theo thảm án tru di Nguyễn Trãi.", noteStyle: "color:#d6d3d1;"
+          note: "Lên ngôi 11 tuổi, năm 15 tuổi buộc đại tư đồ Lê Sát tự tử. Năm 1442 lần đầu dựng bia tiến sĩ. Mất ở vườn Lệ Chi năm 20 tuổi, sau đó Nguyễn Trãi bị giết đến ba đời.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/le-sat.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Đại công thần · Thái sư nhiếp chính", name: "Lê Sát", desc: "Dũng tướng khai quốc, nắm quyền nhiếp chính khi vua còn nhỏ. Độc đoán, loại bỏ đồng liêu. Năm 1437 bị vua 15 tuổi ép tự tử — bi kịch của người giỏi chiến trường nhưng thất bại trong triều đình." },
-          { href: "nhan-vat/nguyen-thi-anh.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Hoàng hậu · Nhiếp chính 1442–1453", name: "Nguyễn Thị Anh", desc: "Hoàng hậu thao túng hậu cung, hãm hại đối thủ Ngô Thị Ngọc Dao. Có thể đứng sau vụ Lệ Chi Viên 1442 — đổ tội Nguyễn Thị Lộ để thanh trừng Nguyễn Trãi. Nhiếp chính 11 năm." },
-          { href: "nhan-vat/nguyen-thi-lo.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Lễ Nghi Học Sĩ · Vợ lẽ Nguyễn Trãi", name: "Nguyễn Thị Lộ", desc: "Nữ học sĩ duy nhất có chức quan triều đình. Bí mật cứu mạng Ngô Thị Ngọc Dao (mẹ Lê Thánh Tông). Bị đổ tội giết vua — cùng Nguyễn Trãi bị tru di tam tộc 1442. Minh oan 1464." }
+          { href: "nhan-vat/le-sat.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Công thần · Đại tư đồ phụ chính", name: "Lê Sát", desc: "Tướng Lam Sơn, đứng đầu triều khi vua còn nhỏ, giết Lưu Nhân Chú. Năm 1437 bị bãi chức rồi cho tự tử." },
+          { href: "nhan-vat/nguyen-thi-lo.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Lễ Nghi Học Sĩ · Vợ lẽ Nguyễn Trãi", name: "Nguyễn Thị Lộ", desc: "Vợ lẽ Nguyễn Trãi, được gọi vào cung làm lễ nghi học sĩ. Bị quy tội giết vua, bị giết cùng Nguyễn Trãi đến ba đời năm 1442." }
+        ]
+      },
+      {
+        king: {
+          href: "nhan-vat/le-nhan-tong.html",
+          cardStyle: "border-color: rgba(22,101,52,0.5); background: linear-gradient(135deg, #030a06 0%, #0a1f0e 100%); color: white;",
+          crown: "👑",
+          title: "Vua Lên Ngôi Lúc Hai Tuổi", titleStyle: "color:#86efac;",
+          name: "Lê Nhân Tông", nameStyle: "color:white;",
+          realName: "Lê Bang Cơ · 1441 – 1459 SCN", realNameStyle: "color:#d6d3d1;",
+          years: "📅 Trị vì: 1442 – 1459", yearsStyle: "background:rgba(0,0,0,0.4); color:#86efac;",
+          note: "Mẹ buông rèm đến năm 1453. Thân chính sáu năm, được sử khen thương dân, bị người anh là Nghi Dân giết.", noteStyle: "color:#d6d3d1;"
+        },
+        officials: [
+          { href: "nhan-vat/nguyen-thi-anh.html", iconClass: "icon-queen", icon: "👸", roleClass: "role-queen", role: "Hoàng thái hậu · Buông rèm 1443–1453", name: "Nguyễn Thị Anh", desc: "Mẹ Lê Nhân Tông, quyết việc nước thay con mười năm. Bị giết năm 1459 trong cuộc cướp ngôi của Nghi Dân." },
+          { href: "nhan-vat/le-nghi-dan.html", iconClass: "icon-official", icon: "🗡️", roleClass: "role-official", role: "Lạng Sơn vương · Tiếm ngôi 1459–1460", name: "Lê Nghi Dân", desc: "Thái tử bị truất, giết em để lên ngôi, tám tháng sau bị các đại thần phế." }
         ]
       },
       {

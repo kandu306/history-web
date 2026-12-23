@@ -546,7 +546,8 @@ const DATABASE = {
     lessons: [
       { name: "Nhà Hậu Lê — Tổng Quan", url: "bai-hoc/nha-hau-le-tong-quan.html" },
       { name: "Chap 1 · Khởi Nghĩa Lam Sơn (1418–1427)", url: "bai-hoc/hau-le-khang-chien-chong-minh.html" },
-      { name: "Chap 2 · Đỉnh Cao Hoàng Kim (1428–1497)", url: "bai-hoc/nha-hau-le-chap2-dinh-cao-hoang-kim.html" },
+      { name: "Chap 2 · Nhà Lê Buổi Đầu (1428–1459)", url: "bai-hoc/nha-le-so-1428-1459.html" },
+      { name: "Lê Thánh Tông · Đỉnh Cao Hoàng Kim (1460–1497)", url: "bai-hoc/nha-hau-le-chap2-dinh-cao-hoang-kim.html" },
       { name: "Chap 3 · Suy Tàn & Mạc Thay Thế (1497–1527)", url: "bai-hoc/nha-hau-le-chap3-suy-tan-mac-thay-the.html" },
       { name: "└ 1497–1505 · Lê Hiến Tông & Lê Túc Tông", url: "bai-hoc/nha-hau-le-chap4-cum1-le-hien-tong.html" },
       { name: "└ 1505–1509 · Lê Uy Mục — Vua Quỷ", url: "bai-hoc/nha-hau-le-chap4-cum2-le-uy-muc.html" },
@@ -554,11 +555,15 @@ const DATABASE = {
       { name: "└ 1516–1527 · Triều Đình Tan Rã & Mạc Soán Ngôi", url: "bai-hoc/nha-hau-le-chap4-cum4-trieu-dinh-tan-ra.html" },
       { name: "Sự kiện 1426: Trận Tốt Động – Chúc Động", url: "bai-hoc/tran-tot-dong-chuc-dong-1426.html" },
       { name: "Sự kiện 1427: Chi Lăng – Xương Giang", url: "bai-hoc/tran-chi-lang-xuong-giang-1427.html" },
-      { name: "Sự kiện 1427: Hội thề Đông Quan", url: "bai-hoc/hoi-the-dong-quan-1427.html" }
+      { name: "Sự kiện 1427: Hội thề Đông Quan", url: "bai-hoc/hoi-the-dong-quan-1427.html" },
+      { name: "Sự kiện 1442: Vụ án Lệ Chi Viên", url: "bai-hoc/vu-an-le-chi-vien-1442.html" },
+      { name: "Sự kiện 1459: Biến loạn Nghi Dân", url: "bai-hoc/bien-loan-cung-dinh-1459.html" }
     ],
     figures: [
       { name: "Lê Lợi",          url: "nhan-vat/le-loi.html",          role: "king"     },
       { name: "Lê Thái Tông",    url: "nhan-vat/le-thai-tong.html",    role: "king"     },
+      { name: "Lê Nhân Tông",    url: "nhan-vat/le-nhan-tong.html",    role: "king"     },
+      { name: "Lê Nghi Dân",     url: "nhan-vat/le-nghi-dan.html",     role: "king"     },
       { name: "Lê Thánh Tông",   url: "nhan-vat/le-thanh-tong.html",   role: "king"     },
       { name: "Nguyễn Trãi",     url: "nhan-vat/nguyen-trai.html",     role: "advisor"  },
       { name: "Lê Lai",          url: "nhan-vat/le-lai.html",          role: "official" },

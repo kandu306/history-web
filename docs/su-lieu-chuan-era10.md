@@ -47,3 +47,24 @@ khối "nguồn lệch"; bảng này là chỗ lưu.
   chưa đọc thấy. Không có liệt truyện của bốn người trong bản text Thông sử.
 - Lý do Đinh Liệt bị giam 1444 và Nguyễn Xí bị bãi 1445: chưa đọc thấy.
 - LSVN3 phần Tốt Động, Chi Lăng, Đông Quan (sau tr. 119) chưa đối chiếu.
+
+## Đợt 3 — Chương 1428–1459
+
+| Việc | Lệch thế nào | Trang đang viết |
+|---|---|---|
+| Tuổi Lê Nhân Tông | ĐVSKTT tr. 579: thọ 29; năm sinh 1441 cùng trang | Khoảng 19 |
+| Ngày lập Bang Cơ | tr. 577: tháng 11/1441; tr. 579: tháng 6/1442 | 1441 |
+| Án 1442, bà Nguyễn Thị Anh | Tiểu sử Nguyễn Trãi (Bùi Văn Nguyên): bà chủ mưu; ĐVSKTT không chép, còn chép bà yêu Tư Thành | Ghi là chuyện đời sau |
+| Nguyễn Thị Lộ được rửa oan | Chưa thấy nguồn | Không ghi |
+| Cái chết Lê Nghi Dân | Chỉ có ở lời xét chép kèm (tr. 612) | Ghi là một thuyết |
+| Phe Nghi Dân | tr. 607: hơn 100; Trung hưng ký: hơn 300 | Hơn trăm |
+
+## Chưa kiểm chứng (đợt 3)
+
+- Lịch sử Việt Nam tập 3: chưa tìm được phần thuật chính trị 1428–1459; các
+  trang đợt 3 dựa vào ĐVSKTT.
+- Lý do Lê Sát giết Lưu Nhân Chú, lý do giết Trịnh Khả, Trịnh Khắc Phục 1451.
+- Việc rửa oan Nguyễn Trãi và bà vợ họ Phạm chỉ thấy ở chú thích bản dịch
+  (không ghi năm); năm 1464 lấy theo sách của Bùi Văn Nguyên.
+- tr. 587 chép "vua và hoàng hậu đến chùa" khi vua 8 tuổi; ngờ là hoàng thái
+  hậu, trang chỉ ghi "vua đến chùa".

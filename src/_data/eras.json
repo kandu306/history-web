@@ -880,8 +880,12 @@
             "text": "1418–1427 · Khởi Nghĩa Lam Sơn"
           },
           {
+            "href": "bai-hoc/nha-le-so-1428-1459.html",
+            "text": "1428–1459 · Nhà Lê Buổi Đầu"
+          },
+          {
             "href": "bai-hoc/nha-hau-le-chap2-dinh-cao-hoang-kim.html",
-            "text": "1428–1497 · Đỉnh Cao Hoàng Kim"
+            "text": "1460–1497 · Đỉnh Cao Hoàng Kim"
           },
           {
             "href": "bai-hoc/nha-hau-le-chap3-suy-tan-mac-thay-the.html",
@@ -921,6 +925,14 @@
           {
             "href": "bai-hoc/hoi-the-dong-quan-1427.html",
             "text": "1427 · Hội Thề Đông Quan"
+          },
+          {
+            "href": "bai-hoc/vu-an-le-chi-vien-1442.html",
+            "text": "1442 · Vụ Án Lệ Chi Viên"
+          },
+          {
+            "href": "bai-hoc/bien-loan-cung-dinh-1459.html",
+            "text": "1459 · Biến Loạn Nghi Dân"
           }
         ]
       }
@@ -962,6 +974,14 @@
         "href": "nhan-vat/le-thai-tong.html",
         "text": "Lê Thái Tông"
       },
+          {
+            "href": "nhan-vat/le-nhan-tong.html",
+            "text": "Lê Nhân Tông"
+          },
+          {
+            "href": "nhan-vat/le-nghi-dan.html",
+            "text": "Lê Nghi Dân"
+          },
       {
         "href": "nhan-vat/le-thanh-tong.html",
         "text": "Lê Thánh Tông"
