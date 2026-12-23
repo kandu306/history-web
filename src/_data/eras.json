@@ -933,6 +933,14 @@
           {
             "href": "bai-hoc/bien-loan-cung-dinh-1459.html",
             "text": "1459 · Biến Loạn Nghi Dân"
+          },
+          {
+            "href": "bai-hoc/danh-chiem-thanh-1471.html",
+            "text": "1471 · Đánh Chiêm Thành"
+          },
+          {
+            "href": "bai-hoc/luat-hong-duc.html",
+            "text": "Luật Hồng Đức"
           }
         ]
       }
@@ -1003,6 +1011,10 @@
         "text": "Thân Nhân Trung"
       },
       {
+        "href": "nhan-vat/ngo-si-lien.html",
+        "text": "Ngô Sĩ Liên"
+      },
+      {
         "href": "nhan-vat/luong-the-vinh.html",
         "text": "Lương Thế Vinh"
       },
@@ -1052,7 +1064,7 @@
       },
       {
         "href": "nhan-vat/nguyen-phuc.html",
-        "text": "Nguyễn Phục (Đán Đông Đại vương)"
+        "text": "Nguyễn Phục"
       }
     ],
     "characterLabel": "👤 Nhân vật",

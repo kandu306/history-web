@@ -68,3 +68,28 @@ khối "nguồn lệch"; bảng này là chỗ lưu.
   (không ghi năm); năm 1464 lấy theo sách của Bùi Văn Nguyên.
 - tr. 587 chép "vua và hoàng hậu đến chùa" khi vua 8 tuổi; ngờ là hoàng thái
   hậu, trang chỉ ghi "vua đến chùa".
+
+## Đợt 4 — Thời Lê Thánh Tông
+
+| Việc | Lệch thế nào | Trang đang viết |
+|---|---|---|
+| Số quân đánh Chiêm | ĐVSKTT tr. 655: 26 vạn; tr. 660 riêng cánh vua ra cửa biển: hơn 70 vạn | 26 vạn, ghi "Toàn thư chép vua gọi" |
+| Năm ban hành luật Hồng Đức | Trang cũ ghi 1483; LSVN3 tr. 253: soạn qua nhiều đời, hoàn thiện niên hiệu Hồng Đức; chưa thấy ĐVSKTT ghi ngày ban hành | Không nêu năm |
+| Nguyễn Phục và thuyền lương | Trang cũ kể như sử; ĐVSKTT (đã tra chữ "Nguyễn Phục") không chép | Tách riêng thành lời truyền |
+| Câu "Hiền tài là nguyên khí" | Chưa đối chiếu được toàn văn bia 1442; ĐVSKTT tr. 738 chép Hiến Tông năm 1499 dùng câu gần như vậy | Ghi "được truyền là" |
+| Lương Thế Vinh ở Tao Đàn | LSVN3 tr. 586 chép ông dự; danh sách họa thơ ĐVSKTT tr. 720 không có tên | Không ghi |
+| Số người họa Quỳnh uyển cửu ca | ĐVSKTT tr. 720 liệt 27 tên | "gần ba mươi" |
+| Thứ tự "toán học" | LSVN3 tr. 363 gọi Vũ Hữu là xuất sắc nhất | Ghi cả Vinh và Vũ Hữu |
+
+## Chưa kiểm chứng (đợt 4)
+
+- Quốc triều hình luật: số điều, nội dung điều luật dẫn theo LSVN3, chưa
+  đối chiếu bản dịch riêng của bộ luật.
+- Ngô Sĩ Liên: chuyện dự khởi nghĩa Lam Sơn (gia phả) và thọ 99 tuổi (văn
+  bia) chỉ dẫn theo LSVN3 tr. 595. Năm sinh, năm mất, tội phạm trước 1464.
+- Nguyễn Phục: quê, năm sinh, khoa đỗ, năm mất; 12 tội không được liệt kê.
+  Trang cũ ghi tiến sĩ 1442, quê Thanh Miện: chưa kiểm được, đã bỏ.
+- Phụ lục tiểu sử LSVN3: tr. 586 (Lương Thế Vinh), 617–618 (Thân Nhân Trung).
+  Năm sinh, mất lấy theo đó.
+- Thời Thánh Tông còn nhiều việc chưa đưa vào: khảo khóa, quân đội, kinh tế,
+  đối chiếu số quân các đợt đánh phía tây 1479.

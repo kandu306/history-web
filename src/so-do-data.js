@@ -666,12 +666,13 @@ const DYNASTY_DATA = [
           name: "Lê Thánh Tông", nameStyle: "color:white;",
           realName: "Lê Tư Thành · 1442 – 1497 SCN", realNameStyle: "color:#d6d3d1;",
           years: "📅 Trị vì: 1460 – 1497 · Niên hiệu Hồng Đức", yearsStyle: "background:rgba(0,0,0,0.4); color:#86efac;",
-          note: "Bãi bỏ Tể tướng — trực tiếp điều hành 6 Bộ. Minh oan Nguyễn Trãi 1464. Nam Tiến 1471 với 26 vạn quân. Luật Hồng Đức 1483 — bảo vệ quyền phụ nữ. Hội Tao Đàn — nhà thơ, nhà lập pháp, tướng quân cùng một người.", noteStyle: "color:#d6d3d1;"
+          note: "Bãi bỏ Tể tướng — trực tiếp điều hành 6 Bộ. Minh oan Nguyễn Trãi 1464. Đánh Chiêm Thành 1470–1471. Quan chế 1471. Hoàn thiện luật Hồng Đức, trong đó có một số quyền tài sản cho phụ nữ. Hội Tao Đàn — nhà thơ, nhà lập pháp, tướng quân cùng một người.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/luong-the-vinh.html", iconClass: "icon-advisor", icon: "🧮", roleClass: "role-advisor", role: "Trạng nguyên 1463 · Hội Tao Đàn", name: "Lương Thế Vinh — Trạng Lường", desc: "Trạng nguyên 22 tuổi. Viết Đại Thành Toán Pháp — sách toán thực hành đầu tiên của Việt Nam. Sáng lập ký âm hát chèo, tuồng. Thiên tài đa lĩnh vực hiếm có." },
-          { href: "nhan-vat/than-nhan-trung.html", iconClass: "icon-advisor", icon: "📖", roleClass: "role-advisor", role: "Tiến sĩ 1469 · Phó Tao Đàn", name: "Thân Nhân Trung", desc: "Đỗ Tiến sĩ năm 50 tuổi. Phó Nguyên soái Hội Tao Đàn. Viết văn bia Quốc Tử Giám 1484 với câu bất hủ: \"Hiền tài là nguyên khí quốc gia.\"" },
-          { href: "nhan-vat/tra-toan.html", iconClass: "icon-enemy", icon: "⚔️", roleClass: "role-enemy", role: "Vua Chiêm Thành · Đối lập", name: "Trà Toàn", desc: "Vua Chiêm Thành liên tục khiêu khích Đại Việt. Ảo tưởng sức mạnh bản thân — bị 26 vạn quân Lê Thánh Tông đánh tan 1471, bắt sống. Chiêm Thành không bao giờ phục hồi." }
+          { href: "nhan-vat/ngo-si-lien.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Sử quan · Tiến sĩ 1442", name: "Ngô Sĩ Liên", desc: "Soạn Đại Việt sử ký toàn thư, dâng năm 1479." },
+          { href: "nhan-vat/luong-the-vinh.html", iconClass: "icon-advisor", icon: "🧮", roleClass: "role-advisor", role: "Trạng nguyên 1463", name: "Lương Thế Vinh — Trạng Lường", desc: "Trạng nguyên 1463 khi 22 tuổi. Giỏi toán đo đạc, viết Đại thành toán pháp. Từng tâu hặc quan sai phạm và soạn biểu bang giao." },
+          { href: "nhan-vat/than-nhan-trung.html", iconClass: "icon-advisor", icon: "📖", roleClass: "role-advisor", role: "Tiến sĩ 1469 · Phó Tao Đàn", name: "Thân Nhân Trung", desc: "Đỗ tiến sĩ 1469 khi đã hơn 50 tuổi. Phó nguyên súy Tao Đàn. Cùng soạn Thiên Nam dư hạ tập và bài ký bia tiến sĩ năm 1484." },
+          { href: "nhan-vat/tra-toan.html", iconClass: "icon-enemy", icon: "⚔️", roleClass: "role-enemy", role: "Vua Chiêm Thành · Đối lập", name: "Trà Toàn", desc: "Vua Chiêm Thành, đánh châu Hóa năm 1470. Mất kinh đô Chà Bàn đầu năm 1471, bị bắt và chết trên đường bị giải ra Bắc." }
         ]
       },
       {

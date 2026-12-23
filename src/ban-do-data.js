@@ -557,7 +557,9 @@ const DATABASE = {
       { name: "Sự kiện 1427: Chi Lăng – Xương Giang", url: "bai-hoc/tran-chi-lang-xuong-giang-1427.html" },
       { name: "Sự kiện 1427: Hội thề Đông Quan", url: "bai-hoc/hoi-the-dong-quan-1427.html" },
       { name: "Sự kiện 1442: Vụ án Lệ Chi Viên", url: "bai-hoc/vu-an-le-chi-vien-1442.html" },
-      { name: "Sự kiện 1459: Biến loạn Nghi Dân", url: "bai-hoc/bien-loan-cung-dinh-1459.html" }
+      { name: "Sự kiện 1459: Biến loạn Nghi Dân", url: "bai-hoc/bien-loan-cung-dinh-1459.html" },
+      { name: "Sự kiện 1471: Đánh Chiêm Thành", url: "bai-hoc/danh-chiem-thanh-1471.html" },
+      { name: "Sự kiện: Luật Hồng Đức", url: "bai-hoc/luat-hong-duc.html" }
     ],
     figures: [
       { name: "Lê Lợi",          url: "nhan-vat/le-loi.html",          role: "king"     },
@@ -573,6 +575,7 @@ const DATABASE = {
       { name: "Nguyễn Xí", url: "nhan-vat/nguyen-xi.html", role: "official" },
       { name: "Đinh Liệt", url: "nhan-vat/dinh-liet.html", role: "official" },
       { name: "Lê Sát",          url: "nhan-vat/le-sat.html",          role: "official" },
+      { name: "Ngô Sĩ Liên",     url: "nhan-vat/ngo-si-lien.html",     role: "advisor"  },
       { name: "Thân Nhân Trung", url: "nhan-vat/than-nhan-trung.html", role: "advisor"  },
       { name: "Lương Thế Vinh",  url: "nhan-vat/luong-the-vinh.html",  role: "advisor"  },
       { name: "Nguyễn Thị Anh",  url: "nhan-vat/nguyen-thi-anh.html",  role: "queen"    },
@@ -588,7 +591,7 @@ const DATABASE = {
       { name: "Mạc Đăng Dung",   url: "nhan-vat/mac-dang-dung.html",   role: "king"     },
       { name: "Nguyễn Kim",      url: "nhan-vat/nguyen-kim.html",      role: "official" },
       { name: "Trần Cảo",        url: "nhan-vat/tran-cao.html",        role: "enemy"    },
-      { name: "Nguyễn Phục (Đán Đông Đại vương)", url: "nhan-vat/nguyen-phuc.html", role: "official" }
+      { name: "Nguyễn Phục", url: "nhan-vat/nguyen-phuc.html", role: "official" }
     ],
     lineConnections: []
   },
