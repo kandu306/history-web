@@ -609,16 +609,16 @@ const DYNASTY_DATA = [
           href: "nhan-vat/le-loi.html",
           cardStyle: "border-color: rgba(22,101,52,0.5); background: linear-gradient(135deg, #030a06 0%, #0a1f0e 100%); color: white;",
           crown: "👑",
-          title: "Khai Quốc Anh Hùng / Bạo Chúa Thời Bình", titleStyle: "color:#86efac;",
+          title: "Khai Quốc · Sử Chép Đa Nghi", titleStyle: "color:#86efac;",
           name: "Lê Lợi — Lê Thái Tổ", nameStyle: "color:white;",
           realName: "Bình Định Vương · 1385 – 1433 SCN", realNameStyle: "color:#d6d3d1;",
           years: "📅 Kháng chiến: 1418–1427 · Trị vì: 1428–1433", yearsStyle: "background:rgba(0,0,0,0.4); color:#86efac;",
-          note: "10 năm nằm gai nếm mật, giải phóng Đại Việt. Cấp thuyền cho 10 vạn quân Minh rút về — khoan dung hiếm có. Nhưng khi ngồi vững ngai vàng, bức tử Trần Nguyên Hãn, giết Phạm Văn Xảo — những người đã cứu mạng ông.", noteStyle: "color:#d6d3d1;"
+          note: "Mười năm chiến tranh, buộc quân Minh rút về và cấp thuyền ngựa cho họ. Lên ngôi, vì nghi ngờ mà để Trần Nguyên Hãn và Phạm Văn Xảo, hai công thần lớn, phải chết.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/nguyen-trai.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Quân sư · Ức Trai", name: "Nguyễn Trãi", desc: "Chiến lược Tâm Công, soạn Bình Ngô Đại Cáo. Vĩ nhân trí tuệ lớn nhất lịch sử Việt Nam. Bị tru di tam tộc 1442 vì vụ án Lệ Chi Viên — minh oan 22 năm sau khi chết." },
-          { href: "nhan-vat/le-lai.html", iconClass: "icon-official", icon: "🛡️", roleClass: "role-official", role: "Tướng tâm phúc · Lũng Nhai", name: "Lê Lai", desc: "Khoác áo bào giả làm Lê Lợi, dẫn 500 quân cảm tử xông vào trại giặc Minh chịu chết để cứu nghĩa quân. \"Giỗ Lê Lai trước, giỗ Lê Lợi sau.\"" },
-          { href: "nhan-vat/nguyen-chich.html", iconClass: "icon-official", icon: "🗺️", roleClass: "role-official", role: "Đại tướng · Thổ lĩnh", name: "Nguyễn Chích", desc: "Nông dân Thanh Hóa tự lập căn cứ chống Minh. Hiến kế pivot vào Nghệ An 1421 — turning point thay đổi toàn bộ cục diện chiến tranh." }
+          { href: "nhan-vat/nguyen-trai.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Quân sư · Ức Trai", name: "Nguyễn Trãi", desc: "Viết thư dụ hàng tướng Minh và soạn Bình Ngô đại cáo. Bị tru di tam tộc 1442 vì vụ án Lệ Chi Viên — minh oan 22 năm sau khi chết." },
+          { href: "nhan-vat/le-lai.html", iconClass: "icon-official", icon: "🛡️", roleClass: "role-official", role: "Tướng tâm phúc · Lũng Nhai", name: "Lê Lai", desc: "Khoác áo bào giả làm Lê Lợi, dẫn 500 quân cảm tử xông vào trại giặc Minh chịu chết để cứu nghĩa quân. Dân gian truyền câu cúng Lê Lai trước Lê Lợi." },
+          { href: "nhan-vat/nguyen-chich.html", iconClass: "icon-official", icon: "🗺️", roleClass: "role-official", role: "Thiếu úy · Tướng Lam Sơn", name: "Nguyễn Chích", desc: "Tướng Lam Sơn. Năm 1424 bàn kế vào Nghệ An lấy làm gốc rồi mới lấy Đông Đô, mở ra bước ngoặt của cuộc chiến." }
         ]
       },
       {

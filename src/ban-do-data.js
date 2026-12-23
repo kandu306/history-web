@@ -545,7 +545,7 @@ const DATABASE = {
     desc: "Triều đại dài nhất lịch sử Việt Nam (360 năm). Chia 2 giai đoạn: Lê Sơ (1428–1527) — 100 năm đỉnh cao với Lê Thánh Tông, Luật Hồng Đức, Nam Tiến 1471. Lê Trung Hưng (1533–1789) — 250 năm bóng ma trên ngai vàng, Chúa Trịnh – Chúa Nguyễn phân tranh.",
     lessons: [
       { name: "Nhà Hậu Lê — Tổng Quan", url: "bai-hoc/nha-hau-le-tong-quan.html" },
-      { name: "Chap 1 · Kháng Chiến Chống Minh (1418–1427)", url: "bai-hoc/hau-le-khang-chien-chong-minh.html" },
+      { name: "Chap 1 · Khởi Nghĩa Lam Sơn (1418–1427)", url: "bai-hoc/hau-le-khang-chien-chong-minh.html" },
       { name: "Chap 2 · Đỉnh Cao Hoàng Kim (1428–1497)", url: "bai-hoc/nha-hau-le-chap2-dinh-cao-hoang-kim.html" },
       { name: "Chap 3 · Suy Tàn & Mạc Thay Thế (1497–1527)", url: "bai-hoc/nha-hau-le-chap3-suy-tan-mac-thay-the.html" },
       { name: "└ 1497–1505 · Lê Hiến Tông & Lê Túc Tông", url: "bai-hoc/nha-hau-le-chap4-cum1-le-hien-tong.html" },
