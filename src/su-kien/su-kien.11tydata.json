@@ -1,0 +1,6 @@
+{
+  "layout": "page.njk",
+  "rel": "../",
+  "navLabel": "Sự kiện",
+  "ogType": "article"
+}

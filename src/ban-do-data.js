@@ -603,15 +603,16 @@ const DATABASE = {
     category: "Triều đại",
     title: "Nhà Mạc",
     period: "1527 – 1592 SCN",
-    desc: "65 năm tồn tại bị lịch sử đánh giá thiếu công bằng — phe thắng cuộc Lê-Trịnh cần Nhà Mạc là phản diện. Thực tế: Mạc Đăng Doanh (1529–1540) mang lại thịnh trị thực sự, 22 khoa thi liên tục, kinh tế sôi động. Sụp đổ 1592 khi Trịnh Tùng chiếm Thăng Long.",
+    desc: "65 năm tồn tại bị lịch sử đánh giá thiếu công bằng — phe thắng cuộc Lê-Trịnh cần Nhà Mạc là phản diện. Thực tế: Mạc Đăng Doanh (1530–1540) giữ được những năm yên ổn, khoa thi ba năm một lần. Sụp đổ 1592 khi Trịnh Tùng chiếm Thăng Long.",
     lessons: [
       { name: "Chap 1 · Lập Triều & Thịnh Trị (1527–1541)", url: "bai-hoc/nha-mac-chap1-lap-trieu-thinh-tri.html" },
       { name: "Chap 2 · Nam-Bắc Triều & Sụp Đổ (1541–1592)", url: "bai-hoc/nha-mac-chap2-nam-bac-trieu-sup-do.html" },
       { name: "SK1 · Mạc Đăng Dung lên ngôi (1527)", url: "su-kien/mac-dang-dung-len-ngoi.html" },
       { name: "SK2 · Lê Cung Hoàng thoái vị (1527)", url: "su-kien/le-cung-hoang-thoai-vi.html" },
-      { name: "SK3 · Thăng Long Thịnh Trị (1529–1540)", url: "su-kien/thang-long-thinh-tri-mac-dang-doanh.html" },
+      { name: "SK3 · Thăng Long Thịnh Trị (1530–1540)", url: "su-kien/thang-long-thinh-tri-mac-dang-doanh.html" },
       { name: "SK4 · Nguyễn Kim lập Lê Trung Hưng (1533)", url: "su-kien/nguyen-kim-lap-le-trung-hung.html" },
-      { name: "SK5 · Cú Quỳ Lạy Nam Quan (1541)", url: "su-kien/cu-quy-lay-nam-quan.html" }
+      { name: "SK5 · Lạy hàng ở Nam Quan (1540)", url: "su-kien/cu-quy-lay-nam-quan.html" },
+      { name: "SK6 · Thăng Long thất thủ (1592)", url: "su-kien/thang-long-that-thu-1592.html" }
     ],
     figures: [
       { name: "Mạc Đăng Dung",    url: "nhan-vat/mac-dang-dung.html",    role: "king"     },

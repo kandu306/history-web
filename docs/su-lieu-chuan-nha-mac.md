@@ -20,9 +20,15 @@ sử của Lê Quý Đôn (Thông sử), truyện nghịch thần; Lịch sử V
 | Người chạy năm 1551 | ĐVSKTT (bản OCR) ghi "Phúc Hải" chạy về Kim Thành; Phúc Hải đã mất 1546 | Theo Thông sử: Phúc Nguyên |
 | Lời khen/chê | Cả ĐVSKTT và Thông sử đều chép: lúc nhường ngôi thần dân theo; sau đó thất vọng | Chương 1 nêu cả hai ở mục "Vì sao" |
 | Lê Bá Ly về hàng | ĐVSKTT chép từ 1550; Thông sử: 1551 | Theo Thông sử |
-| Lê Công Uyên nổi binh | Thông sử: 1528; ĐVSKTT: 1531 | Không ghi |
+| Lê Công Uyên nổi binh | Thông sử: 1528; ĐVSKTT: 1531 | Trang sự kiện lên ngôi ghi "theo Đại Việt thông sử" |
 | Hai châu Quy Thuận | ĐVSKTT: Đăng Dung dâng 1528; chú thích bản dịch bác | Không ghi |
 | Thịnh trị Đăng Doanh | Lời tả chi tiết (cấm khí giới, trâu bò) lấy từ Thông sử | Trích theo Thông sử |
+
+## Đợt 2 — Sáu trang sự kiện
+
+| Việc | Lệch thế nào | Trang đang viết |
+|---|---|---|
+| Mậu Hợp bỏ kinh lần cuối | ĐVSKTT: tháng 11/1592; Thông sử: tháng 12 | Không ghi tháng |
 
 ## Sửa so với bản cũ trên site
 

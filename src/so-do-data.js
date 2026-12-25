@@ -774,10 +774,10 @@ const DYNASTY_DATA = [
           name: "Mạc Đăng Dung", nameStyle: "color:white;",
           realName: "1483 – 1541 SCN", realNameStyle: "color:#d6d3d1;",
           years: "📅 Trị vì: 1527 – 1529 · Thái thượng hoàng 1529–1541", yearsStyle: "background:rgba(0,0,0,0.4); color:#fcd34d;",
-          note: "Từ ngư dân Cổ Trai → hoàng đế Đại Việt trong 44 năm. Leo lên bằng công thức: luôn đứng về phía hợp pháp, dẹp loạn cho triều đình, kiên nhẫn tích lũy. Cú quỳ lạy Nam Quan 1541 — nhượng danh giữ thực.", noteStyle: "color:#d6d3d1;"
+          note: "Từ ngư dân Cổ Trai → hoàng đế Đại Việt trong 44 năm. Leo lên bằng công thức: luôn đứng về phía hợp pháp, dẹp loạn cho triều đình, kiên nhẫn tích lũy. Năm 1540 lạy hàng ở Trấn Nam Quan để quân Minh không vào.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/mac-dang-doanh.html", iconClass: "icon-king", icon: "👑", roleClass: "role-king", role: "Thái tử → Vua thịnh trị", name: "Mạc Đăng Doanh", desc: "Vua giỏi nhất Nhà Mạc. 11 năm thịnh trị (1529–1540): thi cử liên tục, kinh tế sôi động, hình phạt khoan hòa. Ngay cả Đại Việt sử ký toàn thư của phe thắng cuộc cũng phải ghi nhận." },
+          { href: "nhan-vat/mac-dang-doanh.html", iconClass: "icon-king", icon: "👑", roleClass: "role-king", role: "Thái tử → Vua thịnh trị", name: "Mạc Đăng Doanh", desc: "Vua giỏi nhất Nhà Mạc. Mười năm làm vua (1530–1540): thi cử đều, kinh tế sôi động, hình phạt khoan hòa. Ngay cả Đại Việt sử ký toàn thư của phe thắng cuộc cũng phải ghi nhận." },
           { href: "nhan-vat/nguyen-binh-khiem.html", iconClass: "icon-advisor", icon: "🔮", roleClass: "role-advisor", role: "Trạng Trình · Tiên tri", name: "Nguyễn Bỉnh Khiêm", desc: "Thần đồng đỗ Trạng nguyên 1535. Quan Nhà Mạc nhưng không dính líu tranh quyền. Tiên đoán 'Hoành Sơn nhất đái, vạn đại dung thân' — lời khuyên định hướng 300 năm Nhà Nguyễn." }
         ]
       },
