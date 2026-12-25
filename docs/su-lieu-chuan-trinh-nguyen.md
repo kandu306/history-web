@@ -26,3 +26,15 @@ TT = Đại Việt sử ký toàn thư (NXB Thời Đại 2013). LSVN4 = Lịch 
 | Tuổi Lê Trang Tông | TT: thọ 34 tuổi, không khớp năm sinh Lê Chiêu Tông | Không ghi tuổi |
 | Giống ngô | LSVN4 tr. 176–177: Trần Thế Vinh; chú thích có thuyết Phùng Khắc Khoan | Không coi là việc của Khoan |
 | Năm sinh, mất, thầy học của Khoan | Chưa đối chiếu được | Không đưa vào |
+
+## Đợt 6 — Chương 2 và sáu trang nhân vật (2026-12-25)
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Trịnh Tráng sinh, mất | LSVN4 niên biểu: 1576 – 1657; Toàn thư: mất 16/4/1657 | 1576 – 1657 (trang cũ ghi 1577, 1654) |
+| Trịnh Xuân | Toàn thư: bị giam 1619, bị giết 6/1623 | Sửa trang cũ ghi "bức tử 1619" |
+| Đào Duy Từ năm sinh | LSVN4: 1571; tên sách dẫn: 1572 | Trang công khai không ghi năm sinh |
+| Mâm hai đáy, giai thoại gặp chúa | Không thấy trong phần đã đọc | Chỉ nhắc là chuyện kể, ở mục 05 |
+| Đánh Hà Lan 1644 | LSVN4: 1642–1643 Hà Lan cùng Đàng Ngoài nhiều lần đánh thất bại (tr. 243–244); đẩy lùi một chiến hạm (tr. 125); không nói Phúc Tần chỉ huy | Không đưa vào dòng thời gian, bỏ khỏi sơ đồ; chưa kiểm chứng |
+| Đợt 1627 | LSVN4: tháng 3; Toàn thư: tháng 2 | Ghi "1627" |
+| Con trai Trịnh Tráng bị giam 1656–57 | Toàn thư: Trịnh Toàn; LSVN4: Trịnh Ninh | Không nêu tên trong chương |

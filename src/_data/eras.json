@@ -1187,7 +1187,7 @@
     "years": "1533–1786 SCN",
     "cardClass": "rounded-xl border border-[#44403c]/30 bg-gradient-to-br from-[#1c1917]/5 to-[#faf9f7] p-5",
     "cardStyle": "",
-    "headerHtml": "<div class=\"flex items-center justify-between gap-3 mb-3.5\">\n                  <div>\n                    <div class=\"flex items-center gap-2 mb-1\">\n                      <span class=\"text-xs font-mono font-semibold text-[#44403c] bg-[#f5f4f1] border border-[#44403c]/20 px-2 py-0.5 rounded\">ERA 12</span>\n                      <span class=\"text-[10px] text-[#78716c] font-medium\">Đất nước chia đôi — Đàng Ngoài · Đàng Trong · 148 năm phân tranh</span>\n                    </div>\n                    <div class=\"font-serif text-xl font-bold text-[#1c1917]\">Trịnh–Nguyễn Phân Tranh</div>\n                  </div>\n                </div>",
+    "headerHtml": "<div class=\"flex items-center justify-between gap-3 mb-3.5\">\n                  <div>\n                    <div class=\"flex items-center gap-2 mb-1\">\n                      <span class=\"text-xs font-mono font-semibold text-[#44403c] bg-[#f5f4f1] border border-[#44403c]/20 px-2 py-0.5 rounded\">ERA 12</span>\n                      <span class=\"text-[10px] text-[#78716c] font-medium\">Đất nước chia đôi — Đàng Ngoài · Đàng Trong · hai miền phân tranh</span>\n                    </div>\n                    <div class=\"font-serif text-xl font-bold text-[#1c1917]\">Trịnh–Nguyễn Phân Tranh</div>\n                  </div>\n                </div>",
     "dividerAfterHeader": false,
     "groups": [
       {

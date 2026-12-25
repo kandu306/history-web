@@ -105,7 +105,7 @@ const NODES_CONFIG = [
     tagLabel: "Đất nước chia đôi", tagColor: "#44403c",
     period: "1533–1786 SCN",
     title: "Trịnh–Nguyễn Phân Tranh",
-    subtitle: "Đàng Ngoài · Đàng Trong · 148 năm phân tranh · Sông Gianh ranh giới"
+    subtitle: "Đàng Ngoài · Đàng Trong · Sông Gianh ranh giới"
   },
   {
     id: "nha_tay_son",
@@ -638,7 +638,7 @@ const DATABASE = {
     category: "Giai đoạn Phân Tranh",
     title: "Trịnh–Nguyễn Phân Tranh",
     period: "1533 – 1786 SCN",
-    desc: "Giai đoạn đất nước chia đôi dài nhất lịch sử (148 năm chiến tranh + 100 năm hòa hoãn). Từ 1533 Nguyễn Kim lập Lê Trung Hưng — thực quyền lần lượt vào tay Chúa Trịnh (Đàng Ngoài) và Chúa Nguyễn (Đàng Trong). 1627–1672: 7 lần đại chiến, Trịnh không phá được Lũy Thầy, Nguyễn không đủ quân tiến ra Bắc. Hòa hoãn ngầm 1672: Sông Gianh thành ranh giới mặc định. Đàng Trong Nam tiến tạo bản đồ hiện đại, Đàng Ngoài dần trì trệ — tiền đề cho Tây Sơn 1771.",
+    desc: "Giai đoạn đất nước chia đôi dài nhất lịch sử (45 năm chiến tranh, rồi hơn 100 năm ngừng đánh). Từ 1533 Nguyễn Kim lập Lê Trung Hưng — thực quyền lần lượt vào tay Chúa Trịnh (Đàng Ngoài) và Chúa Nguyễn (Đàng Trong). 1627–1672: 7 lần đại chiến, Trịnh không phá được Lũy Thầy, Nguyễn không đủ quân tiến ra Bắc. Hòa hoãn ngầm 1672: Sông Gianh thành ranh giới mặc định. Đàng Trong Nam tiến tạo bản đồ hiện đại, Đàng Ngoài dần trì trệ — tiền đề cho Tây Sơn 1771.",
     lessons: [
       { name: "C1 · Hai Họ Dưới Một Ngôi Vua (1545–1627)", url: "bai-hoc/trinh-nguyen-phan-tranh-c1.html" },
       { name: "C2 · Chiến Tranh 7 Lần (1627–1672)",     url: "bai-hoc/trinh-nguyen-phan-tranh-c2.html" },

@@ -897,14 +897,14 @@ const DYNASTY_DATA = [
             crown: "🔥",
             title: "Chúa Trịnh III · Khai hỏa phân tranh", titleStyle: "color:#fca5a5;",
             name: "Trịnh Tráng", nameStyle: "color:white;",
-            realName: "1577–1657 SCN", realNameStyle: "color:#d6d3d1;",
+            realName: "1576–1657 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Nắm quyền: 1623–1657",
-            note: "1627: Khai hỏa chiến tranh Trịnh-Nguyễn — 4 lần tấn công (1627, 1633, 1635, 1648), cả 4 lần thất bại vì Lũy Thầy. Trị vì 34 năm — lâu nhất các Chúa Trịnh. Cai trị Đàng Ngoài ổn định nhưng không học được từ thất bại quân sự."
+            note: "Qua cuộc biến 1623 để giữ phủ chúa. Từ 1627 nhiều lần đánh họ Nguyễn mà không phá được lũy. Mất năm 1657, khi quân Nguyễn đang chiếm bảy huyện ở Nghệ An."
           },
           officials: [
             { href: null, iconClass: "icon-official", icon: "🏯", roleClass: "role-official",
-              role: "Chiến lược · Lũy Trường Dục", name: "Phòng tuyến 1627",
-              desc: "Xây dựng hệ thống lũy phòng thủ tại sông Gianh — ranh giới thực tế chia đôi Đàng Ngoài và Đàng Trong suốt 148 năm phân tranh." }
+              role: "Chiến tranh · 1627–1657", name: "Đánh vào phương Nam",
+              desc: "Quân Trịnh đánh vào các năm 1627, 1633, 1643, 1648. Từ 1655 quân Nguyễn đánh ngược ra Nghệ An." }
           ]
         },
 
@@ -980,7 +980,7 @@ const DYNASTY_DATA = [
           officials: [
             { href: null, iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy",
               role: "Nguyễn Huệ · Người kết thúc họ Trịnh", name: "Tây Sơn Bắc tiến 1786",
-              desc: "Nguyễn Huệ tiến ra Bắc danh nghĩa 'phù Lê diệt Trịnh' — diệt họ Trịnh trong 2 tháng. Đặt dấu chấm hết cho 148 năm Trịnh-Nguyễn phân tranh." }
+              desc: "Nguyễn Huệ tiến ra Bắc danh nghĩa 'phù Lê diệt Trịnh' — diệt họ Trịnh trong 2 tháng. Đặt dấu chấm hết cho cục diện Trịnh-Nguyễn phân tranh." }
           ]
         }
 
@@ -1024,12 +1024,12 @@ const DYNASTY_DATA = [
             name: "Nguyễn Phúc Nguyên", nameStyle: "color:white;",
             realName: "1563–1635 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Cai quản: 1613–1635",
-            note: "'Cha không dám — con dám.' Từ chối nộp cống Đàng Ngoài ~1620 (đúng thời điểm). Chọn Đào Duy Từ, xây Lũy Thầy. Trụ vững qua tấn công đầu tiên 1627 — Đàng Trong chính thức độc lập thực tế."
+            note: "Tự đặt quan lại, thôi nộp thuế từ 1620, dùng kế của Đào Duy Từ đắp lũy. Giữ được đất qua các đợt đánh 1627 và 1633."
           },
           officials: [
             { href: "nhan-vat/dao-duy-tu.html", iconClass: "icon-official", icon: "🏯", roleClass: "role-official",
               role: "Đào Duy Từ · Chiến lược phòng thủ", name: "Đào Duy Từ",
-              desc: "Tư vấn xây Lũy Thầy (Đồng Hới) — hệ thống phòng thủ ngăn 7 lần tấn công của Trịnh Tráng. Nhà Trịnh không chiếm được Đàng Trong suốt 148 năm phần lớn nhờ công trình này." }
+              desc: "Bày kế đắp lũy Trường Dục (1630) và lũy Nhật Lệ (1631), sau quen gọi là Lũy Thầy. Mất năm 1634." }
           ]
         },
 
@@ -1043,12 +1043,12 @@ const DYNASTY_DATA = [
             name: "Nguyễn Phúc Lan", nameStyle: "color:white;",
             realName: "1601–1648 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Cai quản: 1635–1648",
-            note: "Kế vị khi cha và Đào Duy Từ mất cùng năm 1634. 13 năm ổn định — duy trì Lũy Thầy, Hội An phát triển. Không thắp thêm nhưng không để tắt. Mất 1648 đúng năm Trịnh tấn công lần 3."
+            note: "Nối ngôi năm 1635, dẹp người em nổi loạn, giữ lũy trước quân Trịnh, mở khoa thi đầu tiên năm 1646. Thắng lớn rồi mất năm 1648."
           },
           officials: [
             { href: null, iconClass: "icon-official", icon: "🕊️", roleClass: "role-official",
-              role: "Giai đoạn củng cố · 1635–1648", name: "Ổn định nội bộ",
-              desc: "13 năm không có chiến tranh lớn. Duy trì hệ thống Đào Duy Từ để lại. Đây là giai đoạn 'consolidation' cần thiết sau mất mát hai trụ cột lớn nhất cùng lúc." }
+              role: "Khai hoang · 1648", name: "Ba vạn tù binh",
+              desc: "Sau trận 1648, chúa tha hơn sáu mươi tướng tá, chia khoảng ba vạn tù binh vào lập ấp từ Thăng Hoa đến Phú Yên." }
           ]
         },
 
@@ -1062,12 +1062,12 @@ const DYNASTY_DATA = [
             name: "Nguyễn Phúc Tần", nameStyle: "color:white;",
             realName: "1620–1687 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Cai quản: 1648–1687 · 39 năm",
-            note: "1648: phản công Trịnh ngay trong năm kế vị — bắt 3.000 quân. 1655: tiến đến Nghệ An — xa nhất lịch sử chiến tranh. 1672: Trịnh Tạc thất bại, hòa hoãn ngầm hình thành. Đánh chìm tàu Hà Lan 1644."
+            note: "Thắng trận 1648 khi còn là thế tử. Đánh ra Nghệ An 1655–1660, giữ lũy 1672, mở đất Khánh Hòa, nhận người Minh vào khai hoang 1679."
           },
           officials: [
             { href: null, iconClass: "icon-official", icon: "⚓", roleClass: "role-official",
-              role: "Hải chiến · 1644 · Đánh Hà Lan", name: "Chiến thắng Cửa Eo",
-              desc: "Hạm đội Đàng Trong đánh bại tàu chiến Hà Lan tại Cửa Eo (Thuận An). Chiến thắng hải chiến hiếm hoi — khẳng định sức mạnh thủy quân Đàng Trong trên biển Đông." }
+              role: "Phương Nam · 1653–1679", name: "Mở đất",
+              desc: "Lập hai phủ ở Khánh Hòa (1653), buộc Chân Lạp nộp cống (1658), cho Dương Ngạn Địch, Trần Thượng Xuyên vào khai hoang (1679)." }
           ]
         },
 
