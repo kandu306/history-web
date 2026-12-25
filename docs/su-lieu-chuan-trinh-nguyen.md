@@ -60,3 +60,19 @@ số trang in = trang PDF + 2). Đã đọc tr. 405–447 (một phần), 518–
 | Mạc Cửu có tự đi Phú Xuân 1708 | Thực lục và GĐTTC: sai người đi; Liệt truyện: tự đi (PK tr. 424 cước chú 1) | Trang theo Thực lục, không nêu chỗ lệch |
 | Năm Mạc Cửu sang Chân Lạp | Các sách chép khác nhau | Ghi "khoảng 1680" |
 | Hà Tiên thất thủ | PK tr. 447 đặt dưới 1769; LSVN4 và PK tr. 521: 1771 | Theo 1771 |
+
+## Đợt 7 bổ sung — Nguyễn Cư Trinh (2026-12-25)
+
+Đã đọc: LSVN4 (các đoạn nhắc tên), Phan Khoang tr. 241–245, 249–252, 440–446, 451, 517 (số trang in).
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Câu "lấy đất hai phủ ấy, cho thần xem xét..." | LSVN4 và PK tr. 444: lời Nguyễn Cư Trinh xin, chúa y theo | Kể là lời ông xin |
+| Thiện Chính bị thay | PK tr. 442: bị hặc và giáng; cước chú tr. 443 (Doãn Uẩn): bị Chân Lạp đánh đuổi ở Mỹ Tho | Theo chính văn, không nêu chỗ lệch |
+| Số người Côn Man | PK: hơn 5.000 được hộ vệ; GĐTTC ghi 10.000 | Ghi hơn năm nghìn |
+| Năm cứu người Côn Man | PK tr. 442: 1755; tr. 517 gợi ý 1754 | Theo 1755 |
+| Trương Phúc Loan thăng ông lên Lại bộ | PK tr. 251; LSVN4: ông kìm bớt Loan | Kể cả hai vế |
+| Tuổi trẻ, đỗ đạt | Chưa thấy trong các đoạn đã đọc | Ghi là người viết chưa thấy |
+| Nặc Nguyên chạy, xin hiến đất | LSVN4 và PK tr. 241: chạy Hà Tiên 1755, xin hiến 1756 | Ghi 1755 – 1756 |
+| Nơi Nặc Nguyên chạy lần đầu | PK tr. 241: Tầm Phong Thu; tr. 442: La Bích | Theo La Bích |
+| Họ tên Trương Phúc Du | PK viết "Trương Phước Du"; LSVN4 "Trương Phúc Du" | Viết Phúc |

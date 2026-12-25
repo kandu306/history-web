@@ -1113,7 +1113,12 @@ const DYNASTY_DATA = [
             realName: "1714–1765 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Cai quản: 1738–1765",
             note: "Xưng vương năm 1744, đặt sáu bộ, nhưng văn thư vẫn dùng niên hiệu vua Lê. Định phẩm phục các quan và bắt dân đổi cách ăn mặc. Từ 1750 trục xuất giáo sĩ."
-          }
+          },
+          officials: [
+            { href: "nhan-vat/nguyen-cu-trinh.html", iconClass: "icon-official", icon: "🖋️", roleClass: "role-official",
+              role: "Tuần phủ, Ký lục", name: "Nguyễn Cư Trinh",
+              desc: "Năm 1751 dâng sớ kể nỗi khổ của dân Quảng Ngãi. Tham mưu đánh Chân Lạp, xin chúa nhận hai phủ Tầm Bôn, Lôi Lạp." }
+          ]
         },
 
         // ── Chúa Nguyễn 6: Nguyễn Phúc Thuần ──────
