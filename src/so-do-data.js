@@ -1081,7 +1081,7 @@ const DYNASTY_DATA = [
             name: "Nguyễn Phúc Chu", nameStyle: "color:white;",
             realName: "1675–1725 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Cai quản: 1691–1725 · 34 năm",
-            note: "Quốc Chúa — đưa Đàng Trong tới đỉnh cao toàn diện. Cử Nguyễn Hữu Cảnh lập Phủ Gia Định 1698. Thu nhận Mạc Cửu dâng Hà Tiên 1708. Phát triển ngoại thương Hội An và Phật giáo."
+            note: "Quốc chúa. Đặt phủ trên đất Chiêm Thành còn lại, sai Nguyễn Hữu Cảnh lập phủ Gia Định 1698, nhận Mạc Cửu quy phụ 1708. Gửi biểu xin nhà Thanh phong vương 1702, không được."
           },
           officials: [
             { href: "nhan-vat/nguyen-huu-canh.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official",
@@ -1089,13 +1089,13 @@ const DYNASTY_DATA = [
               desc: "Kinh lược phương Nam 1698, lập Phủ Gia Định (Biên Hòa - Sài Gòn), chính thức hóa bộ máy hành chính người Việt ở Nam Bộ." },
             { href: "nhan-vat/mac-cuu.html", iconClass: "icon-official", icon: "🏝️", roleClass: "role-official",
               role: "Mạc Cửu · Khai phá Hà Tiên", name: "Mạc Cửu",
-              desc: "Thương gia tị nạn dâng đất Hà Tiên thần phục Chúa Nguyễn năm 1708." },
+              desc: "Người Lôi Châu mở đất Hà Tiên, năm 1708 xin theo chúa Nguyễn." },
             { href: "nhan-vat/mac-thien-tu.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official",
               role: "Mạc Thiên Tứ · Chiêu Anh Các", name: "Mạc Thiên Tứ",
               desc: "Con Mạc Cửu, phát triển Hà Tiên rực rỡ cả thương mại lẫn văn hóa tao đàn Chiêu Anh Các." },
             { href: "nhan-vat/tran-thuong-xuyen.html", iconClass: "icon-official", icon: "🏙️", roleClass: "role-official",
               role: "Trần Thượng Xuyên · Cù Lao Phố", name: "Trần Thượng Xuyên",
-              desc: "Tướng nhà Minh tị nạn khai phá Cù Lao Phố (Biên Hòa) thành đô thị thương mại sầm uất đầu tiên ở Nam Bộ." },
+              desc: "Tướng nhà Minh sang năm 1679, gây dựng phố chợ Cù Lao Phố (Biên Hòa) và nhiều lần cầm quân ở Chân Lạp." },
             { href: "nhan-vat/duong-ngan-dich.html", iconClass: "icon-official", icon: "🌾", roleClass: "role-official",
               role: "Dương Ngạn Địch · Mỹ Tho đại phố", name: "Dương Ngạn Địch",
               desc: "Tướng nhà Minh tị nạn khai phá vùng đất Mỹ Tho đại phố sầm uất." }
@@ -1105,14 +1105,14 @@ const DYNASTY_DATA = [
         // ── Chúa Nguyễn 5: Nguyễn Phúc Khoát ──────
         {
           king: {
-            href: null,
+            href: "nhan-vat/nguyen-phuc-khoat.html",
             cardStyle: "background: linear-gradient(135deg, #030a06 0%, #052e16 100%); border-color: rgba(22,101,52,0.5); color: white;",
             crown: "🌿",
-            title: "Chúa Nguyễn VIII · Vũ Vương · Xưng tôn hiệu", titleStyle: "color:#86efac;",
+            title: "Chúa Nguyễn VIII · Võ Vương · Xưng vương", titleStyle: "color:#86efac;",
             name: "Nguyễn Phúc Khoát", nameStyle: "color:white;",
             realName: "1714–1765 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Cai quản: 1738–1765",
-            note: "Tự xưng 'Vũ Vương' 1744 — lần đầu tiên Chúa Nguyễn dùng tôn hiệu độc lập, không còn nhận danh nghĩa từ triều đình Lê-Trịnh. Năm 1744, ban sắc chỉ quy định y phục — cải cách tạo ra tiền thân của áo dài Việt Nam hiện đại."
+            note: "Xưng vương năm 1744, đặt sáu bộ, nhưng văn thư vẫn dùng niên hiệu vua Lê. Định phẩm phục các quan và bắt dân đổi cách ăn mặc. Từ 1750 trục xuất giáo sĩ."
           }
         },
 

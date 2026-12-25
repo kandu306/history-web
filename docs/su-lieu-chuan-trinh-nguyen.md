@@ -38,3 +38,25 @@ TT = Đại Việt sử ký toàn thư (NXB Thời Đại 2013). LSVN4 = Lịch 
 | Đánh Hà Lan 1644 | LSVN4: 1642–1643 Hà Lan cùng Đàng Ngoài nhiều lần đánh thất bại (tr. 243–244); đẩy lùi một chiến hạm (tr. 125); không nói Phúc Tần chỉ huy | Không đưa vào dòng thời gian, bỏ khỏi sơ đồ; chưa kiểm chứng |
 | Đợt 1627 | LSVN4: tháng 3; Toàn thư: tháng 2 | Ghi "1627" |
 | Con trai Trịnh Tráng bị giam 1656–57 | Toàn thư: Trịnh Toàn; LSVN4: Trịnh Ninh | Không nêu tên trong chương |
+
+## Đợt 7 — Chương 3 và bảy trang nhân vật Đàng Trong (2026-12-25)
+
+Nguồn mới: Phan Khoang, *Việt sử xứ Đàng Trong* (bản scan không có lớp chữ, đọc qua ảnh trang;
+số trang in = trang PDF + 2). Đã đọc tr. 405–447 (một phần), 518–524.
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Cha của Phúc Chu | LSVN4 niên biểu: con trưởng Phúc Thái | Trang cũ ghi Phúc Tần là cha, đã sửa |
+| Xưng vương 1744 | Phan Khoang tr. 523: chỉ xưng với thuộc quốc, vẫn dùng niên hiệu Lê | Bỏ câu "không còn nhận danh nghĩa" ở sơ đồ |
+| "Tiền thân áo dài" | Phần đã đọc chỉ nói bắt đổi y phục | Bỏ khỏi sơ đồ; chưa kiểm chứng |
+| Số dinh, trấn thời Khoát | LSVN4: 12 dinh và 1 trấn; một chỗ bản chữ ghi "72" là lỗi nhận dạng | Không đưa vào |
+| Hà Tiên bị đánh | Phan Khoang tr. 423, 429, 520: khoảng 1687–88 và 1715 | Đưa cả hai, ghi "theo Phan Khoang" cho lần đầu |
+| Hoàng Tiến chết | Chính văn và cước chú Phan Khoang kể khác nhau | Ghi "bị phục kích, chạy trốn rồi chết, vợ con bị giết" |
+| Trần Thượng Xuyên mất | Trang cũ ghi 1720; Phan Khoang tr. 430 chỉ cho biết đã mất trước 1731 | Ghi "trước 1731" |
+| Danh hiệu "Thắng Tài hầu", đình Tân Lân | Chưa đối chiếu được | Bỏ |
+| Dương Ngạn Địch làm trấn thủ Long Hồ | Không thấy trong phần đã đọc | Bỏ |
+| Mạc Thiên Tứ cuối đời ở Xiêm | LSVN4 chỉ cho năm mất; phần liên quan chưa đối chiếu | Không kể, nêu rõ ở mục 05 |
+| Số quân đánh Xiêm 1769 | Theo Maybon, Phan Khoang tr. 521 dẫn | Ghi nguồn ở trang |
+| Mạc Cửu có tự đi Phú Xuân 1708 | Thực lục và GĐTTC: sai người đi; Liệt truyện: tự đi (PK tr. 424 cước chú 1) | Trang theo Thực lục, không nêu chỗ lệch |
+| Năm Mạc Cửu sang Chân Lạp | Các sách chép khác nhau | Ghi "khoảng 1680" |
+| Hà Tiên thất thủ | PK tr. 447 đặt dưới 1769; LSVN4 và PK tr. 521: 1771 | Theo 1771 |

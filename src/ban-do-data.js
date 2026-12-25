@@ -642,7 +642,7 @@ const DATABASE = {
     lessons: [
       { name: "C1 · Hai Họ Dưới Một Ngôi Vua (1545–1627)", url: "bai-hoc/trinh-nguyen-phan-tranh-c1.html" },
       { name: "C2 · Chiến Tranh 7 Lần (1627–1672)",     url: "bai-hoc/trinh-nguyen-phan-tranh-c2.html" },
-      { name: "C3 · Đàng Trong Phát Triển (1672–1750)", url: "bai-hoc/trinh-nguyen-phan-tranh-c3.html" }
+      { name: "C3 · Đàng Trong Mở Về Phương Nam (1672–1750)", url: "bai-hoc/trinh-nguyen-phan-tranh-c3.html" }
     ],
     figures: [
       { name: "Lê Trang Tông",     url: "nhan-vat/le-trang-tong.html",     role: "king"     },
@@ -658,6 +658,7 @@ const DATABASE = {
       { name: "Lê Kính Tông",      url: "nhan-vat/le-kinh-tong.html",      role: "puppet"   },
       { name: "Trịnh Xuân",        url: "nhan-vat/trinh-xuan.html",        role: "official" },
       { name: "Nguyễn Phúc Chu",   url: "nhan-vat/nguyen-phuc-chu.html",   role: "king"     },
+      { name: "Nguyễn Phúc Khoát", url: "nhan-vat/nguyen-phuc-khoat.html", role: "king"     },
       { name: "Nguyễn Hữu Cảnh",   url: "nhan-vat/nguyen-huu-canh.html",   role: "official" },
       { name: "Mạc Cửu",           url: "nhan-vat/mac-cuu.html",           role: "official" },
       { name: "Mạc Thiên Tứ",      url: "nhan-vat/mac-thien-tu.html",      role: "official" },
