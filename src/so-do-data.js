@@ -793,7 +793,7 @@ const DYNASTY_DATA = [
           note: "Quãng sáng nhất của nhà Mạc: khoa thi ba năm một lần, đường sá yên, được mùa. Mất đầu năm 1540 giữa lúc nhà Minh chuẩn bị đánh.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/phung-khac-khoan.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Trạng Bùng · Sứ thần tài ba", name: "Phùng Khắc Khoan", desc: "Học trò Nguyễn Bỉnh Khiêm. Ban đầu phục vụ Nhà Mạc, sau theo Lê Trung Hưng. Đi sứ Trung Hoa 1597 — mang về kỹ thuật trồng ngô, đổi 'thất bại ngoại giao' thành 'thắng lợi nông nghiệp'." },
+          { href: "nhan-vat/phung-khac-khoan.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Trạng Bùng · Sứ thần tài ba", name: "Phùng Khắc Khoan", desc: "Bề tôi nhà Lê trung hưng. Làm chánh sứ sang nhà Minh năm 1597, dâng thơ mừng được vua Minh khen, dâng biểu cãi việc chỉ được phong đô thống sứ, rồi mang sắc ấn về." },
           { href: "nhan-vat/duong-chap-nhat.html", iconClass: "icon-official", icon: "🏴", roleClass: "role-official", role: "Tướng Mạc · Trá hàng", name: "Dương Chấp Nhất", desc: "Hoạn quan, tước Trung Hậu hầu, từng trấn giữ Thanh Hóa cho nhà Mạc. Ra hàng nhà Lê năm 1543, rồi năm 1545 bỏ thuốc độc giết Nguyễn Kim và trốn về." }
         ]
       },
@@ -824,7 +824,7 @@ const DYNASTY_DATA = [
           note: "Thừa hưởng Nhà Mạc đã bị bào mòn 60 năm chiến tranh tiêu hao. Nội bộ tranh giành, nguồn lực phân tán. Bị Trịnh Tùng đánh chiếm Thăng Long 1592, bị bắt và xử tử — kết thúc Nhà Mạc tại Thăng Long.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/trinh-tung.html", iconClass: "icon-enemy", icon: "⚔️", roleClass: "role-enemy", role: "Chúa Trịnh · Kẻ kết thúc Nhà Mạc", name: "Trịnh Tùng", desc: "Con trai Trịnh Kiểm. Đánh chiếm Thăng Long 1592, kết thúc Nhà Mạc. Ép vua Lê Kính Tông tự vẫn 1619. Lập mô hình Chúa-Vua tồn tại 200 năm — thực quyền không cần ngai vàng." }
+          { href: "nhan-vat/trinh-tung.html", iconClass: "icon-enemy", icon: "⚔️", roleClass: "role-enemy", role: "Chúa Trịnh · Kẻ kết thúc Nhà Mạc", name: "Trịnh Tùng", desc: "Con Trịnh Kiểm. Lấy lại Thăng Long năm 1592, được tấn phong Bình An vương năm 1599. Năm 1619 ép vua Lê Kính Tông thắt cổ." }
         ]
       }
     ]
@@ -861,12 +861,12 @@ const DYNASTY_DATA = [
             name: "Trịnh Kiểm", nameStyle: "color:white;",
             realName: "1503–1570 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Nắm quyền: 1545–1570",
-            note: "Không lên ngôi vua — học bài từ Nhà Mạc. Thiết kế mô hình Chúa-Vua: thực quyền không cần danh hiệu. Đẩy Nguyễn Hoàng vào Nam — vô tình tạo ra Đàng Trong."
+            note: "Con rể Nguyễn Kim, cầm binh quyền thay vua từ 1545. Lập vua Lê Anh Tông năm 1556, xin cho Nguyễn Hoàng vào trấn thủ Thuận Hóa năm 1558."
           },
           officials: [
             { href: "nhan-vat/le-kinh-tong.html", iconClass: "icon-king", icon: "👑", roleClass: "role-king",
               role: "Vua Lê · Bình phong danh nghĩa", name: "Lê Kính Tông",
-              desc: "Đại diện cho các đời vua Lê Trung Hưng — ngai vàng có, thực quyền không. Bị ép tự vẫn 1619 khi 'vướng' vào nội loạn Trịnh Xuân." }
+              desc: "Được lập năm 1599. Năm 1619 bị buộc tội cùng Trịnh Xuân mưu giết chúa và bị ép thắt cổ." }
           ]
         },
 
@@ -880,12 +880,12 @@ const DYNASTY_DATA = [
             name: "Trịnh Tùng", nameStyle: "color:white;",
             realName: "1550–1623 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Nắm quyền: 1570–1623",
-            note: "Chiếm Thăng Long 1592, kết thúc 65 năm Nhà Mạc. Ép vua Lê Kính Tông tự vẫn 1619. Hoàn thiện cấu trúc Chúa nắm toàn bộ thực quyền."
+            note: "Lấy lại Thăng Long năm 1592. Một vua Lê bị ông cho người giết năm 1573, một vua khác bị ép thắt cổ năm 1619."
           },
           officials: [
             { href: "nhan-vat/trinh-xuan.html", iconClass: "icon-enemy", icon: "🗡️", roleClass: "role-enemy",
               role: "Trịnh Xuân · Nội loạn kế vị", name: "Trịnh Xuân",
-              desc: "Con trai nổi loạn chống cha, liên minh với vua Lê Kính Tông — thất bại, bị xử tử. Bệnh kinh niên của mô hình quyền lực cha truyền con nối." }
+              desc: "Bị giam vì mưu cùng vua giết cha năm 1619. Năm 1623 lại nổi loạn và bị Trịnh Tùng sai giết." }
           ]
         },
 
@@ -1005,7 +1005,7 @@ const DYNASTY_DATA = [
             name: "Nguyễn Hoàng", nameStyle: "color:white;",
             realName: "1525–1613 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Trấn thủ Thuận Hóa: 1558–1613 · 55 năm",
-            note: "Bị 'đày' vào Thuận Hóa — biến thành cơ hội. 55 năm không đối đầu, xây nền Đàng Trong vững chắc. Đặt nền móng Nhà Nguyễn 300 năm sau."
+            note: "Vào trấn thủ Thuận Hóa năm 1558, coi thêm Quảng Nam từ 1570. Ra Bắc giúp đánh dẹp 1593 – 1600 rồi trở về gây nền cho các chúa Nguyễn."
           },
           officials: [
             { href: "nhan-vat/nguyen-binh-khiem.html", iconClass: "icon-advisor", icon: "🔮", roleClass: "role-advisor",

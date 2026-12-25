@@ -17,3 +17,12 @@ TT = Đại Việt sử ký toàn thư (NXB Thời Đại 2013). LSVN4 = Lịch 
 | Tháng phát quân 1627 | LSVN4 tr. 45: tháng 3; TT tr. 930: tháng 2 | Theo LSVN4 |
 | Ai bị gọi ra chầu 1627 | TT tr. 929–930: chính Phúc Nguyên; LSVN4 tr. 45: con ông | Chương 1 theo LSVN4; thống nhất khi viết lại chương 2 |
 | Chương 2 cũ | Nói 1627 quân Trịnh không phá được Lũy Thầy; lũy đắp 1630–1631 | Sửa ở đợt 6 |
+
+## Đợt 5 — Sáu trang nhân vật
+
+| Điểm | Nguồn chép | Trang xử lý |
+| --- | --- | --- |
+| "Giữ chùa thờ Phật thì ăn oản" | Không thấy trong TT, Đại Việt thông sử, LSVN4 | Ghi là lời truyền ở mục 05 |
+| Tuổi Lê Trang Tông | TT: thọ 34 tuổi, không khớp năm sinh Lê Chiêu Tông | Không ghi tuổi |
+| Giống ngô | LSVN4 tr. 176–177: Trần Thế Vinh; chú thích có thuyết Phùng Khắc Khoan | Không coi là việc của Khoan |
+| Năm sinh, mất, thầy học của Khoan | Chưa đối chiếu được | Không đưa vào |
