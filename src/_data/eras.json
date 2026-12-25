@@ -1165,6 +1165,14 @@
       {
         "href": "nhan-vat/mac-mau-hop.html",
         "text": "Mạc Mậu Hợp"
+      },
+      {
+        "href": "nhan-vat/mac-phuc-nguyen.html",
+        "text": "Mạc Phúc Nguyên"
+      },
+      {
+        "href": "nhan-vat/mac-kinh-dien.html",
+        "text": "Mạc Kính Điển"
       }
     ],
     "characterLabel": "👤 Nhân vật",

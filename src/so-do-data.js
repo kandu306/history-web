@@ -777,8 +777,8 @@ const DYNASTY_DATA = [
           note: "Từ ngư dân Cổ Trai → hoàng đế Đại Việt trong 44 năm. Leo lên bằng công thức: luôn đứng về phía hợp pháp, dẹp loạn cho triều đình, kiên nhẫn tích lũy. Năm 1540 lạy hàng ở Trấn Nam Quan để quân Minh không vào.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
-          { href: "nhan-vat/mac-dang-doanh.html", iconClass: "icon-king", icon: "👑", roleClass: "role-king", role: "Thái tử → Vua thịnh trị", name: "Mạc Đăng Doanh", desc: "Vua giỏi nhất Nhà Mạc. Mười năm làm vua (1530–1540): thi cử đều, kinh tế sôi động, hình phạt khoan hòa. Ngay cả Đại Việt sử ký toàn thư của phe thắng cuộc cũng phải ghi nhận." },
-          { href: "nhan-vat/nguyen-binh-khiem.html", iconClass: "icon-advisor", icon: "🔮", roleClass: "role-advisor", role: "Trạng Trình · Tiên tri", name: "Nguyễn Bỉnh Khiêm", desc: "Thần đồng đỗ Trạng nguyên 1535. Quan Nhà Mạc nhưng không dính líu tranh quyền. Tiên đoán 'Hoành Sơn nhất đái, vạn đại dung thân' — lời khuyên định hướng 300 năm Nhà Nguyễn." }
+          { href: "nhan-vat/mac-dang-doanh.html", iconClass: "icon-king", icon: "👑", roleClass: "role-king", role: "Thái tử → Vua thịnh trị", name: "Mạc Đăng Doanh", desc: "Làm vua 1530–1540. Cấm dân mang binh khí, mở khoa thi đều; sử của phía nhà Lê cũng chép những năm được mùa, dân bốn trấn đồng bằng yên ổn." },
+          { href: "nhan-vat/nguyen-binh-khiem.html", iconClass: "icon-advisor", icon: "🔮", roleClass: "role-advisor", role: "Trạng Trình · Tiên tri", name: "Nguyễn Bỉnh Khiêm", desc: "Đỗ khoa thi 1535, làm đến tả thị lang bộ Lại, xin về năm 1542. Được truyền là đã gợi cho Nguyễn Hoàng câu 'Hoành Sơn nhất đái, vạn đại dung thân'." }
         ]
       },
       {
@@ -789,12 +789,27 @@ const DYNASTY_DATA = [
           title: "Thái Tông · Vua thịnh trị nhất", titleStyle: "color:#fcd34d;",
           name: "Mạc Đăng Doanh", nameStyle: "color:white;",
           realName: "? – 1540 SCN", realNameStyle: "color:#d6d3d1;",
-          years: "📅 Trị vì: 1529 – 1540 · 11 năm", yearsStyle: "background:rgba(0,0,0,0.4); color:#fcd34d;",
-          note: "Đỉnh cao Nhà Mạc. 22 khoa thi liên tục 3 năm/lần. Cảng Vân Đồn thương mại sôi động. Thuế nhẹ, hình phạt khoan hòa. Được chính sử đối thủ thừa nhận. Mất 1540 — khởi đầu suy yếu.", noteStyle: "color:#d6d3d1;"
+          years: "📅 Trị vì: 1530 – 1540", yearsStyle: "background:rgba(0,0,0,0.4); color:#fcd34d;",
+          note: "Quãng sáng nhất của nhà Mạc: khoa thi ba năm một lần, đường sá yên, được mùa. Mất đầu năm 1540 giữa lúc nhà Minh chuẩn bị đánh.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
           { href: "nhan-vat/phung-khac-khoan.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Trạng Bùng · Sứ thần tài ba", name: "Phùng Khắc Khoan", desc: "Học trò Nguyễn Bỉnh Khiêm. Ban đầu phục vụ Nhà Mạc, sau theo Lê Trung Hưng. Đi sứ Trung Hoa 1597 — mang về kỹ thuật trồng ngô, đổi 'thất bại ngoại giao' thành 'thắng lợi nông nghiệp'." },
           { href: "nhan-vat/duong-chap-nhat.html", iconClass: "icon-official", icon: "🏴", roleClass: "role-official", role: "Tướng Mạc · Trá hàng", name: "Dương Chấp Nhất", desc: "Hoạn quan, tước Trung Hậu hầu, từng trấn giữ Thanh Hóa cho nhà Mạc. Ra hàng nhà Lê năm 1543, rồi năm 1545 bỏ thuốc độc giết Nguyễn Kim và trốn về." }
+        ]
+      },
+      {
+        king: {
+          href: "nhan-vat/mac-phuc-nguyen.html",
+          cardStyle: "border-color: rgba(146,64,14,0.6); background: linear-gradient(135deg, #1c0a00 0%, #2d1500 100%); color: white;",
+          crown: "👑",
+          title: "Phúc Nguyên · Vua nhỏ giữa nội loạn", titleStyle: "color:#fcd34d;",
+          name: "Mạc Phúc Nguyên", nameStyle: "color:white;",
+          realName: "Con Mạc Phúc Hải", realNameStyle: "color:#d6d3d1;",
+          years: "📅 Trị vì: 1546 – đầu thập niên 1560", yearsStyle: "background:rgba(0,0,0,0.4); color:#fcd34d;",
+          note: "Nối ngôi khi còn nhỏ, hai lần nội loạn lớn (Phạm Tử Nghi, Lê Bá Ly) buộc bỏ kinh. Trước ông là cha ông, Phúc Hải (1540 – 1546).", noteStyle: "color:#d6d3d1;"
+        },
+        officials: [
+          { href: "nhan-vat/mac-kinh-dien.html", iconClass: "icon-official", icon: "🛡️", roleClass: "role-official", role: "Khiêm vương · Phụ chính", name: "Mạc Kính Điển", desc: "Chú của Phúc Nguyên, ông chú của Mậu Hợp. Cầm quân Bắc triều hơn hai mươi năm, mất 1580." }
         ]
       },
       {
@@ -804,8 +819,8 @@ const DYNASTY_DATA = [
           crown: "💀",
           title: "Mậu Hợp · Vua cuối Nhà Mạc tại Thăng Long", titleStyle: "color:#fcd34d;",
           name: "Mạc Mậu Hợp", nameStyle: "color:white;",
-          realName: "1560 – 1592 SCN", realNameStyle: "color:#d6d3d1;",
-          years: "📅 Trị vì: 1562 – 1592 · 30 năm", yearsStyle: "background:rgba(0,0,0,0.4); color:#fcd34d;",
+          realName: "? – 1592 SCN", realNameStyle: "color:#d6d3d1;",
+          years: "📅 Trị vì: đầu thập niên 1560 – 1592", yearsStyle: "background:rgba(0,0,0,0.4); color:#fcd34d;",
           note: "Thừa hưởng Nhà Mạc đã bị bào mòn 60 năm chiến tranh tiêu hao. Nội bộ tranh giành, nguồn lực phân tán. Bị Trịnh Tùng đánh chiếm Thăng Long 1592, bị bắt và xử tử — kết thúc Nhà Mạc tại Thăng Long.", noteStyle: "color:#d6d3d1;"
         },
         officials: [
@@ -995,7 +1010,7 @@ const DYNASTY_DATA = [
           officials: [
             { href: "nhan-vat/nguyen-binh-khiem.html", iconClass: "icon-advisor", icon: "🔮", roleClass: "role-advisor",
               role: "Cố vấn · Trạng Trình", name: "Nguyễn Bỉnh Khiêm",
-              desc: "'Hoành Sơn nhất đái, vạn đại dung thân' — lời khuyên 7 chữ định hướng chiến lược 300 năm." }
+              desc: "Theo sử triều Nguyễn, Nguyễn Hoàng cho người đến hỏi và được gợi câu 'Hoành Sơn nhất đái, vạn đại dung thân'." }
           ]
         },
 

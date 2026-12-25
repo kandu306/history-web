@@ -617,7 +617,9 @@ const DATABASE = {
     figures: [
       { name: "Mạc Đăng Dung",    url: "nhan-vat/mac-dang-dung.html",    role: "king"     },
       { name: "Mạc Đăng Doanh",   url: "nhan-vat/mac-dang-doanh.html",   role: "king"     },
+      { name: "Mạc Phúc Nguyên",  url: "nhan-vat/mac-phuc-nguyen.html",  role: "king"     },
       { name: "Mạc Mậu Hợp",      url: "nhan-vat/mac-mau-hop.html",      role: "king"     },
+      { name: "Mạc Kính Điển",    url: "nhan-vat/mac-kinh-dien.html",    role: "official" },
       { name: "Nguyễn Kim",        url: "nhan-vat/nguyen-kim.html",        role: "official" },
       { name: "Trịnh Kiểm",        url: "nhan-vat/trinh-kiem.html",        role: "official" },
       { name: "Trịnh Tùng",        url: "nhan-vat/trinh-tung.html",        role: "official" },

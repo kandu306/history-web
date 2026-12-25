@@ -30,6 +30,16 @@ sử của Lê Quý Đôn (Thông sử), truyện nghịch thần; Lịch sử V
 |---|---|---|
 | Mậu Hợp bỏ kinh lần cuối | ĐVSKTT: tháng 11/1592; Thông sử: tháng 12 | Không ghi tháng |
 
+## Đợt 3 — Năm trang nhân vật
+
+| Việc | Nguồn / lệch thế nào | Trang đang viết |
+|---|---|---|
+| Phúc Nguyên mất | ĐVSKTT: 12/1561; Thông sử: Mậu Hợp lên ngôi 2/1564 | "Đầu thập niên 1560" |
+| Đăng Doanh mất | ĐVSKTT: ngày 15; Thông sử: ngày 25 tháng giêng 1540 | Ghi "tháng giêng" |
+| Năm sinh Mậu Hợp | Thông sử: sinh 2/1563, không khớp ĐVSKTT (nối ngôi 1562) | Không ghi |
+| Nguyễn Bỉnh Khiêm | Thông sử chỉ có hai câu (đỗ 1535, trí sĩ 9/1542); trạng nguyên, Trung Am, Hoành Sơn theo LSVN tập 4 (dẫn Đại Nam thực lục) | Ghi rõ nguồn từng mốc |
+| Năm sinh, mất, sớ chém lộng thần, sấm ký của Bỉnh Khiêm | Chưa thấy trong phần nguồn đã đọc | Không dùng, nói rõ chưa kiểm chứng |
+
 ## Sửa so với bản cũ trên site
 
 - Năm ra hàng ở Nam Quan: 1541 thành tháng 11/1540.
