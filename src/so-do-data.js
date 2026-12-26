@@ -918,13 +918,28 @@ const DYNASTY_DATA = [
             name: "Trịnh Cương", nameStyle: "color:white;",
             realName: "1686–1729 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Nắm quyền: 1709–1729 · 20 năm",
-            note: "Nhà cải cách duy nhất của Đàng Ngoài — cải cách phép thuế tô dung điệu (1723), chỉnh đốn thi cử quan lại, đắp đê trị thủy. Nỗ lực bị đảo ngược sau khi ông mất vì hệ thống bảo thủ."
+            note: "Ban phép quân điền, cấm lập trang trại, đặt sáu phiên ở phủ chúa, đo ruộng và đánh thuế cả ruộng tư. Cũng dựng nhiều chùa, cung và hành cung bằng sức dân."
           },
           officials: [
             { href: null, iconClass: "icon-official", icon: "📜", roleClass: "role-official",
-              role: "Cải cách tài chính · 1723", name: "Phép thuế Tô Dung Điệu",
-              desc: "Ban hành chính sách thuế mới nhằm công bằng nghĩa vụ và giảm nhũng nhiễu quan lại — nỗ lực cứu Đàng Ngoài khỏi trì trệ kinh tế." }
+              role: "Cải cách thuế · 1719–1728", name: "Đo ruộng, định thuế",
+              desc: "Từ năm 1721 ruộng tư phải nộp thuế. Phép thuế ruộng định năm 1722, định lại năm 1728; sử triều Nguyễn cho là nặng hơn phép cũ." }
           ]
+        },
+
+        // ── Chúa Trịnh: Trịnh Giang ───────────────
+        {
+          king: {
+            href: "nhan-vat/trinh-giang.html",
+            cardStyle: "background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border-color: rgba(155,28,28,0.5); color: white;",
+            crown: "🕳️",
+            title: "Chúa Trịnh VII · Chính sự rối", titleStyle: "color:#fca5a5;",
+            name: "Trịnh Giang", nameStyle: "color:white;",
+            realName: "1708–1759 SCN", realNameStyle: "color:#d6d3d1;",
+            years: "📅 Nắm quyền: 1729–1740",
+            note: "Hại đại thần, tin hoạn quan, cho nộp tiền lấy chức tước, dựng nhiều chùa và phủ đệ. Khởi nghĩa nổ ra từ cuối đời cầm quyền; năm 1740 Trịnh Doanh lên thay."
+          },
+          officials: []
         },
 
         // ── Chúa Trịnh 5: Trịnh Doanh ─────────────
@@ -933,16 +948,22 @@ const DYNASTY_DATA = [
             href: null,
             cardStyle: "background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border-color: rgba(155,28,28,0.5); color: white;",
             crown: "🛡️",
-            title: "Chúa Trịnh VII · Dẹp khởi nghĩa nông dân", titleStyle: "color:#fca5a5;",
+            title: "Chúa Trịnh VIII · Dẹp khởi nghĩa nông dân", titleStyle: "color:#fca5a5;",
             name: "Trịnh Doanh", nameStyle: "color:white;",
             realName: "1720–1767 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Nắm quyền: 1740–1767",
-            note: "Giai đoạn khủng hoảng nội bộ Đàng Ngoài: 4 cuộc khởi nghĩa nông dân lớn (Nguyễn Hữu Cầu, Hoàng Công Chất, Nguyễn Danh Phương, Lê Duy Mật). Dẹp được nhưng kiệt sức — dấu hiệu hệ thống đang mục ruỗng."
+            note: "Lên ngôi giữa lúc khởi nghĩa lan rộng. Đến năm 1751 dẹp được Nguyễn Hữu Cầu và Nguyễn Danh Phương, sau đó cho gọi dân lưu tán về. Hoàng Công Chất và Lê Duy Mật còn giữ vùng núi đến khi ông mất."
           },
           officials: [
-            { href: null, iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy",
-              role: "Khởi nghĩa nông dân · 1740–1751", name: "Nguyễn Hữu Cầu",
-              desc: "Thủ lĩnh khởi nghĩa quy mô lớn nhất — bị dẹp 1751. Cùng với 3 cuộc khởi nghĩa khác cho thấy mâu thuẫn xã hội Đàng Ngoài đã đến mức bùng nổ." }
+            { href: "nhan-vat/nguyen-huu-cau.html", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy",
+              role: "Khởi nghĩa · 1741–1751", name: "Nguyễn Hữu Cầu",
+              desc: "Giỏi đánh trên nước, chiếm trấn thành Kinh Bắc, đánh vào Thăng Long. Bị bắt và xử tử năm 1751." },
+            { href: "nhan-vat/hoang-cong-chat.html", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy",
+              role: "Khởi nghĩa · 1739–1769", name: "Hoàng Công Chất",
+              desc: "Khởi binh ở Sơn Nam, rút lên Tây Bắc, dựng thành Chiềng Lê. Ông mất năm 1768, con thua năm 1769." },
+            { href: "nhan-vat/le-duy-mat.html", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy",
+              role: "Khởi nghĩa · 1739–1770", name: "Lê Duy Mật",
+              desc: "Tôn thất nhà Lê, chống họ Trịnh từ Thanh Hóa đến Trấn Ninh. Thành vỡ, ông cùng vợ con tự sát." }
           ]
         },
 
@@ -952,7 +973,7 @@ const DYNASTY_DATA = [
             href: null,
             cardStyle: "background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border-color: rgba(155,28,28,0.5); color: white;",
             crown: "💀",
-            title: "Chúa Trịnh VIII · Suy đồi & Kiêu binh", titleStyle: "color:#fca5a5;",
+            title: "Chúa Trịnh IX · Suy đồi & Kiêu binh", titleStyle: "color:#fca5a5;",
             name: "Trịnh Sâm", nameStyle: "color:white;",
             realName: "1739–1782 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Nắm quyền: 1767–1782",
@@ -971,7 +992,7 @@ const DYNASTY_DATA = [
             href: null,
             cardStyle: "background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border-color: rgba(155,28,28,0.5); color: white;",
             crown: "🏚️",
-            title: "Chúa Trịnh IX · Đời cuối · Tây Sơn diệt", titleStyle: "color:#fca5a5;",
+            title: "Chúa Trịnh XI · Đời cuối · Tây Sơn diệt", titleStyle: "color:#fca5a5;",
             name: "Trịnh Khải", nameStyle: "color:white;",
             realName: "?–1786 SCN", realNameStyle: "color:#d6d3d1;",
             years: "📅 Nắm quyền: 1782–1786 · Kết thúc 241 năm",

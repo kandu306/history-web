@@ -665,7 +665,11 @@ const DATABASE = {
       { name: "Mạc Thiên Tứ",      url: "nhan-vat/mac-thien-tu.html",      role: "official" },
       { name: "Trần Thượng Xuyên", url: "nhan-vat/tran-thuong-xuyen.html", role: "official" },
       { name: "Dương Ngạn Địch",   url: "nhan-vat/duong-ngan-dich.html",   role: "official" },
-      { name: "Trịnh Cương",       url: "nhan-vat/trinh-cuong.html",       role: "king"     }
+      { name: "Trịnh Cương",       url: "nhan-vat/trinh-cuong.html",       role: "king"     },
+      { name: "Trịnh Giang",       url: "nhan-vat/trinh-giang.html", role: "king" },
+      { name: "Nguyễn Hữu Cầu",    url: "nhan-vat/nguyen-huu-cau.html", role: "enemy" },
+      { name: "Hoàng Công Chất",   url: "nhan-vat/hoang-cong-chat.html", role: "enemy" },
+      { name: "Lê Duy Mật",        url: "nhan-vat/le-duy-mat.html", role: "enemy" }
     ],
     lineConnections: ["line-mac-trinh", "line-trinh-tayson"]
   },

@@ -1206,6 +1206,10 @@
           {
             "href": "bai-hoc/trinh-nguyen-phan-tranh-c3.html",
             "text": "C3 · Phát Triển & Mở Cõi 1672–1750"
+          },
+          {
+            "href": "bai-hoc/trinh-nguyen-phan-tranh-c4.html",
+            "text": "C4 · Đàng Ngoài 1709–1770"
           }
         ]
       }
@@ -1294,6 +1298,22 @@
       {
         "href": "nhan-vat/trinh-cuong.html",
         "text": "Trịnh Cương"
+      },
+      {
+        "href": "nhan-vat/trinh-giang.html",
+        "text": "Trịnh Giang"
+      },
+      {
+        "href": "nhan-vat/nguyen-huu-cau.html",
+        "text": "Nguyễn Hữu Cầu"
+      },
+      {
+        "href": "nhan-vat/hoang-cong-chat.html",
+        "text": "Hoàng Công Chất"
+      },
+      {
+        "href": "nhan-vat/le-duy-mat.html",
+        "text": "Lê Duy Mật"
       }
     ],
     "characterLabel": "👤 Nhân vật",

@@ -72,7 +72,34 @@ số trang in = trang PDF + 2). Đã đọc tr. 405–447 (một phần), 518–
 | Số người Côn Man | PK: hơn 5.000 được hộ vệ; GĐTTC ghi 10.000 | Ghi hơn năm nghìn |
 | Năm cứu người Côn Man | PK tr. 442: 1755; tr. 517 gợi ý 1754 | Theo 1755 |
 | Trương Phúc Loan thăng ông lên Lại bộ | PK tr. 251; LSVN4: ông kìm bớt Loan | Kể cả hai vế |
-| Tuổi trẻ, đỗ đạt | Chưa thấy trong các đoạn đã đọc | Ghi là người viết chưa thấy |
+| Tuổi trẻ, đỗ đạt | Chưa thấy trong các đoạn đã đọc | Nêu nhóm phò lập và việc phong thái ấp 1761 |
 | Nặc Nguyên chạy, xin hiến đất | LSVN4 và PK tr. 241: chạy Hà Tiên 1755, xin hiến 1756 | Ghi 1755 – 1756 |
 | Nơi Nặc Nguyên chạy lần đầu | PK tr. 241: Tầm Phong Thu; tr. 442: La Bích | Theo La Bích |
 | Họ tên Trương Phúc Du | PK viết "Trương Phước Du"; LSVN4 "Trương Phúc Du" | Viết Phúc |
+
+## Đợt 8 — Chương 4 và năm trang nhân vật Đàng Ngoài (2026-12-26)
+
+Nguồn: Lịch sử Việt Nam tập 4 (LSVN4). Số trang in: xem dòng cuối bảng.
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Quan hệ Trịnh Cương với Trịnh Căn | Niên biểu LSVN4: chắt (tằng tôn); trang cũ ghi là con | Ghi là chắt |
+| Năm sinh Trịnh Cương | Niên biểu LSVN4 không ghi; sơ đồ đang ghi 1686 | Trang mới không ghi năm sinh |
+| Sửa chùa Phúc Long | tr. 265: từ 1714; phần kiến trúc: từ 1719 | Không ghi năm khởi công |
+| Trịnh Cương đặt tô, dung, điệu | tr. 257 không ghi năm; phần Tây Sơn: thi hành từ 1722 | Ghi 1722 (theo đoạn về thuế đinh thời Quang Trung) |
+| Vua Lê Duy Phường bị giết 1735 | Chỉ thấy ở niên biểu | Không quy cho ai |
+| Việc Trịnh Giang bị thay | Chưa thấy đoạn kể trong tập 4 | Nêu nhóm phò lập và việc phong thái ấp 1761 |
+| Lê Duy Mật bại | tr. 282: đánh cuối Kỷ Sửu (1769); tr. 307: 1770 | Ghi 1769 – 1770 |
+| Đồng mưu của Duy Mật | tr. 270: chạy trốn; tr. 278: bị bắt và chết | Kể gọn: người bị bắt, người bị giết |
+| Con Hoàng Công Chất | OCR "Toàn/Toán"; ảnh tr. 287: Toản | Công Toản |
+| Nơi xử tử Nguyễn Hữu Cầu | tr. 296 ghi "vùng Sơn Động", chưa rõ | Không ghi nơi |
+| "Lấy của nhà giàu chia cho dân nghèo" | tr. 296 khẳng định; tr. 297 xem là sách lược | Nêu cả hai |
+| Niên đại Ngọc Lâm, Xương Giang | Không ghi năm | Ghi "khoảng 1744 – 1745" |
+| Đoạn đầu đời cầm quyền Trịnh Giang hại đại thần | Không ghi năm | Ghi "chưa rõ năm" |
+| Vỡ đê Cự Linh | tr. 260 in "Kỷ Dậu (1739)"; Kỷ Dậu là 1729 | Không đưa lên trang |
+| Thân thế Lê Duy Mật | Phần văn học LSVN4: con vua Lê Dụ Tông | Ghi là con Lê Dụ Tông |
+| Năm ra bài hịch của Duy Mật | Phần chính trị: đầu 1740; phần văn học: 1738 | Theo 1740 |
+| Số trang PDF | Từ tr. 274 trở đi: in = PDF + 1; trước đó in = PDF - 1 | Dùng khi tra ảnh |
+| Tr. 272 – 273 | File PDF thiếu hai trang này | Chưa đối chiếu được |
+| Tượng Di Lặc ở Quỳnh Lâm | Phần chính trị: kêu nộp đồng quanh 1730; phần mỹ thuật: đúc 1737 | Kể cả hai |
+| Tên chùa dựng 1736 | "Hộ Thiên" và "Hồ Thiên" | Viết Hộ Thiên, chưa xem ảnh trang |
