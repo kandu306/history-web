@@ -114,3 +114,11 @@ Nguồn: Lịch sử Việt Nam tập 4 (LSVN4). Số trang in: xem dòng cuối
 | Diễn biến đổi chúa 1740 | Phần đã đọc không kể | Trang sự kiện nói rõ |
 | Trận 1627 | LSVN4 tr. 45–46, dẫn Đại Nam thực lục | Ghi ở chân trang là kể từ phía Nguyễn nhiều hơn |
 | Trịnh Tùng được phong vương | TT chính văn và LSVN4 tr. 71–72 | "Của cải... về phủ Chúa" ghi là sử triều Nguyễn |
+
+## Bổ sung — Trịnh Doanh, Nguyễn Danh Phương, Hoàng Ngũ Phúc, Phạm Đình Trọng (2026-12-26)
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Năm sinh, mất của Danh Phương, Ngũ Phúc, Đình Trọng | Phần LSVN4 đã đọc không cho (trừ Danh Phương xử tử 1751) | Không ghi, nêu ở mục 05 |
+| "Thuế mò" (bản OCR) | Có thể là "thuế mỏ", chưa kiểm ảnh trang | Chỉ ghi thuế chè, gỗ, nứa |
+| Phạm Đình Trọng | LSVN4 chỉ nhắc trong chuyện đánh Hữu Cầu, Công Chất | Trang ngắn hơn, nói rõ giới hạn |

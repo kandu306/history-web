@@ -1344,6 +1344,22 @@
       {
         "href": "nhan-vat/le-duy-mat.html",
         "text": "Lê Duy Mật"
+      },
+      {
+        "href": "nhan-vat/trinh-doanh.html",
+        "text": "Trịnh Doanh"
+      },
+      {
+        "href": "nhan-vat/nguyen-danh-phuong.html",
+        "text": "Nguyễn Danh Phương"
+      },
+      {
+        "href": "nhan-vat/hoang-ngu-phuc.html",
+        "text": "Hoàng Ngũ Phúc"
+      },
+      {
+        "href": "nhan-vat/pham-dinh-trong.html",
+        "text": "Phạm Đình Trọng"
       }
     ],
     "characterLabel": "👤 Nhân vật",

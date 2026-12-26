@@ -974,7 +974,7 @@ const DYNASTY_DATA = [
         // ── Chúa Trịnh 5: Trịnh Doanh ─────────────
         {
           king: {
-            href: null,
+            href: "nhan-vat/trinh-doanh.html",
             cardStyle: "background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border-color: rgba(155,28,28,0.5); color: white;",
             crown: "🛡️",
             title: "Chúa Trịnh VIII · Dẹp khởi nghĩa nông dân", titleStyle: "color:#fca5a5;",
@@ -992,7 +992,16 @@ const DYNASTY_DATA = [
               desc: "Khởi binh ở Sơn Nam, rút lên Tây Bắc, dựng thành Chiềng Lê. Ông mất năm 1768, con thua năm 1769." },
             { href: "nhan-vat/le-duy-mat.html", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy",
               role: "Khởi nghĩa · 1739–1770", name: "Lê Duy Mật",
-              desc: "Tôn thất nhà Lê, chống họ Trịnh từ Thanh Hóa đến Trấn Ninh. Thành vỡ, ông cùng vợ con tự sát." }
+              desc: "Tôn thất nhà Lê, chống họ Trịnh từ Thanh Hóa đến Trấn Ninh. Thành vỡ, ông cùng vợ con tự sát." },
+            { href: "nhan-vat/nguyen-danh-phuong.html", iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy",
+              role: "Khởi nghĩa · 1740–1751", name: "Nguyễn Danh Phương",
+              desc: "Giữ vùng Tam Đảo, Ngọc Bội hơn mười năm, đặt quan, làm ruộng. Bị bắt và xử tử năm 1751." },
+            { href: "nhan-vat/hoang-ngu-phuc.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official",
+              role: "Tướng cầm quân · Quận Việp", name: "Hoàng Ngũ Phúc",
+              desc: "Hoạn quan cầm quân qua hai đời chúa. Đánh dẹp khởi nghĩa, năm 1774 lấy Phú Xuân." },
+            { href: "nhan-vat/pham-dinh-trong.html", iconClass: "icon-official", icon: "🛡️", roleClass: "role-official",
+              role: "Hiệp trấn Hải Dương", name: "Phạm Đình Trọng",
+              desc: "Người cùng học với Nguyễn Hữu Cầu, được giao diệt Hữu Cầu và bắt được Hữu Cầu năm 1751." }
           ]
         },
 
