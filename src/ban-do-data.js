@@ -692,6 +692,7 @@ const DATABASE = {
     desc: "Bão lốc Tây Sơn xóa bỏ cả hai tập đoàn phong kiến Trịnh - Nguyễn, đại phá 5 vạn quân Xiêm tại Rạch Gầm - Xoài Mút (1785) và 29 vạn quân Thanh tại Ngọc Hồi - Đống Đa (1789). Thể chế gắn liền với thiên tài quân sự - chính trị Quang Trung Nguyễn Huệ.",
     lessons: [
       { name: "Tây Sơn — Chương 1: Dấy binh đến Rạch Gầm (1771–1785)", url: "bai-hoc/nha-tay-son-c1.html" },
+      { name: "Tây Sơn — Chương 2: Ra Bắc và đại phá quân Thanh (1786–1789)", url: "bai-hoc/nha-tay-son-c2.html" },
       { name: "Nhà Tây Sơn — Khởi Phát, Đỉnh Cao & Sụp Đổ", url: "bai-hoc/nha-tay-son.html" }
     ],
     figures: [
