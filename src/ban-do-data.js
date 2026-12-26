@@ -711,6 +711,8 @@ const DATABASE = {
       { name: "Võ Tánh",                   url: "nhan-vat/vo-tanh.html",          role: "official" },
       { name: "Nguyễn Hữu Chỉnh",          url: "nhan-vat/nguyen-huu-chinh.html", role: "official" },
       { name: "Trương Phúc Loan",          url: "nhan-vat/truong-phuc-loan.html", role: "official" },
+      { name: "Vũ Văn Nhậm", url: "nhan-vat/vu-van-nham.html", role: "official" },
+      { name: "Ngô Văn Sở", url: "nhan-vat/ngo-van-so.html", role: "official" },
       { name: "Tôn Sĩ Nghị",               url: "nhan-vat/ton-si-nghi.html",      role: "enemy"    }
     ],
     lineConnections: ["line-trinh-tayson"]

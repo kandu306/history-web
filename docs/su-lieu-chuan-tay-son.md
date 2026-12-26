@@ -23,3 +23,18 @@ Nguồn chính: Lịch sử Việt Nam tập 4 (Trần Thị Vinh chủ biên, 2
 | Nguyễn Lữ và Nguyễn Huệ ai là anh | Tài liệu không thống nhất | Không xếp thứ |
 | Trang cũ: lời "Đại Nam thực lục" mô tả Lữ thất bại | Chưa thấy trong nguồn | Bỏ |
 | Lời "Đánh cho để dài tóc..." | Chưa thấy trong LSVN4 | Bỏ |
+
+## Đợt 3: Lê Chiêu Thống, Tôn Sĩ Nghị, Nguyễn Hữu Chỉnh, Vũ Văn Nhậm, Ngô Văn Sở (2026-12-26)
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Người giết Nguyễn Hữu Chỉnh | LSVN4: Vũ Văn Nhậm (trang cũ ghi Vũ Văn Dũng) | Vũ Văn Nhậm |
+| Cầu phao ngày 30-1-1789 | LSVN4: gãy do quá tải (trang cũ: Nghị cắt cầu, đêm 29) | Cầu gãy |
+| Năm sinh Chỉnh (trang cũ 1741) | Chưa thấy trong nguồn | Bỏ |
+| Lời "tấu thư Lê Chiêu Thống" trong ngoặc kép | Chưa thấy trong nguồn | Bỏ |
+| Cách Vũ Văn Nhậm chết | Có dị bản (bị giết khi ngủ) | Theo lời kể chính |
+| Nhậm định chặn đánh Huệ | Nhật ký giáo hội, Đỗ Bang dẫn | Ghi là chưa kiểm chứng |
+| Số lính Thanh về được | Đỗ Bang: 5.500 | Ghi theo Đỗ Bang |
+| Vũ Văn Nhậm có tội không | LSVN4: tra hỏi không ra chứng cứ; Đỗ Bang: có mưu chiếm Bắc Hà | Theo LSVN4, ghi cả hai ở trang Nhậm, Sở |
+| Quê Ngô Văn Sở | Đỗ Bang: theo Tây Sơn từ đầu, quê Quy Nhơn | Ghi "theo Đỗ Bang" |
+| Lê Chiêu Thống ở đất Thanh | LSVN4 và Đỗ Bang: cạo đầu, ngược đãi, giam Quế Lâm | Đã ghi |
