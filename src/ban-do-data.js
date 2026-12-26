@@ -642,7 +642,14 @@ const DATABASE = {
     lessons: [
       { name: "C1 · Hai Họ Dưới Một Ngôi Vua (1545–1627)", url: "bai-hoc/trinh-nguyen-phan-tranh-c1.html" },
       { name: "C2 · Chiến Tranh 7 Lần (1627–1672)",     url: "bai-hoc/trinh-nguyen-phan-tranh-c2.html" },
-      { name: "C3 · Đàng Trong Mở Về Phương Nam (1672–1750)", url: "bai-hoc/trinh-nguyen-phan-tranh-c3.html" }
+      { name: "C3 · Đàng Trong Mở Về Phương Nam (1672–1750)", url: "bai-hoc/trinh-nguyen-phan-tranh-c3.html" },
+      { name: "C4 · Đàng Ngoài (1709–1770)", url: "bai-hoc/trinh-nguyen-phan-tranh-c4.html" },
+      { name: "SK1 · Nguyễn Hoàng vào Thuận Hóa (1558)", url: "su-kien/nguyen-hoang-vao-thuan-hoa-1558.html" },
+      { name: "SK2 · Trịnh Tùng lập phủ chúa (1599)", url: "su-kien/trinh-tung-lap-phu-chua-1599.html" },
+      { name: "SK3 · Trận Nhật Lệ (1627)", url: "su-kien/tran-nhat-le-1627.html" },
+      { name: "SK4 · Trận Trấn Ninh (1672)", url: "su-kien/tran-tran-ninh-1672.html" },
+      { name: "SK5 · Lập phủ Gia Định (1698)", url: "su-kien/lap-phu-gia-dinh-1698.html" },
+      { name: "SK6 · Đàng Ngoài nổi dậy (1739–1741)", url: "su-kien/dang-ngoai-noi-day-1739.html" }
     ],
     figures: [
       { name: "Lê Trang Tông",     url: "nhan-vat/le-trang-tong.html",     role: "king"     },

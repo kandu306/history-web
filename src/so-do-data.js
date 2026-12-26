@@ -863,11 +863,7 @@ const DYNASTY_DATA = [
             years: "📅 Nắm quyền: 1545–1570",
             note: "Con rể Nguyễn Kim, cầm binh quyền thay vua từ 1545. Lập vua Lê Anh Tông năm 1556, xin cho Nguyễn Hoàng vào trấn thủ Thuận Hóa năm 1558."
           },
-          officials: [
-            { href: "nhan-vat/le-kinh-tong.html", iconClass: "icon-king", icon: "👑", roleClass: "role-king",
-              role: "Vua Lê · Bình phong danh nghĩa", name: "Lê Kính Tông",
-              desc: "Được lập năm 1599. Năm 1619 bị buộc tội cùng Trịnh Xuân mưu giết chúa và bị ép thắt cổ." }
-          ]
+          officials: []
         },
 
         // ── Chúa Trịnh 2: Trịnh Tùng ──────────────
@@ -883,6 +879,9 @@ const DYNASTY_DATA = [
             note: "Lấy lại Thăng Long năm 1592. Một vua Lê bị ông cho người giết năm 1573, một vua khác bị ép thắt cổ năm 1619."
           },
           officials: [
+            { href: "nhan-vat/le-kinh-tong.html", iconClass: "icon-king", icon: "👑", roleClass: "role-king",
+              role: "Vua Lê · Bình phong danh nghĩa", name: "Lê Kính Tông",
+              desc: "Được lập năm 1599. Năm 1619 bị buộc tội cùng Trịnh Xuân mưu giết chúa và bị ép thắt cổ." },
             { href: "nhan-vat/trinh-xuan.html", iconClass: "icon-enemy", icon: "🗡️", roleClass: "role-enemy",
               role: "Trịnh Xuân · Nội loạn kế vị", name: "Trịnh Xuân",
               desc: "Bị giam vì mưu cùng vua giết cha năm 1619. Năm 1623 lại nổi loạn và bị Trịnh Tùng sai giết." }
@@ -906,6 +905,36 @@ const DYNASTY_DATA = [
               role: "Chiến tranh · 1627–1657", name: "Đánh vào phương Nam",
               desc: "Quân Trịnh đánh vào các năm 1627, 1633, 1643, 1648. Từ 1655 quân Nguyễn đánh ngược ra Nghệ An." }
           ]
+        },
+
+        // ── Chúa Trịnh: Trịnh Tạc ──
+        {
+          king: {
+            href: null,
+            cardStyle: "background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border-color: rgba(155,28,28,0.5); color: white;",
+            crown: "🌊",
+            title: "Chúa Trịnh IV · Ngừng đánh ở sông Gianh", titleStyle: "color:#fca5a5;",
+            name: "Trịnh Tạc", nameStyle: "color:white;",
+            realName: "1606–1682 SCN", realNameStyle: "color:#d6d3d1;",
+            years: "📅 Nắm quyền: 1657–1682",
+            note: "Nối ngôi khi quân Nguyễn đang chiếm bảy huyện ở Nghệ An, đến cuối năm 1660 lấy lại. Đánh vào phương Nam các năm 1661 và 1672 đều phải rút. Ban 47 điều giáo hóa, đặt đủ thượng thư sáu bộ."
+          },
+          officials: []
+        },
+
+        // ── Chúa Trịnh: Trịnh Căn ──
+        {
+          king: {
+            href: null,
+            cardStyle: "background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border-color: rgba(155,28,28,0.5); color: white;",
+            crown: "🏛️",
+            title: "Chúa Trịnh V · Từ trận mạc đến phủ chúa", titleStyle: "color:#fca5a5;",
+            name: "Trịnh Căn", nameStyle: "color:white;",
+            realName: "1633–1709 SCN", realNameStyle: "color:#d6d3d1;",
+            years: "📅 Nắm quyền: 1682–1709",
+            note: "Cầm quân phản công lấy lại bảy huyện năm 1660, chỉ huy thủy quân trong trận 1672. Nối cha làm chúa năm 1682. Người kế vị là chắt ông, Trịnh Cương."
+          },
+          officials: []
         },
 
         // ── Chúa Trịnh 4: Trịnh Cương ─────────────
@@ -986,23 +1015,53 @@ const DYNASTY_DATA = [
           ]
         },
 
+        // ── Chúa Trịnh: Trịnh Cán ──
+        {
+          king: {
+            href: null,
+            cardStyle: "background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border-color: rgba(155,28,28,0.5); color: white;",
+            crown: "🕯️",
+            title: "Chúa Trịnh X · Chúa nhỏ", titleStyle: "color:#fca5a5;",
+            name: "Trịnh Cán", nameStyle: "color:white;",
+            realName: "1777–1782 SCN", realNameStyle: "color:#d6d3d1;",
+            years: "📅 Nắm quyền: 1782 · khoảng hai tháng",
+            note: "Con út Trịnh Sâm với Đặng Thị Huệ, được lập khi còn bé. Quân Tam phủ kéo vào phủ chúa, phế ông và lập người anh là Trịnh Khải."
+          },
+          officials: []
+        },
+
         // ── Chúa Trịnh 6: Trịnh Khải ───────────────
         {
           king: {
             href: null,
             cardStyle: "background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border-color: rgba(155,28,28,0.5); color: white;",
             crown: "🏚️",
-            title: "Chúa Trịnh XI · Đời cuối · Tây Sơn diệt", titleStyle: "color:#fca5a5;",
+            title: "Chúa Trịnh XI · Kiêu binh lập, Tây Sơn đánh", titleStyle: "color:#fca5a5;",
             name: "Trịnh Khải", nameStyle: "color:white;",
-            realName: "?–1786 SCN", realNameStyle: "color:#d6d3d1;",
-            years: "📅 Nắm quyền: 1782–1786 · Kết thúc 241 năm",
-            note: "1786: Nguyễn Huệ (Tây Sơn) tiến ra Bắc với danh nghĩa 'phù Lê diệt Trịnh'. Trịnh Khải bị bắt, tự vẫn. Kết thúc 241 năm họ Trịnh nắm quyền Đàng Ngoài."
+            realName: "1763–1786 SCN", realNameStyle: "color:#d6d3d1;",
+            years: "📅 Nắm quyền: 1782–1786",
+            note: "1786: Nguyễn Huệ (Tây Sơn) tiến ra Bắc với danh nghĩa 'phù Lê diệt Trịnh'. Trịnh Khải bị bắt và tự sát."
           },
           officials: [
             { href: null, iconClass: "icon-enemy", icon: "⚡", roleClass: "role-enemy",
               role: "Nguyễn Huệ · Người kết thúc họ Trịnh", name: "Tây Sơn Bắc tiến 1786",
-              desc: "Nguyễn Huệ tiến ra Bắc danh nghĩa 'phù Lê diệt Trịnh' — diệt họ Trịnh trong 2 tháng. Đặt dấu chấm hết cho cục diện Trịnh-Nguyễn phân tranh." }
+              desc: "Nguyễn Huệ tiến ra Bắc với danh nghĩa 'phù Lê diệt Trịnh'. Chính quyền Trịnh Khải sụp; họ Trịnh còn kéo thêm ít lâu với Trịnh Bồng." }
           ]
+        },
+
+        // ── Chúa Trịnh: Trịnh Bồng ──
+        {
+          king: {
+            href: null,
+            cardStyle: "background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border-color: rgba(155,28,28,0.5); color: white;",
+            crown: "🏚️",
+            title: "Chúa Trịnh XII · Đời cuối", titleStyle: "color:#fca5a5;",
+            name: "Trịnh Bồng", nameStyle: "color:white;",
+            realName: "Năm sinh, mất: chưa rõ", realNameStyle: "color:#d6d3d1;",
+            years: "📅 Nắm quyền: 1786–1787",
+            note: "Sau khi Trịnh Khải chết, giành được ngôi, vua Lê Chiêu Thống buộc phải phong làm Yến Đô vương. Bị Nguyễn Hữu Chỉnh đánh bại, bỏ Thăng Long."
+          },
+          officials: []
         }
 
       ]  // end left.columns

@@ -1212,6 +1212,36 @@
             "text": "C4 · Đàng Ngoài 1709–1770"
           }
         ]
+      },
+      {
+        "label": "📅 Sự kiện nổi bật",
+        "chipClass": "era-chip-lesson",
+        "items": [
+          {
+            "href": "su-kien/nguyen-hoang-vao-thuan-hoa-1558.html",
+            "text": "1558 · Vào Thuận Hóa"
+          },
+          {
+            "href": "su-kien/trinh-tung-lap-phu-chua-1599.html",
+            "text": "1599 · Lập phủ chúa"
+          },
+          {
+            "href": "su-kien/tran-nhat-le-1627.html",
+            "text": "1627 · Trận Nhật Lệ"
+          },
+          {
+            "href": "su-kien/tran-tran-ninh-1672.html",
+            "text": "1672 · Trận Trấn Ninh"
+          },
+          {
+            "href": "su-kien/lap-phu-gia-dinh-1698.html",
+            "text": "1698 · Lập phủ Gia Định"
+          },
+          {
+            "href": "su-kien/dang-ngoai-noi-day-1739.html",
+            "text": "1739 · Đàng Ngoài nổi dậy"
+          }
+        ]
       }
     ],
     "characters": [

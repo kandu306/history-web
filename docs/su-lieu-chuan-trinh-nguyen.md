@@ -103,3 +103,14 @@ Nguồn: Lịch sử Việt Nam tập 4 (LSVN4). Số trang in: xem dòng cuối
 | Tr. 272 – 273 | File PDF thiếu hai trang này | Chưa đối chiếu được |
 | Tượng Di Lặc ở Quỳnh Lâm | Phần chính trị: kêu nộp đồng quanh 1730; phần mỹ thuật: đúc 1737 | Kể cả hai |
 | Tên chùa dựng 1736 | "Hộ Thiên" và "Hồ Thiên" | Viết Hộ Thiên, chưa xem ảnh trang |
+
+## Đợt 9 — Sáu trang sự kiện, sơ đồ, bản đồ (2026-12-26)
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Danh sách chúa Trịnh | LSVN4 niên biểu: Tùng, Tráng, Tạc, Căn, Cương, Giang, Doanh, Sâm, Cán, Khải, Bồng | Sơ đồ đánh số từ Trịnh Kiểm (I) đến Trịnh Bồng (XII) |
+| Lê Kính Tông | Lên ngôi 1599, sau khi Trịnh Kiểm mất | Chuyển sang dưới Trịnh Tùng |
+| Trịnh Bồng năm sinh | LSVN4 niên biểu không ghi | Ghi "chưa rõ" |
+| Diễn biến đổi chúa 1740 | Phần đã đọc không kể | Trang sự kiện nói rõ |
+| Trận 1627 | LSVN4 tr. 45–46, dẫn Đại Nam thực lục | Ghi ở chân trang là kể từ phía Nguyễn nhiều hơn |
+| Trịnh Tùng được phong vương | TT chính văn và LSVN4 tr. 71–72 | "Của cải... về phủ Chúa" ghi là sử triều Nguyễn |
