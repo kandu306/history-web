@@ -693,6 +693,7 @@ const DATABASE = {
     lessons: [
       { name: "Tây Sơn — Chương 1: Dấy binh đến Rạch Gầm (1771–1785)", url: "bai-hoc/nha-tay-son-c1.html" },
       { name: "Tây Sơn — Chương 2: Ra Bắc và đại phá quân Thanh (1786–1789)", url: "bai-hoc/nha-tay-son-c2.html" },
+      { name: "Tây Sơn — Chương 3: Quang Trung dựng nước (1789–1792)", url: "bai-hoc/nha-tay-son-c3.html" },
       { name: "Nhà Tây Sơn — Khởi Phát, Đỉnh Cao & Sụp Đổ", url: "bai-hoc/nha-tay-son.html" }
     ],
     figures: [
@@ -701,6 +702,7 @@ const DATABASE = {
       { name: "Đông Định Vương (Nguyễn Lữ)", url: "nhan-vat/nguyen-lu.html",       role: "king"     },
       { name: "Cảnh Thịnh Đế (Nguyễn Quang Toản)", url: "nhan-vat/nguyen-quang-toan.html", role: "king" },
       { name: "Gia Long (Nguyễn Ánh)",     url: "nhan-vat/nguyen-anh.html",        role: "enemy"    },
+      { name: "Lê Ngọc Hân",               url: "nhan-vat/le-ngoc-han.html",     role: "official" },
       { name: "Lê Chiêu Thống",           url: "nhan-vat/le-chieu-thong.html",    role: "enemy"    },
       { name: "Ngô Thì Nhậm",              url: "nhan-vat/ngo-thi-nham.html",     role: "advisor"  },
       { name: "La Sơn Phu Tử (Nguyễn Thiếp)", url: "nhan-vat/nguyen-thiep.html",   role: "advisor"  },

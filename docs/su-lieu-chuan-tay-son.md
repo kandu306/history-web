@@ -38,3 +38,16 @@ Nguồn chính: Lịch sử Việt Nam tập 4 (Trần Thị Vinh chủ biên, 2
 | Vũ Văn Nhậm có tội không | LSVN4: tra hỏi không ra chứng cứ; Đỗ Bang: có mưu chiếm Bắc Hà | Theo LSVN4, ghi cả hai ở trang Nhậm, Sở |
 | Quê Ngô Văn Sở | Đỗ Bang: theo Tây Sơn từ đầu, quê Quy Nhơn | Ghi "theo Đỗ Bang" |
 | Lê Chiêu Thống ở đất Thanh | LSVN4 và Đỗ Bang: cạo đầu, ngược đãi, giam Quế Lâm | Đã ghi |
+
+## Đợt 4: Chương 3, Ngô Thì Nhậm, Nguyễn Thiếp, Lê Ngọc Hân (2026-12-27)
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Năm sinh, mất Ngô Thì Nhậm (trang cũ 1746 – 1803, chết vì đòn) | Chưa thấy trong LSVN4, Đỗ Bang | Bỏ |
+| "Viện Cung nghiệt" (trang cũ) | LSVN4: Viện Sùng chính | Sửa |
+| Năm Nguyễn Thiếp lui về | LSVN4 có chỗ ghi 1786, lệch với việc từ quan | Ghi "về sau" |
+| Cái chết Quang Trung | LSVN4: đột ngột; Đỗ Bang: nhiều tài liệu chép do bệnh, nguyên nhân vẫn tồn nghi | Ghi như Đỗ Bang (cả chương 3 và trang Nguyễn Huệ) |
+| Đời riêng Lê Ngọc Hân | Chủ yếu Đỗ Bang, có đối thoại kiểu truyện | Ghi giới hạn trên trang |
+| Nghi án đầu độc, lấy Gia Long | Đỗ Bang bác bỏ | Ghi là nghi án đã bác |
+| Câu thơ Ai tư vãn | LSVN4 "xiết bao", Đỗ Bang in lỗi "biệt bao" | Theo LSVN4 |
+| Hai con Lê Ngọc Hân | Đỗ Bang: bị giết; Thực lục: chết non | Ghi cả hai |
