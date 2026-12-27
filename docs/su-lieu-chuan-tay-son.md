@@ -51,3 +51,24 @@ Nguồn chính: Lịch sử Việt Nam tập 4 (Trần Thị Vinh chủ biên, 2
 | Nghi án đầu độc, lấy Gia Long | Đỗ Bang bác bỏ | Ghi là nghi án đã bác |
 | Câu thơ Ai tư vãn | LSVN4 "xiết bao", Đỗ Bang in lỗi "biệt bao" | Theo LSVN4 |
 | Hai con Lê Ngọc Hân | Đỗ Bang: bị giết; Thực lục: chết non | Ghi cả hai |
+
+## Đợt 5: Chương 4, Quang Toản, Trần Quang Diệu, Vũ Văn Dũng, Bùi Thị Xuân (2026-12-27)
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Bùi Thị Xuân bị voi giày, "Tây Sơn ngũ phụng thư" (trang cũ) | Chưa thấy trong LSVN4, Đỗ Bang | Bỏ; ghi giới hạn trên trang |
+| Diệu tha toàn bộ quân hàng Võ Tánh (trang cũ, sơ đồ) | LSVN4 chỉ chép Võ Tánh viết thư xin | Không khẳng định |
+| Diệu đầu hàng (trang cũ) | LSVN4: bị bắt ở thượng đạo Nghệ An | Sửa |
+| Ngày Võ Tánh tự thiêu | LSVN4 không ghi ngày rõ | Không ghi ngày |
+| Ngô Thì Nhậm đi báo tang, mộ giả | Đỗ Bang | Ghi theo Đỗ Bang |
+| Sứ bộ Vũ Văn Dũng được Càn Long chuẩn y | Gia phả họ Vũ (soạn 1869) | Ghi rõ là gia phả |
+| Ngày Bùi Thị Xuân bị bắt | LSVN4: tháng 6/1802. Đỗ Bang dẫn thư Barizy 16-7-1801 tả bà đã ở trong ngục Phú Xuân, gọi là vợ "Võ Văn D[ũng]" | Theo LSVN4 |
+| Quang Thùy với Quang Toản | LSVN4: em; Đỗ Bang: lớn tuổi hơn, khác mẹ | Ghi "người anh em" |
+| Vây Diên Khánh | LSVN4 in "cuối 1793 – 2/1794", lệch với việc Võ Tánh giữ thành từ 9/1794 | Ghi "cuối 1794 – 1795" |
+| Trần Văn Kỷ | LSVN4 có chỗ in "Bùi Văn Kỷ" | Ghi "Trần Văn Kỷ" |
+| Trang Võ Tánh (chưa viết lại) | Còn khẳng định Diệu tha toàn bộ quân lính | Sửa ở đợt 6 |
+| Ngày Bùi Thị Xuân bị bắt | LSVN4: tháng 6/1802. Đỗ Bang dẫn thư Barizy 16-7-1801 tả bà đã ở trong ngục Phú Xuân, gọi là vợ "Võ Văn D[ũng]" | Theo LSVN4 |
+| Quang Thùy với Quang Toản | LSVN4: em; Đỗ Bang: lớn tuổi hơn, khác mẹ | Ghi "người anh em" |
+| Vây Diên Khánh | LSVN4 in "cuối 1793 – 2/1794", lệch với việc Võ Tánh giữ thành từ 9/1794 | Ghi "cuối 1794 – 1795" |
+| Trần Văn Kỷ | LSVN4 có chỗ in "Bùi Văn Kỷ" | Ghi "Trần Văn Kỷ" |
+| Trang Võ Tánh (chưa viết lại) | Còn khẳng định Diệu tha toàn bộ quân lính | Sửa ở đợt 6 |
