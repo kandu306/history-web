@@ -1403,6 +1403,32 @@
             "text": "1771–1802 · Nhà Tây Sơn — Khởi Phát, Đỉnh Cao & Sụp Đổ"
           }
         ]
+      },
+      {
+        "label": "📅 Sự kiện nổi bật",
+        "chipClass": "era-chip-lesson",
+        "items": [
+          {
+            "href": "su-kien/tay-son-day-binh-1771.html",
+            "text": "1771 · Tây Sơn dấy binh"
+          },
+          {
+            "href": "su-kien/rach-gam-xoai-mut-1785.html",
+            "text": "1785 · Rạch Gầm – Xoài Mút"
+          },
+          {
+            "href": "su-kien/tay-son-ra-bac-1786.html",
+            "text": "1786 · Ra Bắc, họ Trịnh đổ"
+          },
+          {
+            "href": "su-kien/dong-da-1789.html",
+            "text": "1789 · Ngọc Hồi – Đống Đa"
+          },
+          {
+            "href": "su-kien/nha-tay-son-sup-do-1802.html",
+            "text": "1802 · Nhà Tây Sơn sụp đổ"
+          }
+        ]
       }
     ],
     "characters": [
