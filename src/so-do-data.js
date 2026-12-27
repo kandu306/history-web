@@ -1280,8 +1280,8 @@ const DYNASTY_DATA = [
           title: "Gia Long — Hoàng Đế Khai Quốc", titleStyle: "color:#fca5a5;",
           name: "Gia Long (Nguyễn Ánh)", nameStyle: "color:white;",
           realName: "Nguyễn Phúc Ánh · 1762 – 1820 SCN", realNameStyle: "color:#d6d3d1;",
-          years: "📅 Trị vì: 1802 – 1820 · 18 năm — Người thống nhất Việt Nam", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
-          note: "Sau 25 năm phục thù kiên trì, thống nhất lần đầu tiên lãnh thổ từ Cà Mau đến Cao Bằng. Lập mô hình '1 Trung ương + 2 Tổng trấn' để quản trị chuyển tiếp. Ban Bộ luật Gia Long (1815). Điểm đen: trả thù gia tộc Tây Sơn tàn bạo, vụ oan Nguyễn Văn Thành."
+          years: "📅 Trị vì: 1802 – 1820 · 18 năm", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
+          note: "Đặt hai Tổng trấn Bắc thành và Gia Định thành, ban Hoàng Việt luật lệ, lập địa bạ, đào kênh. Cũng là những năm đói và nổi dậy; trả thù nhà Tây Sơn rất nặng nề."
         },
         officials: [
           { href: "nhan-vat/nguyen-van-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Công Thần Khai Quốc Số 1 · Tổng Trấn Bắc Thành", name: "Nguyễn Văn Thành", desc: "Văn võ toàn tài, phù trợ Nguyễn Ánh suốt 25 năm. Tổng trấn Bắc Thành đầu tiên, chủ trì soạn Bộ luật Gia Long 398 điều. Năm 1817, bị nghi oan và uống thuốc độc tự sát trong ngục để giữ danh tiết." },
