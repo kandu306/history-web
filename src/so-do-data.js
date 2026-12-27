@@ -1293,11 +1293,11 @@ const DYNASTY_DATA = [
           href: "nhan-vat/vua-minh-mang.html",
           cardStyle: "border-color: rgba(155,28,28,0.6); background: linear-gradient(135deg, #450a0a 0%, #7f1d1d 100%); color: white;",
           crown: "👑",
-          title: "Vua Minh Mạng — Kiến Trúc Sư Đại Cải Cách", titleStyle: "color:#fca5a5;",
+          title: "Vua Minh Mạng — Gom Quyền Về Một Mối", titleStyle: "color:#fca5a5;",
           name: "Vua Minh Mạng", nameStyle: "color:white;",
           realName: "Nguyễn Phúc Đảm · 1791 – 1841 SCN", realNameStyle: "color:#d6d3d1;",
-          years: "📅 Trị vì: 1820 – 1841 · 21 năm — Cải cách 31 tỉnh · Chủ quyền Hoàng Sa", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
-          note: "Kiến trúc sư cải cách 31 tỉnh (1831–32) — mô hình hành chính ảnh hưởng đến ngày nay. Đánh tan 5 đạo quân Xiêm La (1834). Thực thi chủ quyền Hoàng Sa–Trường Sa bài bản nhất lịch sử. Siêng năng nhất triều Nguyễn. Điểm mù lớn nhất: bế quan tỏa cảng và cấm đạo khi thế giới đang thay đổi."
+          years: "📅 Trị vì: 1820 – 1840 — Cải cách hành chính · Hoàng Sa", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
+          note: "Bỏ hai Tổng trấn, chia 30 tỉnh và phủ Thừa Thiên, chỉnh đốn giám sát quan lại, đo đạc Hoàng Sa. Cũng là triều nhiều nổi dậy, cấm đạo gắt và giết rất nhiều người khi lấy lại thành Phiên An."
         },
         officials: []
       },
@@ -1306,11 +1306,11 @@ const DYNASTY_DATA = [
           href: "nhan-vat/vua-thieu-tri.html",
           cardStyle: "border-color: rgba(155,28,28,0.6); background: linear-gradient(135deg, #450a0a 0%, #7f1d1d 100%); color: white;",
           crown: "👑",
-          title: "Vua Thiệu Trị — Vị Vua Hiền Hòa & Cơ Hội Bị Bỏ Lỡ", titleStyle: "color:#fca5a5;",
+          title: "Vua Thiệu Trị — Người Gỡ Một Cuộc Sa Lầy", titleStyle: "color:#fca5a5;",
           name: "Vua Thiệu Trị", nameStyle: "color:white;",
-          realName: "Nguyễn Phúc Miên Tông · 1807 – 1847 SCN", realNameStyle: "color:#d6d3d1;",
-          years: "📅 Trị vì: 1841 – 1847 · 7 năm — Biến cố Đà Nẵng 1847", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
-          note: "Con trưởng Minh Mạng. Rút quân khỏi Trấn Tây Thành (Campuchia) tránh sa lầy — quyết định đúng. Thương dân, giảm thuế thường xuyên. Năm 1847, tàu chiến Pháp bắn chìm 5 chiến thuyền tại Đà Nẵng — tín hiệu cảnh báo cuối cùng trước đại biến."
+          realName: "Nguyễn Phúc Miên Tông", realNameStyle: "color:#d6d3d1;",
+          years: "📅 Trị vì: 1841 – 1847 — Biến cố Đà Nẵng 1847", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
+          note: "Con Minh Mạng. Rút quân khỏi Trấn Tây, sau đánh trở lại rồi giảng hòa với Xiêm. Nhẹ tay hơn cha với giáo sĩ cho tới năm 1847. Năm 1847 tàu Pháp bắn chìm 5 thuyền bọc đồng ở Đà Nẵng."
         },
         officials: []
       },

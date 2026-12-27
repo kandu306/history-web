@@ -822,7 +822,7 @@ const DATABASE = {
     desc: "Gia Long thống nhất đất nước sau 300 năm chia cắt Trịnh–Nguyễn. Nhà Nguyễn lập kinh đô Huế, đặt quốc hiệu Việt Nam (1804). Pháp xâm lược từ 1858 — triều đình lần lượt ký các hòa ước nhượng bộ đến 1884 mất hoàn toàn chủ quyền. Giai đoạn 1885–1945 là 60 năm người Việt không ngừng kháng chiến và thức tỉnh dân tộc: Vua Hàm Nghi ban Dụ Cần Vương (1885) → Phan Đình Phùng 10 năm Hương Khê → Hoàng Hoa Thám 30 năm Yên Thế → Phan Bội Châu Đông Du → Phan Châu Trinh Duy Tân → Nguyễn Thái Học Yên Bái → Hồ Chí Minh thành lập ĐCSVN (1930) → Tổng Khởi Nghĩa Tháng Tám → Vua Bảo Đại thoái vị 30/08/1945, khai sinh VNDCCH — khép lại 143 năm nhà Nguyễn và hơn 1000 năm phong kiến Việt Nam.",
     lessons: [
       { name: "1802–1858 · Độc Lập, Thống Nhất & Đỉnh Cao", url: "bai-hoc/nha-nguyen-doc-lap-thong-nhat-dinh-cao.html" },
-      { name: "1831–32 · Đại Cải Cách 31 Tỉnh Minh Mạng", url: "bai-hoc/nha-nguyen-cai-cach-hanh-chinh-minh-mang.html" },
+      { name: "1831–32 · Cải Cách Hành Chính Minh Mạng", url: "bai-hoc/nha-nguyen-cai-cach-hanh-chinh-minh-mang.html" },
       { name: "1833–35 · Khởi Nghĩa Lê Văn Khôi & Chống Xiêm", url: "bai-hoc/nha-nguyen-khoi-nghia-le-van-khoi-xiem.html" },
       { name: "1816–1841 · Thực Thi Chủ Quyền Hoàng Sa–Trường Sa", url: "bai-hoc/nha-nguyen-chu-quyen-hoang-sa-truong-sa.html" },
       { name: "1858–1885 · Pháp Xâm Lược & Mất Nước", url: "bai-hoc/nha-nguyen-phap-xam-luoc.html" },
