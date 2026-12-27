@@ -72,3 +72,15 @@ Nguồn chính: Lịch sử Việt Nam tập 4 (Trần Thị Vinh chủ biên, 2
 | Vây Diên Khánh | LSVN4 in "cuối 1793 – 2/1794", lệch với việc Võ Tánh giữ thành từ 9/1794 | Ghi "cuối 1794 – 1795" |
 | Trần Văn Kỷ | LSVN4 có chỗ in "Bùi Văn Kỷ" | Ghi "Trần Văn Kỷ" |
 | Trang Võ Tánh (chưa viết lại) | Còn khẳng định Diệu tha toàn bộ quân lính | Sửa ở đợt 6 |
+
+## Đợt 6: Nguyễn Ánh, Võ Tánh, Bá Đa Lộc (2026-12-27)
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Diệu tha toàn bộ quân, an táng Võ Tánh (trang cũ) | LSVN4 chỉ chép lá thư xin | Bỏ |
+| Năm sinh Võ Tánh, lấy em gái Nguyễn Ánh (trang cũ) | Chưa thấy trong LSVN4, LSVN5 | Bỏ; ghi giới hạn |
+| Bá Đa Lộc đến Pháp | LSVN4: 6/1786; LSVN5: 2/1787 | Ghi "đầu năm 1787" |
+| Bá Đa Lộc gặp Nguyễn Ánh | LSVN4: 1777 ở Hà Tiên; chỗ khác: 1780 đến yết kiến | Ghi khoảng 1777 – 1783 |
+| Quốc hiệu Việt Nam | LSVN5: xin Nam Việt, nhà Thanh đổi Việt Nam | Không ghi năm cụ thể |
+| Đất nhường trong Hiệp ước 1787 | LSVN4: Hội An, Côn Lôn; LSVN5: Đà Nẵng, Côn Lôn | Ghi "một cảng biển" |
+| Năm đào mộ Tây Sơn | Sử triều Nguyễn (Đỗ Bang dẫn): mùa đông 1802; Đỗ Bang chỗ khác: 1801 | Theo 1802 |
