@@ -695,7 +695,7 @@ const DATABASE = {
       { name: "Tây Sơn — Chương 2: Ra Bắc và đại phá quân Thanh (1786–1789)", url: "bai-hoc/nha-tay-son-c2.html" },
       { name: "Tây Sơn — Chương 3: Quang Trung dựng nước (1789–1792)", url: "bai-hoc/nha-tay-son-c3.html" },
       { name: "Tây Sơn — Chương 4: Sụp đổ (1792–1802)", url: "bai-hoc/nha-tay-son-c4.html" },
-      { name: "Nhà Tây Sơn — Khởi Phát, Đỉnh Cao & Sụp Đổ", url: "bai-hoc/nha-tay-son.html" },
+      { name: "Nhà Tây Sơn — Mục lục", url: "bai-hoc/nha-tay-son.html" },
       { name: "SK1 · Tây Sơn dấy binh (1771)", url: "su-kien/tay-son-day-binh-1771.html" },
       { name: "SK2 · Rạch Gầm – Xoài Mút (1785)", url: "su-kien/rach-gam-xoai-mut-1785.html" },
       { name: "SK3 · Tây Sơn ra Bắc (1786)", url: "su-kien/tay-son-ra-bac-1786.html" },
