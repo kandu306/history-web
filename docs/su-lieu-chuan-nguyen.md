@@ -26,3 +26,52 @@
 | Trận Đà Nẵng | LSVN5 chương VII: 13-4; chương X ghi 15-4; số chết: sử Nguyễn hơn 40, tài liệu Pháp 1.000 | 13-4, hơn 40 |
 | Quốc sử quán | LSVN5: 1821; LSVN6: 1820 | 1821 |
 | "Đánh tan 5 đạo quân", "dậy 5 giờ sáng", "giảm thuế thường xuyên" (trang cũ) | Chưa thấy trong nguồn đã đọc | Bỏ |
+
+## Đợt 3: Lê Văn Khôi và Xiêm, Hoàng Sa – Trường Sa, Nguyễn Văn Thành, Lê Văn Duyệt (2026-12-28)
+
+Nguồn mới: Quốc sử di biên (Phan Thúc Trực, bản dịch Viện Sử học), PDF scan,
+trang PDF = trang sách + 2 hoặc 3.
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Năm Nguyễn Văn Thành mất | QSDB tr.145: tháng 9 Bính Tý (1816); Đại Nam thực lục q.55: 1817 (chưa đọc trực tiếp, dẫn qua bài trên lsvn.vn) | 1817 |
+| Vụ án Nguyễn Văn Thành | QSDB tr.142 – 146 (đã đọc) | Kể theo QSDB, không kết luận có mưu phản |
+| "Lê Chất gièm pha" (trang cũ) | Không thấy trong đoạn đã đọc | Bỏ |
+| Năm ban Hoàng Việt luật lệ (trang cũ ghi 1815) | LSVN5: áp dụng 1813 | 1813 |
+| Lê Văn Duyệt và việc nối ngôi | QSDB tr.118: xin lập Ứng Hòa công | Kể ở trang Duyệt, ghi nguồn |
+| Năm sinh Lê Văn Duyệt | Web: 1763 hoặc 1764 | Không ghi |
+| San mộ Duyệt | LSVN5 kể trong vụ án trước khi Khôi nổi dậy; QSDB tr.284 chép đào mả, không ghi ngày | Không ghi ngày |
+| Số người cùng Khôi vượt ngục | LSVN5: 27; QSDB tr.457: 18 | 27 |
+| Kênh Vĩnh Tế "87km", "Duyệt đào" (trang cũ) | LSVN5: được giao trông coi từ 1823, rồi ông bệnh, Trương Tiến Bửu làm thay | Trông coi một chặng |
+| "Đánh tan 5 đạo quân Xiêm" (trang cũ) | LSVN5: Xiêm đi 3 đạo | 3 đạo |
+| Trường Sa | Phần lớn tư liệu đã đọc ghi tên Hoàng Sa; Trường Sa qua đội Bắc Hải và bản đồ | Nói rõ trên trang |
+| Tuổi Thiệu Trị khi lên ngôi | QSDB tr.400: 24 tuổi; trang cũ suy ra 34 tuổi | Vẫn không ghi năm sinh |
+| Chưa kể | Việc các đời vua sau xét lại án Lê Văn Duyệt | Cần nguồn |
+
+Bổ sung sau reviewer:
+
+| Điểm | Nguồn | Cách viết trên site |
+|---|---|---|
+| Khôi giết Bố chính, Tổng đốc | LSVN5: vượt ngục rồi giết; QSDB tr.457: đem quân, voi phá thành, giết xong mới phá ngục | Mục dòng thời gian theo LSVN5, mục "Vì sao" kể thêm theo QSDB |
+| Tên Binh bộ Thượng thư bị xử cùng Thành | QSDB: Đặng Đình Thường; LSVN5: Đặng Trần Thường | Đặng Trần Thường |
+| Mốc bắt đầu vụ án Thuyên | QSDB chỉ cho năm Thuyên đỗ 1813, chép vụ án dưới 1816; bài lsvn.vn: Thành mất chức 1816 | Trang Thành "Từ 1813" (năm Thuyên đỗ); trang Duyệt "1816 – 1818" |
+| Tháng đội Hoàng Sa ra đảo | Phủ biên tạp lục: tháng 2; một biên niên khác: tháng 3 | Tháng 2, theo Lê Quý Đôn |
+| Năm ban luật | Langlet (chú thích LSVN5): ban 8-1815, áp dụng 1818 | Vẫn ghi 1813 |
+
+Xét lại án Lê Văn Duyệt (thêm sau đợt 3, nguồn web, chưa đối chiếu bản dịch Đại Nam thực lục):
+
+| Mốc | Nguồn | Trang dùng |
+|---|---|---|
+| 1841, Thiệu Trị tha thân thuộc | baotanglichsu.vn bài 1508/51120; nguoidothi.net.vn bài 8167 | 1841 |
+| 1848, Võ (Vũ) Xuân Cẩn dâng sớ, sai tra hỏi con cháu | tuoitre.vn "Ẩn khuất quân - thần", dẫn ĐNTL đệ tứ kỷ quyển 2 | 1848 |
+| Nhổ bia, cho sửa mộ | nguoidothi: 1849; Wikipedia "Lăng Ông" ghi đắp mộ từ 1841 | 1849 |
+| Trả nguyên hàm Tả quân | nguoidothi: 1868 (Tự Đức 21); Wikipedia | 1868 |
+| Thờ ở miếu Trung hưng công thần | Wikipedia: có (1868); nguoidothi: đề nghị 1865 là không liệt vào hàng thờ | Không đưa lên trang |
+
+Sau lượt soát phần thêm (đã đối chiếu ảnh scan Quốc sử di biên tr.73-74, 98, 100, 141, 275-276):
+
+| Mốc | Nguồn | Xử lý |
+|---|---|---|
+| Sớ 1848 kể ba người: Thành, Duyệt, Lê Chất; lệnh tra hỏi chỉ nêu Thành, Duyệt | tuoitre.vn, dẫn ĐNTL | Ghi đúng như vậy |
+| Thành được truy phục năm 1868 | Chỉ Wikipedia, đoạn không dẫn nguồn | Chưa đưa lên trang, cần tìm ĐNTL |
+| Gia Long trừng phạt Thành vì chọn huyệt "đế vương" cho mẹ | Đỗ Bang, Những khám phá về hoàng đế Quang Trung, câu nhắc thoáng không dẫn nguồn | Chưa đưa lên trang, cần tìm nguồn |

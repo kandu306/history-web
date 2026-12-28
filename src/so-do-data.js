@@ -1284,8 +1284,8 @@ const DYNASTY_DATA = [
           note: "Đặt hai Tổng trấn Bắc thành và Gia Định thành, ban Hoàng Việt luật lệ, lập địa bạ, đào kênh. Cũng là những năm đói và nổi dậy; trả thù nhà Tây Sơn rất nặng nề."
         },
         officials: [
-          { href: "nhan-vat/nguyen-van-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Công Thần Khai Quốc Số 1 · Tổng Trấn Bắc Thành", name: "Nguyễn Văn Thành", desc: "Văn võ toàn tài, phù trợ Nguyễn Ánh suốt 25 năm. Tổng trấn Bắc Thành đầu tiên, chủ trì soạn Bộ luật Gia Long 398 điều. Năm 1817, bị nghi oan và uống thuốc độc tự sát trong ngục để giữ danh tiết." },
-          { href: "nhan-vat/le-van-duyet.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Tứ Quân Tổng Trấn · Gia Định Thành", name: "Lê Văn Duyệt", desc: "Võ tướng số 1 triều Nguyễn, hai lần Tổng trấn Gia Định Thành. Đào kênh Vĩnh Tế, mở cửa giao thương, được dân tôn 'Đức Thượng Công'. Sau khi mất bị Minh Mạng truy tố — dẫn đến khởi nghĩa Lê Văn Khôi 1833." }
+          { href: "nhan-vat/nguyen-van-thanh.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Công Thần Khai Quốc · Tổng Trấn Bắc Thành", name: "Nguyễn Văn Thành", desc: "Tướng của Nguyễn Ánh, Tổng trấn Bắc thành đầu tiên, Tổng tài bộ Hoàng Việt luật lệ 398 điều. Con bị xử tội vì bài thơ và tờ hịch chiêu dụ hào kiệt, ông bị giam rồi uống thuốc độc vua ban (1817)." },
+          { href: "nhan-vat/le-van-duyet.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Tả Quân · Tổng Trấn Gia Định Thành", name: "Lê Văn Duyệt", desc: "Tướng đánh trận Thị Nại, hai lần làm Tổng trấn Gia Định, có thời gian trông coi việc đào kênh Vĩnh Tế. Mất năm 1832 rồi bị Minh Mạng dựng án; con nuôi là Lê Văn Khôi nổi dậy năm 1833." }
         ]
       },
       {
