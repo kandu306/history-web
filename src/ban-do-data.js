@@ -232,7 +232,7 @@ const PATTERNS_CONFIG = [
     id: "pt8",
     label: "Pattern 8",
     title: "Canh tân hay Bảo thủ — Ngưỡng cửa sinh tử",
-    desc: "Cùng năm 1868: Nhật Minh Trị Duy Tân → cường quốc. Việt Nam: Nguyễn Trường Tộ dâng 58 bản điều trần canh tân, Vua Tự Đức từ chối → mất nước 1884. Cùng thời điểm áp lực, hai lựa chọn, hai số phận. Tốc độ thích nghi quyết định sự tồn vong.",
+    desc: "Cùng năm 1868: Nhật Minh Trị Duy Tân → cường quốc. Việt Nam: Nguyễn Trường Tộ gửi nhiều bản điều trần canh tân, phần lớn không được thực hiện; đến 1883–1884 phải nhận bảo hộ. Đặt cạnh nhau là một cách đọc, không phải một nguyên nhân duy nhất.",
     span: 2
   },
   {
@@ -930,7 +930,7 @@ const DATABASE = {
     category: "Quy Luật Lịch Sử 08",
     title: "Canh tân hay Bảo thủ — Ngưỡng cửa sinh tử",
     period: "Pattern Quy luật",
-    desc: "Năm 1868: Nhật chọn Minh Trị Duy Tân — học hỏi phương Tây toàn diện về quân sự, giáo dục, công nghiệp → hóa cường quốc 30 năm sau. Việt Nam: Nguyễn Trường Tộ dâng 58 bản điều trần canh tân toàn diện, Vua Tự Đức từ chối vì bảo thủ Nho giáo → mất nước 1884. Cùng một thời điểm áp lực thực dân, hai lựa chọn, hai số phận. Không có bài học nào đắt hơn bài học này.",
+    desc: "Năm 1868: Nhật chọn Minh Trị Duy Tân — học hỏi phương Tây toàn diện về quân sự, giáo dục, công nghiệp → hóa cường quốc 30 năm sau. Việt Nam: Nguyễn Trường Tộ gửi 58 bản điều trần (1861–1871), triều đình Tự Đức có nghe một phần nhưng phần lớn không làm; đến 1883–1884 phải nhận bảo hộ. Hai nước khác nhau về nhiều mặt, nên đây là một câu hỏi để suy nghĩ hơn là một kết luận.",
     lessons: [
       { name: "1858–1885 · Pháp Xâm Lược & Mất Nước", url: "bai-hoc/nha-nguyen-phap-xam-luoc.html" }
     ],

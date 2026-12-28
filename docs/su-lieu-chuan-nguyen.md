@@ -75,3 +75,12 @@ Sau lượt soát phần thêm (đã đối chiếu ảnh scan Quốc sử di bi
 | Sớ 1848 kể ba người: Thành, Duyệt, Lê Chất; lệnh tra hỏi chỉ nêu Thành, Duyệt | tuoitre.vn, dẫn ĐNTL | Ghi đúng như vậy |
 | Thành được truy phục năm 1868 | Chỉ Wikipedia, đoạn không dẫn nguồn | Chưa đưa lên trang, cần tìm ĐNTL |
 | Gia Long trừng phạt Thành vì chọn huyệt "đế vương" cho mẹ | Đỗ Bang, Những khám phá về hoàng đế Quang Trung, câu nhắc thoáng không dẫn nguồn | Chưa đưa lên trang, cần tìm nguồn |
+
+## Đợt 4: Chương 2, Tự Đức, Nguyễn Trường Tộ (2026-12-28)
+
+- Nguồn chính: LSVN tập 6 (mặt trận, hiệp ước, cải cách); tập 5 (Cao Bá Quát); Dấu Xưa (Hồng Bảo, Chày Vôi, Khiêm Cung Ký, cải cách 1861–1874).
+- Hồng Bảo có trong LSVN tập 5 và 6; cuộc nổi dậy 1866 có trong tập 6 (dẫn Đại Nam thực lục). Riêng Hồng Bảo thắt cổ sau ba năm giam, Đinh Đạo tham gia, cả nhà bị giết: mới thấy trong Dấu Xưa.
+- Nguyễn Trường Tộ: tiểu sử theo Wikipedia (chưa đối chiếu di thảo của Trương Bá Cần). Năm sinh 1828/1830; số điều trần 30/58; nguyên nhân bệnh hay đầu độc.
+- Ngày mất Tự Đức: dùng 19-7-1883; LSVN6 có chỗ in 17-7 và 17-8 (coi là lỗi in).
+- LSVN6 chú thích về việc chia tỉnh theo Hiệp ước Harmand có chỗ in lẫn; trang không nêu chi tiết này.
+- Cái chết của Nguyễn Tri Phương: trang chỉ ghi trúng đạn; kiểm chứng tiếp ở đợt 6.
