@@ -225,7 +225,7 @@ const PATTERNS_CONFIG = [
     id: "pt7",
     label: "Pattern 7",
     title: "Bẫy cầu viện ngoại lực",
-    desc: "Lê Chiêu Thống rước 20 vạn quân Thanh → mất nhà Lê vĩnh viễn. Phan Bội Châu dựa Nhật → Đông Du tan rã khi Nhật bán cho Pháp 1908. Ngoại lực chỉ hành động khi họ có lợi ích, không phải vì nghĩa với người cầu viện.",
+    desc: "Lê Chiêu Thống rước 20 vạn quân Thanh → mất nhà Lê vĩnh viễn. Phan Bội Châu dựa Nhật → Đông Du tan rã khi Nhật thỏa thuận với Pháp (1908–1909). Ngoại lực chỉ hành động khi họ có lợi ích, không phải vì nghĩa với người cầu viện.",
     span: 2
   },
   {
@@ -838,7 +838,8 @@ const DATABASE = {
       { name: "09/03/1945 · Nhật Đảo Chính Pháp", url: "bai-hoc/nha-nguyen-nhat-dao-chinh-phap.html" },
       { name: "08/1945 · Tổng Khởi Nghĩa Tháng Tám", url: "bai-hoc/nha-nguyen-tong-khoi-nghia-thang-tam.html" },
       { name: "30/08–02/09/1945 · Bảo Đại Thoái Vị & Tuyên Ngôn Độc Lập", url: "bai-hoc/nha-nguyen-bao-dai-thoai-vi-doc-lap.html" },
-      { name: "1885–1945 · Phong Trào Kháng Pháp & Thức Tỉnh Dân Tộc", url: "bai-hoc/nha-nguyen-chapter3-tong-quan.html" }
+      { name: "1885–1896 · Phong Trào Kháng Pháp & Thức Tỉnh Dân Tộc", url: "bai-hoc/nha-nguyen-chapter3-tong-quan.html" },
+      { name: "1897–1918 · Khai Thác Thuộc Địa & Đường Cứu Nước Mới", url: "bai-hoc/nha-nguyen-chapter4-tong-quan.html" }
     ],
     figures: [
       { name: "Gia Long",             url: "nhan-vat/gia-long.html",           role: "king" },
@@ -915,7 +916,7 @@ const DATABASE = {
     category: "Quy Luật Lịch Sử 07",
     title: "Bẫy cầu viện ngoại lực",
     period: "Pattern Quy luật",
-    desc: "Lịch sử ghi nhiều lần cầu viện và kết quả hầu như luôn là thảm họa: Lê Chiêu Thống rước 20 vạn quân Thanh để giành lại ngai vàng → mất nhà Lê vĩnh viễn. Phan Bội Châu đưa 200 thanh niên sang Nhật → Nhật ký thỏa thuận với Pháp 1908, bán đứng Đông Du. Bài học cốt lõi: Ngoại lực chỉ hành động khi họ có lợi ích chiến lược, không phải vì nghĩa với người cầu viện.",
+    desc: "Lịch sử ghi nhiều lần cầu viện và theo cách đọc của trang, kết quả thường rất xấu: Lê Chiêu Thống rước 20 vạn quân Thanh để giành lại ngai vàng → mất nhà Lê vĩnh viễn. Phan Bội Châu đưa thanh niên sang Nhật → Nhật thỏa thuận với Pháp, giải tán và trục xuất du học sinh. Bài học cốt lõi: Ngoại lực chỉ hành động khi họ có lợi ích chiến lược, không phải vì nghĩa với người cầu viện.",
     lessons: [
       { name: "Đông Du & Duy Tân Hội", url: "bai-hoc/nha-nguyen-dong-du-duy-tan-hoi.html" }
     ],
@@ -950,7 +951,8 @@ const DATABASE = {
     lessons: [
       { name: "Các Cuộc Khởi Nghĩa Cần Vương", url: "bai-hoc/nha-nguyen-cac-cuoc-khoi-nghia-can-vuong.html" },
       { name: "Khởi Nghĩa Yên Thế", url: "bai-hoc/nha-nguyen-khoi-nghia-yen-the.html" },
-      { name: "1885–1945 · Phong Trào Kháng Pháp", url: "bai-hoc/nha-nguyen-chapter3-tong-quan.html" }
+      { name: "1885–1896 · Phong Trào Kháng Pháp", url: "bai-hoc/nha-nguyen-chapter3-tong-quan.html" },
+      { name: "1897–1918 · Khai Thác Thuộc Địa & Đường Cứu Nước Mới", url: "bai-hoc/nha-nguyen-chapter4-tong-quan.html" }
     ],
     figures: [
       { name: "Hoàng Hoa Thám", url: "nhan-vat/hoang-hoa-tham.html", role: "official" },

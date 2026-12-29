@@ -140,3 +140,29 @@ Sau lượt soát phần thêm (đã đối chiếu ảnh scan Quốc sử di bi
 | Mã Cao | LSVN6: bị đánh 2-2-1887; chỗ khác ghi cầm cự đến thu 1887 | Đầu tháng 2 |
 | Phan Đình Phùng ra Bắc | LSVN6: 1887; chỗ khác 1885–1888 | 1887–1888 |
 | Người bị bắt năm 1894 | LSVN6: Chesnay; Dấu Xưa: Logiou và Chesnay | Nêu Chesnay, chú Logiou |
+
+## Đợt 9: Chương 4 (1897–1918), Phan Bội Châu, Phan Châu Trinh
+
+Nguồn chính: LSVN tập 7 (bản ảnh quét, đọc từng trang) và tập 8.
+
+| Điểm | Nguồn ghi gì | Cách viết trên trang |
+|---|---|---|
+| Giao kèo Yên Thế 1897 | Tập 6: nộp vũ khí, giải tán; tập 7 (tr. 425) dẫn nguyên văn: giữ 25 người 25 súng, khoảng 3 năm mới trình diện | Theo tập 7, nhắc tập 6 |
+| Thế lực Yên Thế 1894 | Tập 6: suy yếu; tập 7 (tr. 423): lớn mạnh | Nêu cả hai |
+| Vụ đầu độc 1908 | Tập 7 (tr. 438): thủ lĩnh Yên Thế và sĩ phu chủ trương | Theo tập 7, thay dẫn chứng Wikipedia |
+| Viên chỉ huy 1909 | Tập 7: Trung tá Le Canu, Trung tá Bataille | Sửa "Đại tá" |
+| Phan Bội Châu gặp Đề Thám | Tập 7: tr. 282 ghi 6-1905, tr. 427 ghi cuối 1906 | Không ghi năm |
+| Ngày sinh Phan Bội Châu | 26 tháng Chạp Đinh Mão (tập 7 ghi 1867) | Ghi 1867 |
+| Nhật trục xuất | Tập 7: đầu 1909; chú thích dẫn sách khác: 12-1909 | "đầu 1909" |
+| Ngày bị bắt cóc | 30-6-1925; chú thích: nhiều sách ghi 18-6 | 30-6-1925 |
+| Lời tại tòa 1925 | "Không khi nào chủ trương giết người" (tập 8); tập 7 ghi ông quyết định ám sát 1912 | Nêu cả hai, chỉ rõ không khớp |
+| Thư Phan Châu Trinh gửi Toàn quyền | Tập 7: tr. 269 gợi 1907, tr. 272 ghi 8-1906 | 8-1906 |
+| Phan Châu Trinh sang Nhật | Tập 7: tr. 271 ghi cuối 1905 đầu 1906, tr. 359 ghi 1906 | "Cuối 1905 – 1906" |
+| Phan Châu Trinh bị giam ở Santé 1914 | Không thấy trong các trang đã đọc | Không đưa |
+| Số lính, thợ sang Pháp | Tập 7 (tr. 494): 97.903, đã đi 92.411 | Theo tập 7 |
+
+Trang cũ đã bỏ: sao chấm điểm; "xử tử hình sau giảm" cho Phan Bội Châu; câu "Đông Kinh
+Nghĩa Thục do Phan Châu Trinh mở"; "được thả khỏi Côn Đảo (1910)".
+
+- Đề Thám 1913: Dấu Xưa (theo Claude Gendre) chép lệnh là bắt sống; LSVN tập 7 (tr. 432) chép ba người được phái đến để chờ dịp giết.
+- Cả Trọng: LSVN tập 7 (tr. 431) chỉ xếp vào số người "bị bắt hoặc hy sinh".
