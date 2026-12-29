@@ -84,3 +84,14 @@ Sau lượt soát phần thêm (đã đối chiếu ảnh scan Quốc sử di bi
 - Ngày mất Tự Đức: dùng 19-7-1883; LSVN6 có chỗ in 17-7 và 17-8 (coi là lỗi in).
 - LSVN6 chú thích về việc chia tỉnh theo Hiệp ước Harmand có chỗ in lẫn; trang không nêu chi tiết này.
 - Cái chết của Nguyễn Tri Phương: trang chỉ ghi trúng đạn; kiểm chứng tiếp ở đợt 6.
+
+## Đợt 5: Hòa ước, Trương Định, Nguyễn Trung Trực, Phan Thanh Giản (2026-12-29)
+
+- Nguồn chính: LSVN tập 6; Dấu Xưa (Khiêm Cung Ký). Tiểu sử bổ sung: Wikipedia tiếng Việt (chưa đối chiếu sử liệu gốc), đã ghi rõ trên trang.
+- Trương Định: LSVN6 chép tự sát 20-8-1864; Wikipedia ghi 19-8 và dẫn Việt sử tân biên chép bị bắn chết. Trang dùng 20-8, nêu cả hai cách chết.
+- Nguyễn Trung Trực: năm sinh 1837/1838/1839; ngày lấy đồn Rạch Giá 16-6 hoặc 19-6-1868 (trang ghi "6-1868"); câu "nhổ hết cỏ" có hai dị bản.
+- Phan Thanh Giản: ngày mất 4-8 hoặc 5-8-1867 (trang ghi 8-1867); năm án (chiếu 1867 / án 1868) không nêu trên trang; thư Ansart chưa đọc bản gốc.
+- Trang cũ ghi "biết tiếng Pháp", "di thư" dài và "gia sản chỉ có sách": chưa thấy nguồn, bỏ.
+- Trang hòa ước cũ ghi "Không có canh tân kinh tế": trái với LSVN6 (ty Bình chuẩn, mở buôn biển), đã bỏ.
+- LSVN6 tự mâu thuẫn về phê chuẩn hòa ước 1862: một chỗ ghi Tự Đức chuẩn y tháng 4-1863 (dẫn lễ trao đổi 14-4), chỗ khác ghi chưa phê chuẩn. Trang chọn 4-1863.
+- Nguyễn Trung Trực: LSVN6 ghi khởi nghĩa cuối 1860; trang kể ông mộ quân sau khi Đại đồn vỡ.
