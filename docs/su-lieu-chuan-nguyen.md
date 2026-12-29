@@ -95,3 +95,12 @@ Sau lượt soát phần thêm (đã đối chiếu ảnh scan Quốc sử di bi
 - Trang hòa ước cũ ghi "Không có canh tân kinh tế": trái với LSVN6 (ty Bình chuẩn, mở buôn biển), đã bỏ.
 - LSVN6 tự mâu thuẫn về phê chuẩn hòa ước 1862: một chỗ ghi Tự Đức chuẩn y tháng 4-1863 (dẫn lễ trao đổi 14-4), chỗ khác ghi chưa phê chuẩn. Trang chọn 4-1863.
 - Nguyễn Trung Trực: LSVN6 ghi khởi nghĩa cuối 1860; trang kể ông mộ quân sau khi Đại đồn vỡ.
+
+## Đợt 6: Hà Nội – Cầu Giấy, Nguyễn Tri Phương, Hoàng Diệu (2026-12-29)
+
+- Nguồn chính: LSVN tập 6. Tiểu sử bổ sung: Wikipedia tiếng Việt (chưa đối chiếu sử liệu gốc).
+- Nguyễn Tri Phương: trang cũ ghi tuyệt thực 5 ngày, mất 25-11-1873. LSVN6 ghi mất 20-12-1873, đúng một tháng sau; Wikipedia cũng vậy. Dùng 20-12.
+- Di thư Hoàng Diệu: câu "thà chết chứ không chịu quỳ lạy" trên trang cũ chưa thấy nguồn, bỏ. "Viết bằng máu": chỉ tài liệu ngoài LSVN6. Đã sửa thẻ sơ đồ.
+- Bỏ: đền thờ sống ở Bình Định, số lính 185, tầm súng 1.000 m / 200 m: chưa thấy nguồn.
+- Quân Garnier: LSVN6 ghi 212 người ngày 20-11; chỗ khác trong sách dẫn 180 hoặc 56 khi khởi hành.
+- LSVN6 đặt việc Nghị viện thông qua 5,5 triệu vào ngày 15-5-1883 ở một chỗ, chỗ khác kể sau khi tin trận Cầu Giấy về Paris (26-5). Trang dung hòa: đã bàn tăng quân trước trận, tin Rivière chết giúp thông qua.
