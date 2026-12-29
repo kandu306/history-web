@@ -1332,7 +1332,7 @@ const DYNASTY_DATA = [
           { href: "nhan-vat/truong-dinh.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Bình Tây Đại Nguyên Soái", name: "Trương Định", desc: "Chống lệnh bãi binh của triều đình, ở lại kháng Pháp tại Nam Kỳ. Được dân tôn 'Bình Tây Đại Nguyên Soái'. Hy sinh năm 1864 — biểu tượng ý chí dân tộc độc lập với triều đình." },
           { href: "nhan-vat/nguyen-trung-truc.html", iconClass: "icon-official", icon: "🔥", roleClass: "role-official", role: "Anh hùng · Đốt tàu Esperance", name: "Nguyễn Trung Trực", desc: "Đốt cháy tàu chiến Pháp Esperance (1861), chiếm đồn Rạch Giá (1868). Bị bắt và xử tử, để lại câu nói bất hủ: 'Bao giờ người Tây nhổ hết cỏ nước Nam mới hết người Nam đánh Tây'." },
           { href: "nhan-vat/nguyen-truong-to.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Nhà canh tân · 58 điều trần", name: "Nguyễn Trường Tộ", desc: "Gửi 58 bản điều trần (1861–1871, theo số của Linh mục Trương Bá Cần) về kinh tế, quân sự, ngoại giao, giáo dục. Triều đình có lúc gọi đến hỏi và cho sang Pháp mua máy, nhưng phần lớn kế hoạch không thành." },
-          { href: "nhan-vat/ton-that-thuyet.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thượng thư Bộ Binh · Phe Chủ chiến", name: "Tôn Thất Thuyết", desc: "Linh hồn phe Chủ chiến. Bí mật xây căn cứ Tân Sở trước, tấn công đồn Mang Cá (1885), đưa Vua Hàm Nghi ban Dụ Cần Vương — châm ngòi phong trào kháng Pháp toàn quốc 10 năm." }
+          { href: "nhan-vat/ton-that-thuyet.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thượng thư Bộ Binh · Phe Chủ chiến", name: "Tôn Thất Thuyết", desc: "Phụ chính đứng đầu phe chủ chiến. Cùng Nguyễn Văn Tường phế lập vua; phe ông trừ bỏ người chủ hòa. Đánh úp quân Pháp ở Huế năm 1885, thua, đưa vua Hàm Nghi ra Tân Sở. Năm 1886 sang Trung Quốc cầu viện, mất ở đó năm 1913." }
         ]
       },
 
@@ -1343,9 +1343,9 @@ const DYNASTY_DATA = [
           cardStyle: "border-color: rgba(155,28,28,0.5); background: linear-gradient(135deg, #450a0a 0%, #3b0764 100%); color: white;",
           crown: "👑", title: "Vua Kháng Chiến · Ngọn Cờ Cần Vương", titleStyle: "color:#e9d5ff;",
           name: "Vua Hàm Nghi", nameStyle: "color:white;",
-          realName: "Nguyễn Phúc Ưng Lịch · 1871 – 1943", realNameStyle: "color:#d6d3d1;",
-          years: "📅 Trị vì: 1884 – 1888 · Bị đày Algérie đến hết đời", yearsStyle: "background:rgba(0,0,0,0.4); color:#e9d5ff;",
-          note: "Vua 13 tuổi duy nhất dám chọn kháng chiến. Ban Dụ Cần Vương 13/07/1885 — châm ngòi phong trào toàn quốc. 1888 bị phản bội, bị đày Algérie, học vẽ và từ chối hợp tác với Pháp suốt 55 năm."
+          realName: "Nguyễn Phúc Ưng Lịch · 1871 – 1944", realNameStyle: "color:#d6d3d1;",
+          years: "📅 Ở ngôi: 1884 – 1885 · Kháng chiến đến 1888", yearsStyle: "background:rgba(0,0,0,0.4); color:#e9d5ff;",
+          note: "Lên ngôi năm 12 tuổi. Rời kinh đô, ban dụ Cần Vương ngày 13/07/1885. Bị phản và bị bắt năm 1888, bị đày sang Algérie, mất năm 1944."
         },
         officials: [
           { href: "nhan-vat/phan-dinh-phung.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thủ lĩnh Hương Khê · Đỉnh cao Cần Vương", name: "Phan Đình Phùng & Cao Thắng", desc: "Địa bàn 4 tỉnh liên hoàn. Cao Thắng tự chế 350+ súng Gras — kỳ tích Reverse Engineering. Phan Đình Phùng mất 1895 vì bệnh lỵ, không thua trên chiến trường." },

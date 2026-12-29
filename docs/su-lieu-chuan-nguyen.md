@@ -104,3 +104,15 @@ Sau lượt soát phần thêm (đã đối chiếu ảnh scan Quốc sử di bi
 - Bỏ: đền thờ sống ở Bình Định, số lính 185, tầm súng 1.000 m / 200 m: chưa thấy nguồn.
 - Quân Garnier: LSVN6 ghi 212 người ngày 20-11; chỗ khác trong sách dẫn 180 hoặc 56 khi khởi hành.
 - LSVN6 đặt việc Nghị viện thông qua 5,5 triệu vào ngày 15-5-1883 ở một chỗ, chỗ khác kể sau khi tin trận Cầu Giấy về Paris (26-5). Trang dung hòa: đã bàn tăng quân trước trận, tin Rivière chết giúp thông qua.
+
+## Đợt 7: Chương 3 (1885–1896), biến cố 1885, Tôn Thất Thuyết, Hàm Nghi (2026-12-29)
+
+- Nguồn chính: LSVN tập 6. Bổ sung: "Dấu Xưa", Wikipedia tiếng Việt (chưa đối chiếu sử liệu gốc).
+- Chương 3 đổi phạm vi từ 1885–1945 thành 1885–1896; 1897–1945 sẽ là chương 4 (đợt 9) và chương 5 (đợt 11).
+- Hàm Nghi mất: LSVN6 ghi 4-1-1943; Wikipedia ghi 14-1-1944. Dùng 1944 ("Dấu Xưa" cũng ghi 1943; chưa phân định).
+- Chú thích LSVN6 ghi hài cốt Hàm Nghi được đưa về cải táng ở Huế năm 2008; Wikipedia ghi hài cốt ở Thonac (tính đến 2014). Không đưa lên trang.
+- Ngày bị bắt: 26-9, 30-10, 2-11 hoặc 14-11-1888. Dùng 26-9 theo LSVN6.
+- Đồng Khánh lên ngôi: LSVN6 ghi 14-9 ở một chỗ, 19-9-1885 ở hai chỗ. Trang ghi "tháng 9".
+- Trang cũ sai: Hàm Nghi "56 năm không nói tiếng Pháp" (Wikipedia: ông học và dùng giỏi); câu "Mày đã hại tao!" không thấy nguồn.
+- Kiến Phúc: LSVN6 ghi bệnh; "Dấu Xưa" có chỗ ghi Tường đầu độc, chỗ khác ghi "có tài liệu cho rằng" cả Tường và Thuyết.
+- Tuổi Hàm Nghi khi lên ngôi: 12 (LSVN6, khớp bài chương 2).
