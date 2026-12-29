@@ -116,3 +116,27 @@ Sau lượt soát phần thêm (đã đối chiếu ảnh scan Quốc sử di bi
 - Trang cũ sai: Hàm Nghi "56 năm không nói tiếng Pháp" (Wikipedia: ông học và dùng giỏi); câu "Mày đã hại tao!" không thấy nguồn.
 - Kiến Phúc: LSVN6 ghi bệnh; "Dấu Xưa" có chỗ ghi Tường đầu độc, chỗ khác ghi "có tài liệu cho rằng" cả Tường và Thuyết.
 - Tuổi Hàm Nghi khi lên ngôi: 12 (LSVN6, khớp bài chương 2).
+
+## Đợt 8: Cần Vương, Yên Thế, Phan Đình Phùng, Hoàng Hoa Thám
+
+| Điểm | Nguồn ghi gì | Cách viết trên trang |
+|---|---|---|
+| Cái chết của Phan Đình Phùng | LSVN tập 6: bị thương, mất 28-12-1895; kiết lỵ là tin do Pháp tung | Theo LSVN6 |
+| Thi hài Phan Đình Phùng | Chuyện đốt xác bắn xuống sông bị coi là giai thoại (Wikipedia) | Không đưa lên trang |
+| Lý do cách chức | LSVN6: phản đối phế Dục Đức | Theo LSVN6 |
+| Con tin Yên Thế 1894 | LSVN6: Sétnây (Chesnay), tàu hỏa gần Kép, 17-9-1894 | Một tên Chesnay |
+| Đình chiến lần một | LSVN6 ghi tháng 10-1894; tiền chuộc 15.000 franc chỉ ở Wikipedia | Không ghi số tiền |
+| Phồn Xương bị đánh | LSVN6: 30-11-1895 | "cuối năm 1895" |
+| Năm sinh Hoàng Hoa Thám | 1858 (LSVN6); 1836 (Khổng Đức Thiêm) | Ghi 1858, không nêu thuyết khác |
+| Ai giết Đề Thám | Người do Lương Tam Kỳ cử, phía Pháp chủ mưu (Dấu Xưa chương Đề Thám, Wikipedia); một câu ở chương Duy Tân của Dấu Xưa ghi thủ hạ Lê Hoan; thuyết trốn thoát | Theo chương Đề Thám, nhắc thuyết trốn thoát |
+| Năm Đề Thám bị đánh đuổi, bị giết | Trần Trọng Kim ghi 1909 và 1912 | Theo LSVN6: 1913 |
+| Vai trò chỉ đạo trong vụ đầu độc 1908 | Wikipedia (không chú thích, hai trang lệch ngày); Dấu Xưa chỉ gắn vụ này với tổn thất của Đề Thám | Ghi "theo Wikipedia", không ghi ngày |
+| Quân số chiến dịch 1909 | Wikipedia tự mâu thuẫn | Không đưa |
+| Ngày Phan Đình Phùng mất | LSVN6: 28-12-1895, chỗ khác ghi 21-1-1896 | 28-12-1895 |
+| Ngày Đề Thám mất | LSVN6: 10-2-1913, chỗ khác ghi 10-12-1913 | 10-2-1913 |
+| Bắt đầu cuộc càn 1909 | LSVN6: tháng 11; Dấu Xưa: từ đầu năm | Ghi "1909" |
+| Đinh Công Tráng chết | LSVN6 có hai cách kể | Ghi "bị giết giữa năm 1887" |
+| Tống Duy Tân | LSVN6 thân bài: giải tán tháng 9, bị bắt tháng 10, xử tử 23-11-1892; chú thích ghi giết 15-10-1892 | Theo thân bài |
+| Mã Cao | LSVN6: bị đánh 2-2-1887; chỗ khác ghi cầm cự đến thu 1887 | Đầu tháng 2 |
+| Phan Đình Phùng ra Bắc | LSVN6: 1887; chỗ khác 1885–1888 | 1887–1888 |
+| Người bị bắt năm 1894 | LSVN6: Chesnay; Dấu Xưa: Logiou và Chesnay | Nêu Chesnay, chú Logiou |
