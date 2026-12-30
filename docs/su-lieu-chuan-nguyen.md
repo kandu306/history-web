@@ -226,3 +226,17 @@ nạn đói, Nhật đảo chính, Tổng khởi nghĩa).
 | Ai chiếm Lâm Thao | Tập 8 tr. 527: toán Phạm Nhận, Nhu tới sau | Ghi theo tr. 527 |
 | Ngày Nhật vào | Kết luận tập 9 in 9/1939; tập 9 chương V ghi 22-9-1940 | Tháng 9-1940 |
 | Bảo Đại về Huế | Tập 9: 8-9-1932; dụ chấp chính 10-9 | Dụ ngày 10-9-1932 |
+
+## Đợt 12: Thành lập Đảng, Nhật đảo chính Pháp
+
+Nguồn: LSVN tập 8 (Versailles, Luận cương, Hội Thanh niên, ba tổ chức, hội nghị hợp
+nhất), tập 9 (Hội nghị tháng 10-1930; đảo chính 9-3-1945 và cao trào), Quinn-Judge.
+
+| Điểm | Sử liệu | Trang đang viết |
+|---|---|---|
+| Ngày rời nước 5-6-1911 | Chưa thấy trong các file đã dò; Quinn-Judge ghi đến Marseille tháng 7 | Giữa năm 1911 |
+| Ngày 3-2-1930 | Tập 8 ghi họp từ 6-1, đại biểu về 8-2 | 3-2 là ngày được lấy làm kỷ niệm |
+| Giờ Nhật nổ súng | Tập 9: 21 giờ 30 (trang cũ ghi 20 giờ) | 21 giờ 30 |
+| Số binh lính Pháp bị giết | Trần Huy Liệu: 1.662, dẫn trong tập 9; chưa đối chiếu nguồn khác | Ghi rõ "dẫn theo Trần Huy Liệu" |
+| Trích thư Luận cương "Hỡi đồng bào..." | Tập 8 có nhưng không ghi nguồn gốc trên cùng đoạn | Không dùng |
+| Ngày Nhật trao Nam Kỳ | Tập 9: 18-8 ở chương V (tr. 508-509), 23-8 ở chương VI (tr. 715) | 18-8 |
