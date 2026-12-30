@@ -1356,7 +1356,7 @@ const DYNASTY_DATA = [
           { href: "nhan-vat/luong-van-can.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Thục trưởng Đông Kinh Nghĩa Thục", name: "Lương Văn Can", desc: "Đem nhà 10 Hàng Đào làm trường, giữ quỹ của trường. Học trò không phải đóng học phí. Trường bị đóng cuối 1907." },
           { href: "nhan-vat/huynh-thuc-khang.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Duy Tân · Báo Tiếng Dân", name: "Huỳnh Thúc Kháng", desc: "Tiến sĩ 1904, mười ba năm tù, lập báo Tiếng Dân, Bộ trưởng Nội vụ 1946." },
           { href: "nhan-vat/tran-quy-cap.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Giáo thụ duy tân ở Quảng Nam", name: "Trần Quý Cáp", desc: "Mở lớp học mới, diễn thuyết; bị chém ngày 5-5-1908." },
-          { href: "nhan-vat/nguyen-thai-hoc.html", iconClass: "icon-official", icon: "⚡", roleClass: "role-official", role: "Thủ lĩnh VNQDD · Không thành công thì thành nhân", name: "Nguyễn Thái Học & Cô Giang", desc: "Lập VNQDD 1927, Khởi nghĩa Yên Bái thất bại trong 24 giờ. 17/06/1930: 13 chiến sĩ lên máy chém hô 'Việt Nam muôn năm!'. Cô Giang tự sát ngày hôm sau." }
+          { href: "nhan-vat/nguyen-thai-hoc.html", iconClass: "icon-official", icon: "⚡", roleClass: "role-official", role: "Thủ lĩnh Việt Nam Quốc dân Đảng", name: "Nguyễn Thái Học & Cô Giang", desc: "Lập Việt Nam Quốc dân Đảng 1927, khởi nghĩa tháng 2-1930 thất bại, bị chém ở Yên Bái ngày 17-6-1930. Nguyễn Thị Giang cùng hoạt động, gây cơ sở trong lính." }
         ]
       },
 

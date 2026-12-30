@@ -209,3 +209,20 @@ Nguồn: LSVN tập 7 (tr. 279-297, 302-318, 361-380), tập 8 (tr. 239, 257, 26
 
 Chưa có nguồn trong các đoạn đã đọc: năm sinh, năm mất Cường Để; quê Lương Văn Can;
 vì sao ông ở Nam Vang; ngày mất cụ thể của Huỳnh.
+
+## Đợt 11: Chương 5 (1919-1945), Yên Bái, Nguyễn Thái Học
+
+Nguồn: LSVN tập 8 (tr. 501-533 và Kết luận), tập 9 (Kết luận và các đoạn về Xô viết,
+nạn đói, Nhật đảo chính, Tổng khởi nghĩa).
+
+| Điểm | Sử liệu | Trang đang viết |
+|---|---|---|
+| Năm sinh Nguyễn Thái Học | Tập 8 tr. 501: 1902 hoặc 1903, chưa dứt khoát | 1902 hoặc 1903 |
+| "Không thành công cũng thành nhân" | Tập 8 tr. 518: chủ trương khi quyết định khởi nghĩa | Không coi là lời trên máy chém (trang cũ viết thế) |
+| Cô Giang tự sát 18-6-1930 | Bộ sách dự án không có; Wikipedia tiếng Việt, không chú thích | Ghi rõ là tài liệu ngoài bộ sách; không ghi nơi |
+| 13 người hô "Việt Nam muôn năm" | Bộ sách dự án không có | Bỏ |
+| Ngày Phan Bội Châu bị bắt | Tập 8: 30-6-1925, chú thích ghi nhiều tài liệu là 18-6 | 30-6-1925 |
+| Lệnh hoãn khởi nghĩa | Tập 8 tr. 523: người đưa thư bị bắt, hoặc Nhu biết nhưng vẫn đánh | Mạn ngược vẫn đánh theo ngày cũ |
+| Ai chiếm Lâm Thao | Tập 8 tr. 527: toán Phạm Nhận, Nhu tới sau | Ghi theo tr. 527 |
+| Ngày Nhật vào | Kết luận tập 9 in 9/1939; tập 9 chương V ghi 22-9-1940 | Tháng 9-1940 |
+| Bảo Đại về Huế | Tập 9: 8-9-1932; dụ chấp chính 10-9 | Dụ ngày 10-9-1932 |

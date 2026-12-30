@@ -834,12 +834,13 @@ const DATABASE = {
       { name: "1904–1909 · Đông Du & Duy Tân Hội — Phan Bội Châu", url: "bai-hoc/nha-nguyen-dong-du-duy-tan-hoi.html" },
       { name: "1903–1908 · Duy Tân, Chống Thuế & Đông Kinh Nghĩa Thục", url: "bai-hoc/nha-nguyen-duy-tan-dong-kinh-nghia-thuc.html" },
       { name: "1911–1930 · Nguyễn Ái Quốc Tìm Đường & Thành Lập Đảng", url: "bai-hoc/nha-nguyen-nguyen-ai-quoc-thanh-lap-dang.html" },
-      { name: "1927–1930 · Khởi Nghĩa Yên Bái & VNQDD", url: "bai-hoc/nha-nguyen-khoi-nghia-yen-bai.html" },
+      { name: "1927–1930 · Khởi Nghĩa Yên Bái & VNQDĐ", url: "bai-hoc/nha-nguyen-khoi-nghia-yen-bai.html" },
       { name: "09/03/1945 · Nhật Đảo Chính Pháp", url: "bai-hoc/nha-nguyen-nhat-dao-chinh-phap.html" },
       { name: "08/1945 · Tổng Khởi Nghĩa Tháng Tám", url: "bai-hoc/nha-nguyen-tong-khoi-nghia-thang-tam.html" },
       { name: "30/08–02/09/1945 · Bảo Đại Thoái Vị & Tuyên Ngôn Độc Lập", url: "bai-hoc/nha-nguyen-bao-dai-thoai-vi-doc-lap.html" },
       { name: "1885–1896 · Phong Trào Kháng Pháp & Thức Tỉnh Dân Tộc", url: "bai-hoc/nha-nguyen-chapter3-tong-quan.html" },
-      { name: "1897–1918 · Khai Thác Thuộc Địa & Đường Cứu Nước Mới", url: "bai-hoc/nha-nguyen-chapter4-tong-quan.html" }
+      { name: "1897–1918 · Khai Thác Thuộc Địa & Đường Cứu Nước Mới", url: "bai-hoc/nha-nguyen-chapter4-tong-quan.html" },
+      { name: "1919–1945 · Đến Ngày Trao Ấn", url: "bai-hoc/nha-nguyen-chapter5-tong-quan.html" }
     ],
     figures: [
       { name: "Gia Long",             url: "nhan-vat/gia-long.html",           role: "king" },
@@ -956,7 +957,8 @@ const DATABASE = {
       { name: "Các Cuộc Khởi Nghĩa Cần Vương", url: "bai-hoc/nha-nguyen-cac-cuoc-khoi-nghia-can-vuong.html" },
       { name: "Khởi Nghĩa Yên Thế", url: "bai-hoc/nha-nguyen-khoi-nghia-yen-the.html" },
       { name: "1885–1896 · Phong Trào Kháng Pháp", url: "bai-hoc/nha-nguyen-chapter3-tong-quan.html" },
-      { name: "1897–1918 · Khai Thác Thuộc Địa & Đường Cứu Nước Mới", url: "bai-hoc/nha-nguyen-chapter4-tong-quan.html" }
+      { name: "1897–1918 · Khai Thác Thuộc Địa & Đường Cứu Nước Mới", url: "bai-hoc/nha-nguyen-chapter4-tong-quan.html" },
+      { name: "1919–1945 · Đến Ngày Trao Ấn", url: "bai-hoc/nha-nguyen-chapter5-tong-quan.html" }
     ],
     figures: [
       { name: "Hoàng Hoa Thám", url: "nhan-vat/hoang-hoa-tham.html", role: "official" },
