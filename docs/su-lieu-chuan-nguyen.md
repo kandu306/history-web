@@ -166,3 +166,25 @@ Nghĩa Thục do Phan Châu Trinh mở"; "được thả khỏi Côn Đảo (191
 
 - Đề Thám 1913: Dấu Xưa (theo Claude Gendre) chép lệnh là bắt sống; LSVN tập 7 (tr. 432) chép ba người được phái đến để chờ dịp giết.
 - Cả Trọng: LSVN tập 7 (tr. 431) chỉ xếp vào số người "bị bắt hoặc hy sinh".
+
+## Đợt 10: Đông du, Duy Tân, chống thuế, Đông Kinh Nghĩa Thục (LSVN tập 7)
+
+| Điểm | Sử liệu | Trang đang viết |
+|---|---|---|
+| Hiệp ước Nhật - Pháp | Tập 7 (tr. 292) ghi 9-1908; chưa kiểm chứng, có thể là 6-1907 | Không ghi ngày |
+| Họp bàn cầu viện | Tr. 282 ghi "cuối tháng 12-1905", trước chuyến đi 23-2-1905 | "Cuối 1904" |
+| Nhật trục xuất Phan Bội Châu | Tr. 293: 3-1909; chú thích dẫn sách khác: 12-1909 | "Đầu 1909" |
+| Đoàn người về Hội An 3-1908 | Tr. 333: hơn 6.000; cùng trang: 11-13/3 ước đến 1.000 | "Có lúc hơn 6.000" |
+| Số bị bắt, kết án sau chống thuế | Tr. 357: 435 người cả phong trào; riêng Quảng Ngãi 243 (tr. 344), Bình Định hơn 1.000 (tr. 349) | Không ghi tổng |
+| Tăng Bạt Hổ dự cuộc gặp 1907 | Tr. 360-361 chép có; chưa kiểm chứng năm mất của ông | Không nêu tên |
+| Khuyển Dưỡng Nghị | Sách gọi là Thủ tướng (tr. 284) | "Chính khách" |
+| Phan Bội Châu về nước 1905 | Tr. 285: tháng 8; tr. 286: sau mấy tháng vận động, thượng tuần tháng 8 đã trở lại Nhật; tr. 324: tháng 7 | Tháng 8 |
+| Gặp Đề Thám | Tr. 282: 6-1905; tr. 360: chuyến về 1907 | "Trong những năm ấy" |
+| Họp Nội Duệ | Tr. 290 và 291 gắn với hai thời điểm khác nhau | Gộp trong 1907-1909 |
+| Minh Tân công nghệ xã | Tr. 287: Sài Gòn/tr. 328: trụ sở Mỹ Tho | Không ghi nơi |
+| Trịnh/Trần Khắc Lập | Tr. 355 chép cả hai; tr. 383: Trịnh | Trịnh Khắc Lập |
+| Chống thuế kết thúc | Tr. 357: cuối 6-1908; tr. 349: Bình Định 26-7 | "4 - 7-1908" |
+| Hai xu hướng | Tr. 316: cùng làm thương hội; tr. 381: gần như tách biệt | Theo tr. 381-382 |
+
+Trang cũ đã bỏ: "chém đầu Huỳnh Thúc Kháng" (sai: người bị chém là Trần Quý Cáp);
+"trường dạy miễn phí đầu tiên"; câu trích "Khai dân trí..." không rõ xuất xứ.
