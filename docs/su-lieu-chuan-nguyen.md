@@ -188,3 +188,24 @@ Nghĩa Thục do Phan Châu Trinh mở"; "được thả khỏi Côn Đảo (191
 
 Trang cũ đã bỏ: "chém đầu Huỳnh Thúc Kháng" (sai: người bị chém là Trần Quý Cáp);
 "trường dạy miễn phí đầu tiên"; câu trích "Khai dân trí..." không rõ xuất xứ.
+
+## Đợt 10b: Lương Văn Can, Huỳnh Thúc Kháng, Trần Quý Cáp, Cường Để
+
+Nguồn: LSVN tập 7 (tr. 279-297, 302-318, 361-380), tập 8 (tr. 239, 257, 266, 445), tập 9 (tr. 474,
+503-504, 593-595), tập 10; Thi tù tùng thoại (tr. 1-19, 257-282); Dấu Xưa.
+
+| Điểm | Sử liệu | Trang đang viết |
+|---|---|---|
+| Huỳnh Thúc Kháng và bài biểu tạ | Thi tù tr. 270: thảo nhưng không dâng | Ghi rõ không dâng |
+| Án của Huỳnh | Thi tù tr. 15-18: xử tử đổi đày; tập 7 tr. 311: tù chung thân | Ghi cả hai |
+| Số năm tù | Thi tù tr. 265: hơn 12 năm đảo, cộng 5 tháng lao tỉnh; tr. 270: 13 năm; thơ tr. 262: 12 năm | Mười ba năm tù; thơ giữ nguyên chữ |
+| Số người chống thuế đày Côn Đảo | Thi tù tr. 260: gần 50; thơ tr. 262: đi 27, về 4 | Chỉ dẫn thơ |
+| Làng Trần Quý Cáp | Tập 7 tr. 311: Bát Nhị; Thi tù: Bất Nhị | Bất Nhị |
+| Trần Quý Cáp và việc làm quan | Tập 7 tr. 311: không chịu ra làm quan; Thi tù: làm giáo thụ | Giáo thụ |
+| Huỳnh ở Viện Dân biểu | Tập 7 tr. 311: Viện lập 1925, hai năm sau từ chức; tập 9: Viện mang tên ấy từ 1926 | Giữa thập niên 1920, không ghi thứ tự với báo |
+| Năm Trần Quý Cáp bị đổi vào Khánh Hòa | Các trang đã đọc không ghi năm | Không ghi năm |
+| Đại hội Quang phục hội | Tập 7 tr. 296-297: thân bài ghi tháng 5-1912; Ngục trung thư 19-6-1912; Niên biểu tháng 2 | Chỉ ghi năm 1912 |
+| Án tử vắng mặt 1913 | Tập 7 tr. 308: 13 người, 6 tử hình vắng mặt | Ông, Phan và 4 người khác |
+
+Chưa có nguồn trong các đoạn đã đọc: năm sinh, năm mất Cường Để; quê Lương Văn Can;
+vì sao ông ở Nam Vang; ngày mất cụ thể của Huỳnh.

@@ -860,6 +860,10 @@ const DATABASE = {
       { name: "Hoàng Hoa Thám",      url: "nhan-vat/hoang-hoa-tham.html",     role: "official" },
       { name: "Phan Bội Châu",       url: "nhan-vat/phan-boi-chau.html",      role: "advisor" },
       { name: "Phan Châu Trinh",     url: "nhan-vat/phan-chau-trinh.html",    role: "advisor" },
+      { name: "Cường Để", url: "nhan-vat/cuong-de.html", role: "advisor" },
+      { name: "Lương Văn Can", url: "nhan-vat/luong-van-can.html", role: "advisor" },
+      { name: "Huỳnh Thúc Kháng", url: "nhan-vat/huynh-thuc-khang.html", role: "advisor" },
+      { name: "Trần Quý Cáp", url: "nhan-vat/tran-quy-cap.html", role: "advisor" },
       { name: "Nguyễn Thái Học",     url: "nhan-vat/nguyen-thai-hoc.html",    role: "official" },
       { name: "Hồ Chí Minh",         url: "nhan-vat/ho-chi-minh.html",        role: "official" },
       { name: "Vua Bảo Đại",         url: "nhan-vat/vua-bao-dai.html",        role: "king" },
@@ -958,6 +962,10 @@ const DATABASE = {
       { name: "Hoàng Hoa Thám", url: "nhan-vat/hoang-hoa-tham.html", role: "official" },
       { name: "Phan Bội Châu", url: "nhan-vat/phan-boi-chau.html", role: "advisor" },
       { name: "Phan Châu Trinh", url: "nhan-vat/phan-chau-trinh.html", role: "advisor" },
+      { name: "Cường Để", url: "nhan-vat/cuong-de.html", role: "advisor" },
+      { name: "Lương Văn Can", url: "nhan-vat/luong-van-can.html", role: "advisor" },
+      { name: "Huỳnh Thúc Kháng", url: "nhan-vat/huynh-thuc-khang.html", role: "advisor" },
+      { name: "Trần Quý Cáp", url: "nhan-vat/tran-quy-cap.html", role: "advisor" },
       { name: "Hồ Chí Minh", url: "nhan-vat/ho-chi-minh.html", role: "official" }
     ],
     lineConnections: []
