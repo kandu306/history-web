@@ -246,7 +246,7 @@ const PATTERNS_CONFIG = [
     id: "pt10",
     label: "Pattern 10",
     title: "Crowdfunding by Trust — Huy động nguồn lực bằng tín nhiệm",
-    desc: "Tuần lễ Vàng 09/1945: Ngân khố rỗng tuếch, Ngân hàng Đông Dương phong tỏa tài chính. Chỉ bằng tín nhiệm 30 năm của Hồ Chí Minh và tính minh bạch về vấn đề, nhân dân tự nguyện quyên 370 kg vàng trong 7 ngày. Gia đình Trịnh Văn Bô đơn lẻ đóng 5.147 lượng. Pattern: Tín nhiệm phải được xây dựng trước khi cần dùng — không thể tạo ra trong lúc khủng hoảng.",
+    desc: "Tuần lễ Vàng 9-1945: ngân khố gần cạn, Chính phủ lập Quỹ Độc lập và mở Tuần lễ vàng. Cả hai thu được 370 kg vàng và 20 triệu đồng, giúp trang trải một phần buổi đầu.",
     span: 2
   }
 ];
