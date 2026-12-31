@@ -232,14 +232,14 @@ const PATTERNS_CONFIG = [
     id: "pt8",
     label: "Pattern 8",
     title: "Canh tân hay Bảo thủ — Ngưỡng cửa sinh tử",
-    desc: "Cùng năm 1868: Nhật Minh Trị Duy Tân → cường quốc. Việt Nam: Nguyễn Trường Tộ gửi nhiều bản điều trần canh tân, phần lớn không được thực hiện; đến 1883–1884 phải nhận bảo hộ. Đặt cạnh nhau là một cách đọc, không phải một nguyên nhân duy nhất.",
+    desc: "Năm 1868 Nhật bắt đầu Minh Trị Duy Tân → cường quốc. Ở Việt Nam, 1861–1871, Nguyễn Trường Tộ gửi nhiều bản điều trần canh tân, phần lớn không được thực hiện; đến 1883–1884 phải nhận bảo hộ. Đặt cạnh nhau là một cách đọc, không phải một nguyên nhân duy nhất.",
     span: 2
   },
   {
     id: "pt9",
     label: "Pattern 9",
     title: "Thức tỉnh dân tộc — Từ dưới lên",
-    desc: "Khi triều đình sụp đổ, tầng lớp dưới tự tổ chức: nông dân Hoàng Hoa Thám 30 năm Yên Thế, trí thức Phan Bội Châu-Phan Châu Trinh khai dân trí, thợ ảnh Nguyễn Ái Quốc lên tàu rồi thành lập ĐCSVN 1930 → Tổng Khởi Nghĩa Tháng Tám. Dân tộc tự cứu mình.",
+    desc: "Khi triều đình mất dần quyền, nhiều lớp người tự tìm đường: Yên Thế, Đông du, Duy Tân, Quốc dân Đảng, rồi Đảng Cộng sản và Việt Minh. Phần lớn thất bại trước khi Việt Minh giành chính quyền tháng Tám 1945.",
     span: 2
   },
   {
@@ -819,28 +819,28 @@ const DATABASE = {
     category: "Triều Đại",
     title: "Nhà Nguyễn — Triều Đại Cuối Cùng",
     period: "1802–1945 SCN",
-    desc: "Gia Long thống nhất đất nước sau 300 năm chia cắt Trịnh–Nguyễn. Nhà Nguyễn lập kinh đô Huế, đặt quốc hiệu Việt Nam (1804). Pháp xâm lược từ 1858 — triều đình lần lượt ký các hòa ước nhượng bộ đến 1884 mất hoàn toàn chủ quyền. Giai đoạn 1885–1945 là 60 năm người Việt không ngừng kháng chiến và thức tỉnh dân tộc: Vua Hàm Nghi ban Dụ Cần Vương (1885) → Phan Đình Phùng 10 năm Hương Khê → Hoàng Hoa Thám 30 năm Yên Thế → Phan Bội Châu Đông Du → Phan Châu Trinh Duy Tân → Nguyễn Thái Học Yên Bái → Hồ Chí Minh thành lập ĐCSVN (1930) → Tổng Khởi Nghĩa Tháng Tám → Vua Bảo Đại thoái vị 30/08/1945, khai sinh VNDCCH — khép lại 143 năm nhà Nguyễn và hơn 1000 năm phong kiến Việt Nam.",
+    desc: "Gia Long lập triều Nguyễn năm 1802, cai trị một dải đất từ Bắc vào Nam, đóng đô ở Huế; quốc hiệu Việt Nam đặt năm 1804. Pháp đánh Đà Nẵng năm 1858; qua các hòa ước 1862, 1874, 1883, 1884, triều đình mất dần đất và quyền tự chủ. Người Việt tiếp tục chống lại và tìm đường: Yên Thế (1884–1913) của Đề Nắm rồi Hoàng Hoa Thám, Cần Vương sau dụ của vua Hàm Nghi (1885), Đông du và phong trào Duy Tân đòi cải cách đầu thế kỷ XX, khởi nghĩa Yên Bái, rồi Đảng Cộng sản và Việt Minh. Tổng khởi nghĩa tháng Tám 1945 giành chính quyền; ngày 30-8 Bảo Đại thoái vị, ngày 2-9 nước Việt Nam Dân chủ Cộng hòa được tuyên bố, khép lại 143 năm nhà Nguyễn và chế độ quân chủ.",
     lessons: [
       { name: "1802–1858 · Độc Lập, Thống Nhất & Đỉnh Cao", url: "bai-hoc/nha-nguyen-doc-lap-thong-nhat-dinh-cao.html" },
+      { name: "1858–1885 · Pháp Xâm Lược & Mất Nước", url: "bai-hoc/nha-nguyen-phap-xam-luoc.html" },
+      { name: "1885–1896 · Cần Vương, Ký Rồi Vẫn Đánh", url: "bai-hoc/nha-nguyen-chapter3-tong-quan.html" },
+      { name: "1897–1918 · Khai Thác Thuộc Địa & Đường Cứu Nước Mới", url: "bai-hoc/nha-nguyen-chapter4-tong-quan.html" },
+      { name: "1919–1945 · Đến Ngày Trao Ấn", url: "bai-hoc/nha-nguyen-chapter5-tong-quan.html" },
+      { name: "1815–1847 · Thực Thi Chủ Quyền Hoàng Sa–Trường Sa", url: "bai-hoc/nha-nguyen-chu-quyen-hoang-sa-truong-sa.html" },
       { name: "1831–32 · Cải Cách Hành Chính Minh Mạng", url: "bai-hoc/nha-nguyen-cai-cach-hanh-chinh-minh-mang.html" },
       { name: "1833–35 · Khởi Nghĩa Lê Văn Khôi & Chống Xiêm", url: "bai-hoc/nha-nguyen-khoi-nghia-le-van-khoi-xiem.html" },
-      { name: "1815–1847 · Thực Thi Chủ Quyền Hoàng Sa–Trường Sa", url: "bai-hoc/nha-nguyen-chu-quyen-hoang-sa-truong-sa.html" },
-      { name: "1858–1885 · Pháp Xâm Lược & Mất Nước", url: "bai-hoc/nha-nguyen-phap-xam-luoc.html" },
       { name: "1862–1884 · Chuỗi Hòa Ước Nhượng Bộ", url: "bai-hoc/nha-nguyen-hoa-uoc-bat-binh-dang.html" },
       { name: "1873 & 1883 · Hai Chiến Thắng Cầu Giấy", url: "bai-hoc/nha-nguyen-tran-ha-noi-cau-giay.html" },
+      { name: "1884–1913 · Khởi Nghĩa Yên Thế — Hoàng Hoa Thám", url: "bai-hoc/nha-nguyen-khoi-nghia-yen-the.html" },
       { name: "1885 · Biến Cố Kinh Thành & Dụ Cần Vương", url: "bai-hoc/nha-nguyen-bien-co-kinh-thanh-hue-can-vuong.html" },
       { name: "1885–1896 · Các Cuộc Khởi Nghĩa Cần Vương", url: "bai-hoc/nha-nguyen-cac-cuoc-khoi-nghia-can-vuong.html" },
-      { name: "1884–1913 · Khởi Nghĩa Yên Thế — Hoàng Hoa Thám", url: "bai-hoc/nha-nguyen-khoi-nghia-yen-the.html" },
-      { name: "1904–1909 · Đông Du & Duy Tân Hội — Phan Bội Châu", url: "bai-hoc/nha-nguyen-dong-du-duy-tan-hoi.html" },
       { name: "1903–1908 · Duy Tân, Chống Thuế & Đông Kinh Nghĩa Thục", url: "bai-hoc/nha-nguyen-duy-tan-dong-kinh-nghia-thuc.html" },
+      { name: "1904–1909 · Đông Du & Duy Tân Hội — Phan Bội Châu", url: "bai-hoc/nha-nguyen-dong-du-duy-tan-hoi.html" },
       { name: "1911–1930 · Nguyễn Ái Quốc Tìm Đường & Thành Lập Đảng", url: "bai-hoc/nha-nguyen-nguyen-ai-quoc-thanh-lap-dang.html" },
       { name: "1927–1930 · Khởi Nghĩa Yên Bái & VNQDĐ", url: "bai-hoc/nha-nguyen-khoi-nghia-yen-bai.html" },
       { name: "09/03/1945 · Nhật Đảo Chính Pháp", url: "bai-hoc/nha-nguyen-nhat-dao-chinh-phap.html" },
       { name: "08/1945 · Tổng Khởi Nghĩa Tháng Tám", url: "bai-hoc/nha-nguyen-tong-khoi-nghia-thang-tam.html" },
-      { name: "30/08–02/09/1945 · Bảo Đại Thoái Vị & Tuyên Ngôn Độc Lập", url: "bai-hoc/nha-nguyen-bao-dai-thoai-vi-doc-lap.html" },
-      { name: "1885–1896 · Phong Trào Kháng Pháp & Thức Tỉnh Dân Tộc", url: "bai-hoc/nha-nguyen-chapter3-tong-quan.html" },
-      { name: "1897–1918 · Khai Thác Thuộc Địa & Đường Cứu Nước Mới", url: "bai-hoc/nha-nguyen-chapter4-tong-quan.html" },
-      { name: "1919–1945 · Đến Ngày Trao Ấn", url: "bai-hoc/nha-nguyen-chapter5-tong-quan.html" }
+      { name: "30/08–02/09/1945 · Bảo Đại Thoái Vị & Tuyên Ngôn Độc Lập", url: "bai-hoc/nha-nguyen-bao-dai-thoai-vi-doc-lap.html" }
     ],
     figures: [
       { name: "Gia Long",             url: "nhan-vat/gia-long.html",           role: "king" },
@@ -857,6 +857,8 @@ const DATABASE = {
       { name: "Nguyễn Trường Tộ",    url: "nhan-vat/nguyen-truong-to.html",   role: "advisor" },
       { name: "Tôn Thất Thuyết",     url: "nhan-vat/ton-that-thuyet.html",    role: "official" },
       { name: "Vua Hàm Nghi",        url: "nhan-vat/vua-ham-nghi.html",       role: "king" },
+      { name: "Vua Thành Thái",      url: "nhan-vat/vua-thanh-thai.html",     role: "king" },
+      { name: "Vua Duy Tân",         url: "nhan-vat/vua-duy-tan.html",        role: "king" },
       { name: "Phan Đình Phùng",     url: "nhan-vat/phan-dinh-phung.html",    role: "official" },
       { name: "Hoàng Hoa Thám",      url: "nhan-vat/hoang-hoa-tham.html",     role: "official" },
       { name: "Phan Bội Châu",       url: "nhan-vat/phan-boi-chau.html",      role: "advisor" },
@@ -921,7 +923,7 @@ const DATABASE = {
     category: "Quy Luật Lịch Sử 07",
     title: "Bẫy cầu viện ngoại lực",
     period: "Pattern Quy luật",
-    desc: "Lịch sử ghi nhiều lần cầu viện và theo cách đọc của trang, kết quả thường rất xấu: Lê Chiêu Thống rước 20 vạn quân Thanh để giành lại ngai vàng → mất nhà Lê vĩnh viễn. Phan Bội Châu đưa thanh niên sang Nhật → Nhật thỏa thuận với Pháp, giải tán và trục xuất du học sinh. Bài học cốt lõi: Ngoại lực chỉ hành động khi họ có lợi ích chiến lược, không phải vì nghĩa với người cầu viện.",
+    desc: "Lịch sử ghi nhiều lần cầu viện và theo cách đọc của trang, kết quả thường rất xấu: Lê Chiêu Thống rước 20 vạn quân Thanh để giành lại ngai vàng → mất nhà Lê vĩnh viễn. Phan Bội Châu sang Nhật xin viện trợ quân sự không được, chuyển sang đưa thanh niên đi học; rồi Nhật thỏa thuận với Pháp, giải tán và trục xuất du học sinh. Bài học cốt lõi: Ngoại lực chỉ hành động khi họ có lợi ích chiến lược, không phải vì nghĩa với người cầu viện.",
     lessons: [
       { name: "Đông Du & Duy Tân Hội", url: "bai-hoc/nha-nguyen-dong-du-duy-tan-hoi.html" }
     ],
@@ -952,11 +954,11 @@ const DATABASE = {
     category: "Quy Luật Lịch Sử 09",
     title: "Thức tỉnh dân tộc — Từ dưới lên",
     period: "Pattern Quy luật",
-    desc: "Khi triều đình sụp đổ và đầu hàng, tầng lớp dưới tự tổ chức kháng cự và cuối cùng thắng: nông dân Hoàng Hoa Thám 30 năm Yên Thế, trí thức Phan Bội Châu-Phan Châu Trinh khai dân trí, thợ ảnh Nguyễn Ái Quốc lên tàu rồi thành lập ĐCSVN 1930 → Tổng Khởi Nghĩa Tháng Tám 1945 → Bảo Đại thoái vị. Dân tộc không chờ vua cứu — dân tộc tự cứu mình.",
+    desc: "Khi triều đình lần lượt mất quyền, nhiều lớp người tự tìm đường, người đánh, người đòi cải cách: nghĩa quân Cần Vương và Yên Thế, các nhà nho Đông du và Duy Tân, Việt Nam Quốc dân Đảng, rồi Đảng Cộng sản và Việt Minh. Cần Vương còn dựa vào lời gọi của một ông vua; các phong trào sau dần rời ngọn cờ ấy. Phần lớn các cuộc trước 1945 bị đàn áp hoặc tan rã. Tháng Tám 1945, Việt Minh giành được chính quyền khi Nhật vừa đầu hàng, và Bảo Đại thoái vị. Theo cách đọc của trang, đổi thay năm 1945 đến từ tổ chức trong dân cộng với thời cơ, không đến từ ngai vàng.",
     lessons: [
       { name: "Các Cuộc Khởi Nghĩa Cần Vương", url: "bai-hoc/nha-nguyen-cac-cuoc-khoi-nghia-can-vuong.html" },
       { name: "Khởi Nghĩa Yên Thế", url: "bai-hoc/nha-nguyen-khoi-nghia-yen-the.html" },
-      { name: "1885–1896 · Phong Trào Kháng Pháp", url: "bai-hoc/nha-nguyen-chapter3-tong-quan.html" },
+      { name: "1885–1896 · Cần Vương, Ký Rồi Vẫn Đánh", url: "bai-hoc/nha-nguyen-chapter3-tong-quan.html" },
       { name: "1897–1918 · Khai Thác Thuộc Địa & Đường Cứu Nước Mới", url: "bai-hoc/nha-nguyen-chapter4-tong-quan.html" },
       { name: "1919–1945 · Đến Ngày Trao Ấn", url: "bai-hoc/nha-nguyen-chapter5-tong-quan.html" }
     ],
@@ -968,6 +970,7 @@ const DATABASE = {
       { name: "Lương Văn Can", url: "nhan-vat/luong-van-can.html", role: "advisor" },
       { name: "Huỳnh Thúc Kháng", url: "nhan-vat/huynh-thuc-khang.html", role: "advisor" },
       { name: "Trần Quý Cáp", url: "nhan-vat/tran-quy-cap.html", role: "advisor" },
+      { name: "Nguyễn Thái Học", url: "nhan-vat/nguyen-thai-hoc.html", role: "official" },
       { name: "Hồ Chí Minh", url: "nhan-vat/ho-chi-minh.html", role: "official" }
     ],
     lineConnections: []

@@ -1319,18 +1319,18 @@ const DYNASTY_DATA = [
           href: "nhan-vat/vua-tu-duc.html",
           cardStyle: "border-color: rgba(155,28,28,0.6); background: linear-gradient(135deg, #450a0a 0%, #7f1d1d 100%); color: white;",
           crown: "👑",
-          title: "Vua Tự Đức — Triều Đại Bi Kịch Nhất", titleStyle: "color:#fca5a5;",
+          title: "Vua Tự Đức — Ông Vua Hay Chữ Giữa Thời Súng Đạn", titleStyle: "color:#fca5a5;",
           name: "Vua Tự Đức", nameStyle: "color:white;",
-          realName: "Nguyễn Phúc Thì · 1829 – 1883 SCN", realNameStyle: "color:#d6d3d1;",
+          realName: "Nguyễn Phúc Hồng Nhậm · 1829 – 1883 SCN", realNameStyle: "color:#d6d3d1;",
           years: "📅 Trị vì: 1847 – 1883 · 36 năm — triều đại dài nhất nhà Nguyễn", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
           note: "Trị vì 36 năm nhưng phải đối diện với cuộc xâm lược của Pháp từ 1858. Nhiều đề nghị cải cách không được thực hiện; triều đình ký hai hòa ước nhượng bộ (1862, 1874). Mất hơn một tháng trước khi triều đình ký Hòa ước Harmand (1883)."
         },
         officials: [
-          { href: "nhan-vat/nguyen-tri-phuong.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Danh tướng · Tuẫn tiết 1873", name: "Nguyễn Tri Phương", desc: "Chỉ huy phòng thủ Đà Nẵng & Hà Nội. Bị thương khi Pháp chiếm Hà Nội lần 1 (1873), từ chối băng bó và ăn uống, tuẫn tiết giữ khí tiết không hợp tác với kẻ thù." },
+          { href: "nhan-vat/nguyen-tri-phuong.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Danh tướng · Tuẫn tiết 1873", name: "Nguyễn Tri Phương", desc: "Chỉ huy ở Đà Nẵng, Chí Hòa và Hà Nội. Bị thương khi Pháp chiếm Hà Nội lần 1 (1873), từ chối băng bó và ăn uống, tuẫn tiết giữ khí tiết không hợp tác với kẻ thù." },
           { href: "nhan-vat/hoang-dieu.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Tổng đốc Hà Nội · Tuẫn tiết 1882", name: "Hoàng Diệu", desc: "Chỉ huy bảo vệ thành Hà Nội lần 2 (1882). Khi kho thuốc súng cháy và cổng thành thất thủ, thảo tờ biểu tạ tội với vua rồi tự vẫn ở Võ Miếu." },
-          { href: "nhan-vat/phan-thanh-gian.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Đại thần · Ký Hòa ước 1862", name: "Phan Thanh Giản", desc: "Đại thần ký Hòa ước Nhâm Tuất 1862, nhường 3 tỉnh Đông Nam Kỳ cho Pháp. Sau khi mất nốt 3 tỉnh Tây Nam Kỳ (1867), uống thuốc độc tự sát — không ăn trong 17 ngày trước khi mất." },
+          { href: "nhan-vat/phan-thanh-gian.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Đại thần · Ký Hòa ước 1862", name: "Phan Thanh Giản", desc: "Đại thần ký Hòa ước Nhâm Tuất 1862, nhường 3 tỉnh Đông Nam Kỳ cho Pháp. Năm 1867 để mất Vĩnh Long, viết thư bảo hai tỉnh An Giang, Hà Tiên nộp thành; sau đó uống thuốc độc tự sát — không ăn trong 17 ngày trước khi mất." },
           { href: "nhan-vat/truong-dinh.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Bình Tây Đại Nguyên Soái", name: "Trương Định", desc: "Chống lệnh bãi binh của triều đình, ở lại kháng Pháp tại Nam Kỳ. Được dân tôn 'Bình Tây Đại Nguyên Soái'. Hy sinh năm 1864 — biểu tượng ý chí dân tộc độc lập với triều đình." },
-          { href: "nhan-vat/nguyen-trung-truc.html", iconClass: "icon-official", icon: "🔥", roleClass: "role-official", role: "Anh hùng · Đốt tàu Esperance", name: "Nguyễn Trung Trực", desc: "Đốt cháy tàu chiến Pháp Esperance (1861), chiếm đồn Rạch Giá (1868). Bị bắt và xử tử, để lại câu nói bất hủ: 'Bao giờ người Tây nhổ hết cỏ nước Nam mới hết người Nam đánh Tây'." },
+          { href: "nhan-vat/nguyen-trung-truc.html", iconClass: "icon-official", icon: "🔥", roleClass: "role-official", role: "Anh hùng · Đốt tàu Espérance", name: "Nguyễn Trung Trực", desc: "Đốt cháy tàu chiến Pháp Espérance (1861), chiếm đồn Rạch Giá (1868). Bị bắt và xử tử, sử còn dẫn lời ông: 'Bao giờ người Tây nhổ hết cỏ đất này thì người Nam mới hết chống Tây'." },
           { href: "nhan-vat/nguyen-truong-to.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Nhà canh tân · 58 điều trần", name: "Nguyễn Trường Tộ", desc: "Gửi 58 bản điều trần (1861–1871, theo số của Linh mục Trương Bá Cần) về kinh tế, quân sự, ngoại giao, giáo dục. Triều đình có lúc gọi đến hỏi và cho sang Pháp mua máy, nhưng phần lớn kế hoạch không thành." },
           { href: "nhan-vat/ton-that-thuyet.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thượng thư Bộ Binh · Phe Chủ chiến", name: "Tôn Thất Thuyết", desc: "Phụ chính đứng đầu phe chủ chiến. Cùng Nguyễn Văn Tường phế lập vua; phe ông trừ bỏ người chủ hòa. Đánh úp quân Pháp ở Huế năm 1885, thua, đưa vua Hàm Nghi ra Tân Sở. Năm 1886 sang Trung Quốc cầu viện, mất ở đó năm 1913." }
         ]
@@ -1349,14 +1349,55 @@ const DYNASTY_DATA = [
         },
         officials: [
           { href: "nhan-vat/phan-dinh-phung.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thủ lĩnh Hương Khê · Đỉnh cao Cần Vương", name: "Phan Đình Phùng & Cao Thắng", desc: "Bốn tỉnh, mười lăm quân thứ. Cao Thắng cho chế súng theo kiểu súng Pháp. Cao Thắng mất năm 1893; Phan Đình Phùng bị thương khi đang đánh và mất cuối năm 1895." },
-          { href: "nhan-vat/hoang-hoa-tham.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thủ lĩnh Yên Thế · 1892–1913", name: "Hoàng Hoa Thám (Đề Thám)", desc: "Thủ lĩnh nghĩa quân Yên Thế từ 1892. Hai lần đình chiến với Pháp (1894, 1897), lần sau được giữ 25 tay súng. Giữ đồn Phồn Xương, vừa làm ruộng vừa luyện quân. Mất năm 1913." },
+          { href: "nhan-vat/hoang-hoa-tham.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thủ lĩnh Yên Thế · 1892–1913", name: "Hoàng Hoa Thám (Đề Thám)", desc: "Thủ lĩnh nghĩa quân Yên Thế từ 1892. Hai lần đình chiến với Pháp (1894, 1897), lần sau được giữ 25 tay súng. Giữ đồn Phồn Xương, vừa làm ruộng vừa luyện quân. Mất năm 1913. Đi đường riêng, không thuộc phong trào Cần Vương." }
+        ]
+      },
+
+      // ── Vua Thành Thái ──
+      {
+        king: {
+          href: "nhan-vat/vua-thanh-thai.html",
+          cardStyle: "border-color: rgba(155,28,28,0.5); background: linear-gradient(135deg, #450a0a 0%, #3b0764 100%); color: white;",
+          crown: "👑", title: "Ông Vua Bị Gọi Là Điên", titleStyle: "color:#e9d5ff;",
+          name: "Vua Thành Thái", nameStyle: "color:white;",
+          realName: "Nguyễn Phúc Bửu Lân · 1879 – 1954", realNameStyle: "color:#d6d3d1;",
+          years: "📅 Ở ngôi: 1889 – 1907", yearsStyle: "background:rgba(0,0,0,0.4); color:#e9d5ff;",
+          note: "Đạo dụ 1897 đưa quyền quyết định về tay Khâm sứ. Bị ép thoái vị năm 1907 giữa lời cáo buộc và lời bênh vực trái nhau, rồi bị quản thúc ở Vũng Tàu và đày sang Réunion."
+        },
+        officials: []
+      },
+
+      // ── Vua Duy Tân ──
+      {
+        king: {
+          href: "nhan-vat/vua-duy-tan.html",
+          cardStyle: "border-color: rgba(155,28,28,0.5); background: linear-gradient(135deg, #450a0a 0%, #3b0764 100%); color: white;",
+          crown: "👑", title: "Ông Vua Rời Ngai Đi Khởi Nghĩa", titleStyle: "color:#e9d5ff;",
+          name: "Vua Duy Tân", nameStyle: "color:white;",
+          realName: "Nguyễn Phúc Vĩnh San · 1900 – 1945", realNameStyle: "color:#d6d3d1;",
+          years: "📅 Ở ngôi: 1907 – 1916", yearsStyle: "background:rgba(0,0,0,0.4); color:#e9d5ff;",
+          note: "Đêm 2-5-1916 rời Hoàng thành theo cuộc khởi nghĩa của Thái Phiên, Trần Cao Vân. Việc bại lộ, ông bị đày sang Réunion, tử nạn máy bay cuối năm 1945."
+        },
+        officials: []
+      },
+
+      // ── Tìm đường mới 1903 – 1925 ────────────────────────────────────────────
+      {
+        king: {
+          cardStyle: "",
+          crown: "🏮", title: "Ngoài Cung Đình · Những Con Đường Mới", titleStyle: "",
+          name: "Duy Tân & Đông Du", nameStyle: "",
+          realName: "Đầu thế kỷ XX", realNameStyle: "",
+          years: "📅 1903 – 1925", yearsStyle: "",
+          note: "Cần Vương đã chấm dứt. Người đi cầu viện và tính bạo động, người mở trường, lập hội buôn, đòi cải cách; nhiều người bị tù, bị đày, phải lưu vong, có người bị chém."
+        },
+        officials: [
           { href: "nhan-vat/phan-boi-chau.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Nhà cách mạng · Đông Du & Duy Tân Hội", name: "Phan Bội Châu", desc: "Lập Duy Tân hội (1904), đưa thanh niên sang Nhật, rồi lập Việt Nam Quang phục hội. Chủ trương bạo động đi cùng duy tân. Bị bắt cóc năm 1925, bị giám sát ở Huế đến cuối đời." },
           { href: "nhan-vat/phan-chau-trinh.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Con đường Duy Tân · Khai dân trí", name: "Phan Châu Trinh", desc: "'Chấn dân khí, Khai dân trí, Hậu dân sinh'. Đòi bỏ chế độ vua quan, không bạo động, muốn dựa Pháp để cải cách. Tù Côn Đảo, ở Pháp nhiều năm." },
           { href: "nhan-vat/cuong-de.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Kỳ ngoại hầu · Hội trưởng Duy Tân hội", name: "Cường Để", desc: "Dòng Hoàng tử Cảnh, được tôn làm hội trưởng để quy tụ lòng người. Lưu vong, án tử vắng mặt, trông vào Nhật." },
           { href: "nhan-vat/luong-van-can.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Thục trưởng Đông Kinh Nghĩa Thục", name: "Lương Văn Can", desc: "Đem nhà 10 Hàng Đào làm trường, giữ quỹ của trường. Học trò không phải đóng học phí. Trường bị đóng cuối 1907." },
           { href: "nhan-vat/huynh-thuc-khang.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Duy Tân · Báo Tiếng Dân", name: "Huỳnh Thúc Kháng", desc: "Tiến sĩ 1904, mười ba năm tù, lập báo Tiếng Dân, Bộ trưởng Nội vụ 1946." },
-          { href: "nhan-vat/tran-quy-cap.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Giáo thụ duy tân ở Quảng Nam", name: "Trần Quý Cáp", desc: "Mở lớp học mới, diễn thuyết; bị chém ngày 5-5-1908." },
-          { href: "nhan-vat/nguyen-thai-hoc.html", iconClass: "icon-official", icon: "⚡", roleClass: "role-official", role: "Thủ lĩnh Việt Nam Quốc dân Đảng", name: "Nguyễn Thái Học & Cô Giang", desc: "Lập Việt Nam Quốc dân Đảng 1927, khởi nghĩa tháng 2-1930 thất bại, bị chém ở Yên Bái ngày 17-6-1930. Nguyễn Thị Giang cùng hoạt động, gây cơ sở trong lính." }
+          { href: "nhan-vat/tran-quy-cap.html", iconClass: "icon-advisor", icon: "📜", roleClass: "role-advisor", role: "Giáo thụ duy tân ở Quảng Nam", name: "Trần Quý Cáp", desc: "Mở lớp học mới, diễn thuyết; bị chém ngày 5-5-1908." }
         ]
       },
 
@@ -1372,7 +1413,8 @@ const DYNASTY_DATA = [
           note: "30/08/1945: trao ấn, kiếm cho phái đoàn Chính phủ lâm thời, tuyên bố làm 'dân một nước độc lập hơn làm vua một nước nô lệ'. 1949 ký thỏa ước Élysée, về làm Quốc trưởng; 1955 bị Ngô Đình Diệm phế."
         },
         officials: [
-          { href: "nhan-vat/ho-chi-minh.html", iconClass: "icon-official", icon: "🌟", roleClass: "role-official", role: "Người nhận chính quyền · Chủ tịch VNDCCH", name: "Hồ Chí Minh (Nguyễn Ái Quốc)", desc: "21 tuổi rời Cảng Nhà Rồng tìm đường cứu nước. 1920 đọc Luận cương Lênin. 03/02/1930 thành lập ĐCSVN. 02/09/1945 đọc Tuyên ngôn Độc lập tại Ba Đình — khai sinh VNDCCH." }
+          { href: "nhan-vat/nguyen-thai-hoc.html", iconClass: "icon-official", icon: "⚡", roleClass: "role-official", role: "Thủ lĩnh Việt Nam Quốc dân Đảng", name: "Nguyễn Thái Học & Cô Giang", desc: "Lập Việt Nam Quốc dân Đảng 1927, khởi nghĩa tháng 2-1930 thất bại, bị chém ở Yên Bái ngày 17-6-1930. Nguyễn Thị Giang cùng hoạt động, gây cơ sở trong lính." },
+          { href: "nhan-vat/ho-chi-minh.html", iconClass: "icon-official", icon: "🌟", roleClass: "role-official", role: "Người nhận chính quyền · Chủ tịch VNDCCH", name: "Hồ Chí Minh (Nguyễn Ái Quốc)", desc: "Rời Sài Gòn năm 1911. 1920 đọc Luận cương Lênin. Đầu 1930 chủ trì hội nghị hợp nhất lập Đảng Cộng sản Việt Nam. 2-9-1945 đọc Tuyên ngôn Độc lập ở Ba Đình." }
         ]
       }
     ]

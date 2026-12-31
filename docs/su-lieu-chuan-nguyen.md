@@ -253,3 +253,22 @@ Nguồn: LSVN tập 8, 9, 10, 12; Dấu Xưa.
 | Rời Sài Gòn 10-5-1954 | Tập 10 chú thích | Không dùng: ngoài mạch chính của trang |
 | Mở đầu Tuyên ngôn bằng lời Mỹ, Pháp | Không nằm trong đoạn trích của tập 9; là văn bản phổ biến | Nêu không trích |
 | Ngày giành chính quyền sớm nhất | Tập 9 có chỗ ghi 17-8, chỗ ghi 18-8 (Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam, Mỹ Tho) | 18-8 |
+
+## Đợt 14: Sơ đồ, bản đồ, mục lục
+
+- Sơ đồ: thêm cột "Duy Tân & Đông Du (1897 - 1925)", chuyển sáu nhân vật khỏi cột Hàm Nghi; Nguyễn Thái Học sang cột Bảo Đại.
+- Bản đồ: viết lại mô tả nhà Nguyễn và mục quy luật "Thức tỉnh dân tộc"; xếp bài tổng quan lên trước sự kiện.
+- Mục lục: xếp sự kiện theo năm bắt đầu.
+- Còn treo: trang Hồ Chí Minh vẫn theo khuôn cũ (để sang ERA kháng chiến).
+
+## Trang bổ sung 1: Thành Thái, Duy Tân
+
+Nguồn: LSVN tập 6 (chú thích thoái vị), tập 7 tr. 73-75 và 546-559; Dấu Xưa.
+
+| Điểm | Sử liệu | Trang đang viết |
+|---|---|---|
+| Năm sinh Duy Tân | Giấy báo tử: 19-8-1900; con trai kể sinh 1898; lệnh giam 1942 ghi 3-8-1900 | 1900 |
+| Ngày Thành Thái mất | Tập 6 và Dấu Xưa: 24-3-1954; Wikipedia có chỗ ghi 20-3 | 24-3-1954 |
+| Ngày ra Vũng Tàu | Tập 6: 12-9-1907; Dấu Xưa: vào Sài Gòn 12-9, ra Cấp 23-10 | Không ghi ngày |
+| Cáo buộc bạo lực với Thành Thái | Thư de Monpezat (Dấu Xưa); không thấy hồ sơ điều tra | Ghi là cáo buộc |
+| Giả điên | Wikipedia kể, không dẫn nguồn | Ghi chưa thấy nguồn |
