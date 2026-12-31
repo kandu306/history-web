@@ -285,3 +285,28 @@ Nguồn: LSVN tập 6 tr. 174-175, 217-219, 223-236, phụ lục tr. 428 và 437
 | Tham nhũng | Thế phả: tham lam và tàn nhẫn, nhận hối lộ, bắt dân tiêu tiền xấu; Thuyết tố 1880 (qua Dấu Xưa) | Ghi là cáo buộc |
 | Phan Bội Châu gọi là "gian tặc" | Theo Wikipedia dẫn Việt Nam vong quốc sử, chưa đọc nguyên văn | Không đưa |
 | Người đưa thi hài về | Các nguồn không khớp | Không ghi |
+
+## Trang bổ sung 3: Cao Bá Quát
+
+Nguồn: LSVN tập 5 tr. 554-556, 581-582, 589-590, tập 6 tr. 46-48, 50, 52-53, 65; Dấu Xưa; Wikipedia tiếng Việt, Tuổi Trẻ 6-7-2012 (đọc qua công cụ).
+
+| Điểm | Sử liệu | Trang đang viết |
+|---|---|---|
+| Năm sinh | LSVN5, Wikipedia: 1808; Dấu Xưa: 1809 | 1808 |
+| Số bài thi đã chữa | Tuổi Trẻ: 24 bài; thực lục (qua Wikipedia): 9 chữ; Dấu Xưa: một thí sinh | "một số quyển" |
+| Năm làm giáo thụ | Wikipedia: 1850, các sách khác nhau 1850-1854 | Không ghi năm |
+| Năm khởi sự | LSVN5: 1854; Dấu Xưa viết 1853 nhưng chú là năm Tự Đức thứ 7 (tức 1854) | 1854 |
+| Nơi lui sau Quốc Oai | LSVN5: Vĩnh Tường; LSVN6: Mỹ Lương | Ghi theo thứ tự cả hai |
+| Con của Cao Bá Quát | LSVN6 tr. 65: năm 1859 còn treo thưởng bắt Phùng, sách chép vua chưa biết đâu là sự thực | Nêu ở khối Gia đình |
+| Cái chết | LSVN5: tử trận; Dấu Xưa nêu thêm thuyết bị chém | Ghi cả hai |
+
+## Trang bổ sung 4: Nguyễn Thiện Thuật
+
+Nguồn: LSVN tập 6 (khởi nghĩa Bãi Sậy, tr. 323-328, và các đoạn 1883-1884); Pháp Luật TP.HCM 6-8-2017 (đọc qua công cụ).
+
+| Điểm | Sử liệu | Trang đang viết |
+|---|---|---|
+| Đỗ đạt | LSVN6: cử nhân 1876; một bài báo, một bản Wikipedia ghi khác | Theo LSVN6 |
+| Sang Trung Quốc 1883 và trận 1884 | LSVN6 ghi cả hai, không nói ông về lúc nào; trận cầu Quan Âm (tr. 219-220) liên quân Việt - Thanh thắng | Kể cả hai, nói rõ sách không ghi lúc về |
+| Người nhận quyền năm 1889 | LSVN6: một số tướng; bài báo: em là Thiện Kế | Theo LSVN6 |
+| Ngày mất | Bài báo: 25-5-1926, không dẫn nguồn | Chỉ ghi năm |
