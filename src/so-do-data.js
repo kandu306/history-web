@@ -1369,7 +1369,7 @@ const DYNASTY_DATA = [
           name: "Vua Bảo Đại", nameStyle: "color:white;",
           realName: "Nguyễn Phúc Vĩnh Thụy · 1913 – 1997", realNameStyle: "color:#d6d3d1;",
           years: "📅 Trị vì: 1926 – 1945 · Thoái vị 30/08/1945 tại Ngọ Môn (Huế)", yearsStyle: "background:rgba(0,0,0,0.4); color:#fca5a5;",
-          note: "30/08/1945: trao ấn kiếm vàng cho Việt Minh — 'Thà làm dân một nước độc lập, còn hơn làm vua một nước nô lệ'. Kết thúc 143 năm nhà Nguyễn. Nghịch lý: 1949 ký Hiệp ước Élysée quay về làm quốc trưởng bù nhìn."
+          note: "30/08/1945: trao ấn, kiếm cho phái đoàn Chính phủ lâm thời, tuyên bố làm 'dân một nước độc lập hơn làm vua một nước nô lệ'. 1949 ký thỏa ước Élysée, về làm Quốc trưởng; 1955 bị Ngô Đình Diệm phế."
         },
         officials: [
           { href: "nhan-vat/ho-chi-minh.html", iconClass: "icon-official", icon: "🌟", roleClass: "role-official", role: "Người nhận chính quyền · Chủ tịch VNDCCH", name: "Hồ Chí Minh (Nguyễn Ái Quốc)", desc: "21 tuổi rời Cảng Nhà Rồng tìm đường cứu nước. 1920 đọc Luận cương Lênin. 03/02/1930 thành lập ĐCSVN. 02/09/1945 đọc Tuyên ngôn Độc lập tại Ba Đình — khai sinh VNDCCH." }

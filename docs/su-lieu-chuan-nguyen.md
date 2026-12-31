@@ -240,3 +240,16 @@ nhất), tập 9 (Hội nghị tháng 10-1930; đảo chính 9-3-1945 và cao tr
 | Số binh lính Pháp bị giết | Trần Huy Liệu: 1.662, dẫn trong tập 9; chưa đối chiếu nguồn khác | Ghi rõ "dẫn theo Trần Huy Liệu" |
 | Trích thư Luận cương "Hỡi đồng bào..." | Tập 8 có nhưng không ghi nguồn gốc trên cùng đoạn | Không dùng |
 | Ngày Nhật trao Nam Kỳ | Tập 9: 18-8 ở chương V (tr. 508-509), 23-8 ở chương VI (tr. 715) | 18-8 |
+
+## Đợt 13: Tổng khởi nghĩa, Thoái vị, nhân vật Bảo Đại
+
+Nguồn: LSVN tập 8, 9, 10, 12; Dấu Xưa.
+
+| Điểm | Sử liệu | Trang đang viết |
+|---|---|---|
+| Năm sinh Bảo Đại 1913 | Chưa thấy trong các đoạn đã đọc | 1913, ghi chú trên trang |
+| Lời chiếu thoái vị | Tập 9 tr. 713 (trang cũ thêm "Trẫm thà ... còn hơn") | Theo tập 9 |
+| Ngày lệnh khởi nghĩa | Tập 9: Quân lệnh số 1 đêm 13-8; tài liệu khác nói Ủy ban lập tại Hội nghị đêm 14-8 | 13-8 |
+| Rời Sài Gòn 10-5-1954 | Tập 10 chú thích | Không dùng: ngoài mạch chính của trang |
+| Mở đầu Tuyên ngôn bằng lời Mỹ, Pháp | Không nằm trong đoạn trích của tập 9; là văn bản phổ biến | Nêu không trích |
+| Ngày giành chính quyền sớm nhất | Tập 9 có chỗ ghi 17-8, chỗ ghi 18-8 (Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam, Mỹ Tho) | 18-8 |
