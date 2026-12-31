@@ -856,6 +856,7 @@ const DATABASE = {
       { name: "Nguyễn Trung Trực",   url: "nhan-vat/nguyen-trung-truc.html",  role: "official" },
       { name: "Nguyễn Trường Tộ",    url: "nhan-vat/nguyen-truong-to.html",   role: "advisor" },
       { name: "Tôn Thất Thuyết",     url: "nhan-vat/ton-that-thuyet.html",    role: "official" },
+      { name: "Nguyễn Văn Tường",    url: "nhan-vat/nguyen-van-tuong.html",   role: "official" },
       { name: "Vua Hàm Nghi",        url: "nhan-vat/vua-ham-nghi.html",       role: "king" },
       { name: "Vua Thành Thái",      url: "nhan-vat/vua-thanh-thai.html",     role: "king" },
       { name: "Vua Duy Tân",         url: "nhan-vat/vua-duy-tan.html",        role: "king" },

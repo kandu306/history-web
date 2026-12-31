@@ -20,7 +20,7 @@
 | Số tỉnh | LSVN5: 18 tỉnh (10/1831) + 12 tỉnh (10/1832), có chỗ khác ghi 29 | 30 tỉnh và phủ Thừa Thiên |
 | San phẳng lăng Lê Văn Duyệt | LSVN5 kể chung trong vụ án trước khi Khôi nổi dậy, không ghi năm | Không ghi thời điểm; soát ở đợt 3 |
 | Năm sinh Thiệu Trị | LSVN6 ghi thọ 37 tuổi; trang cũ ghi 1807 – 1847 (41 tuổi) | Không ghi năm sinh |
-| Đổi quốc hiệu Đại Nam | Dấu Xưa (Tuyết Trân): 26-2-1838, dẫn thế phả; LSVN5 không ghi năm | Ghi 1838 |
+| Đổi quốc hiệu Đại Nam | Dấu Xưa (Tuyết Trần): 26-2-1838, dẫn thế phả; LSVN5 không ghi năm | Ghi 1838 |
 | Năm sinh Minh Mạng | Có một chỗ trong kho ghi 1791 – 1841 | Giữ 1791 |
 | Rút khỏi Trấn Tây | LSVN5: cuối 1841; LSVN6: tháng 9-1841 | Cuối năm 1841 |
 | Trận Đà Nẵng | LSVN5 chương VII: 13-4; chương X ghi 15-4; số chết: sử Nguyễn hơn 40, tài liệu Pháp 1.000 | 13-4, hơn 40 |
@@ -272,3 +272,16 @@ Nguồn: LSVN tập 6 (chú thích thoái vị), tập 7 tr. 73-75 và 546-559; 
 | Ngày ra Vũng Tàu | Tập 6: 12-9-1907; Dấu Xưa: vào Sài Gòn 12-9, ra Cấp 23-10 | Không ghi ngày |
 | Cáo buộc bạo lực với Thành Thái | Thư de Monpezat (Dấu Xưa); không thấy hồ sơ điều tra | Ghi là cáo buộc |
 | Giả điên | Wikipedia kể, không dẫn nguồn | Ghi chưa thấy nguồn |
+
+## Trang bổ sung 2: Nguyễn Văn Tường
+
+Nguồn: LSVN tập 6 tr. 174-175, 217-219, 223-236, phụ lục tr. 428 và 437; Dấu Xưa; Tuổi Trẻ 28-11-2024 (kỳ 1); Wikipedia tiếng Việt và tóm tắt bài VJOL 2007 (đọc qua công cụ).
+
+| Điểm | Sử liệu | Trang đang viết |
+|---|---|---|
+| Nơi đày | Tập 6 tr. 235 ghi Haiti; chú thích tr. 225 và Dấu Xưa ghi Tahiti | Tahiti |
+| Ngày Hiệp ước Harmand | Tập 6: 25-8-1883; Dấu Xưa có chỗ ghi 23-7 | Không ghi |
+| Patenôtre so với Kiến Phúc | Ký 6-6-1884, trước khi Kiến Phúc mất 31-7; Dấu Xưa có chỗ viết ngược | Ghi đúng thứ tự |
+| Tham nhũng | Thế phả: tham lam và tàn nhẫn, nhận hối lộ, bắt dân tiêu tiền xấu; Thuyết tố 1880 (qua Dấu Xưa) | Ghi là cáo buộc |
+| Phan Bội Châu gọi là "gian tặc" | Theo Wikipedia dẫn Việt Nam vong quốc sử, chưa đọc nguyên văn | Không đưa |
+| Người đưa thi hài về | Các nguồn không khớp | Không ghi |

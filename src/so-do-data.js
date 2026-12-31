@@ -1348,6 +1348,7 @@ const DYNASTY_DATA = [
           note: "Lên ngôi năm 12 tuổi. Rời kinh đô, ban dụ Cần Vương ngày 13/07/1885. Bị phản và bị bắt năm 1888, bị đày sang Algérie, mất năm 1944."
         },
         officials: [
+          { href: "nhan-vat/nguyen-van-tuong.html", iconClass: "icon-official", icon: "📜", roleClass: "role-official", role: "Phụ chính đại thần", name: "Nguyễn Văn Tường", desc: "Cùng Tôn Thất Thuyết phế lập vua; ký các hiệp ước 1874 và 1884. Ở lại Huế giảng hòa sau đêm 5-7-1885, bị đày và mất ở Tahiti." },
           { href: "nhan-vat/phan-dinh-phung.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thủ lĩnh Hương Khê · Đỉnh cao Cần Vương", name: "Phan Đình Phùng & Cao Thắng", desc: "Bốn tỉnh, mười lăm quân thứ. Cao Thắng cho chế súng theo kiểu súng Pháp. Cao Thắng mất năm 1893; Phan Đình Phùng bị thương khi đang đánh và mất cuối năm 1895." },
           { href: "nhan-vat/hoang-hoa-tham.html", iconClass: "icon-official", icon: "⚔️", roleClass: "role-official", role: "Thủ lĩnh Yên Thế · 1892–1913", name: "Hoàng Hoa Thám (Đề Thám)", desc: "Thủ lĩnh nghĩa quân Yên Thế từ 1892. Hai lần đình chiến với Pháp (1894, 1897), lần sau được giữ 25 tay súng. Giữ đồn Phồn Xương, vừa làm ruộng vừa luyện quân. Mất năm 1913. Đi đường riêng, không thuộc phong trào Cần Vương." }
         ]
