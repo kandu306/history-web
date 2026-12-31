@@ -859,6 +859,7 @@ const DATABASE = {
       { name: "Tôn Thất Thuyết",     url: "nhan-vat/ton-that-thuyet.html",    role: "official" },
       { name: "Nguyễn Văn Tường",    url: "nhan-vat/nguyen-van-tuong.html",   role: "official" },
       { name: "Vua Hàm Nghi",        url: "nhan-vat/vua-ham-nghi.html",       role: "king" },
+      { name: "Vua Đồng Khánh",      url: "nhan-vat/vua-dong-khanh.html",     role: "king" },
       { name: "Vua Thành Thái",      url: "nhan-vat/vua-thanh-thai.html",     role: "king" },
       { name: "Vua Duy Tân",         url: "nhan-vat/vua-duy-tan.html",        role: "king" },
       { name: "Nguyễn Thiện Thuật",  url: "nhan-vat/nguyen-thien-thuat.html", role: "official" },
@@ -872,6 +873,7 @@ const DATABASE = {
       { name: "Trần Quý Cáp", url: "nhan-vat/tran-quy-cap.html", role: "advisor" },
       { name: "Nguyễn Thái Học",     url: "nhan-vat/nguyen-thai-hoc.html",    role: "official" },
       { name: "Hồ Chí Minh",         url: "nhan-vat/ho-chi-minh.html",        role: "official" },
+      { name: "Vua Khải Định",       url: "nhan-vat/vua-khai-dinh.html",      role: "king" },
       { name: "Vua Bảo Đại",         url: "nhan-vat/vua-bao-dai.html",        role: "king" },
       { name: "Võ Nguyên Giáp",      url: "nhan-vat/vo-nguyen-giap.html",     role: "official" },
       { name: "Trường Chinh",        url: "nhan-vat/truong-chinh.html",       role: "official" }

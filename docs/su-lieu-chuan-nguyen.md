@@ -310,3 +310,16 @@ Nguồn: LSVN tập 6 (khởi nghĩa Bãi Sậy, tr. 323-328, và các đoạn 1
 | Sang Trung Quốc 1883 và trận 1884 | LSVN6 ghi cả hai, không nói ông về lúc nào; trận cầu Quan Âm (tr. 219-220) liên quân Việt - Thanh thắng | Kể cả hai, nói rõ sách không ghi lúc về |
 | Người nhận quyền năm 1889 | LSVN6: một số tướng; bài báo: em là Thiện Kế | Theo LSVN6 |
 | Ngày mất | Bài báo: 25-5-1926, không dẫn nguồn | Chỉ ghi năm |
+
+## Trang bổ sung 5: Đồng Khánh, Khải Định
+
+Nguồn: LSVN tập 6, tập 8; Dấu Xưa; Wikipedia tiếng Việt (đọc qua công cụ); trang giới thiệu di tích.
+
+| Điểm | Sử liệu | Trang đang viết |
+|---|---|---|
+| Đồng Khánh mất vì gì | LSVN6: bệnh; Dấu Xưa: điên loạn; Wikipedia: sốt rét (chưa kiểm) | Chỉ ghi lâm bệnh |
+| Đồng Khánh: ngày sinh, năm nhận nuôi, giảm thuế | Wikipedia (việc nhận nuôi có cả Dấu Xưa) | Ghi "theo Wikipedia" |
+| Lễ tứ tuần | LSVN8: Đông Pháp thời báo phản đối | Theo LSVN8 |
+| Lễ tốn kém, tăng 30% thuế điền; ngày sinh, ngày mất, tước 1906 | Wikipedia, không dẫn nguồn | Ghi "theo Wikipedia" |
+| Ứng Lăng 1920-1931 | Trang du lịch | Ghi "theo các trang giới thiệu di tích" |
+| Đời tư Khải Định trước khi lên ngôi | Wikipedia, không nguồn | Không đưa vào |

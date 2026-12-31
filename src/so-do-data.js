@@ -1356,6 +1356,20 @@ const DYNASTY_DATA = [
         ]
       },
 
+      // ── Vua Đồng Khánh ──
+      {
+        king: {
+          href: "nhan-vat/vua-dong-khanh.html",
+          cardStyle: "border-color: rgba(155,28,28,0.5); background: linear-gradient(135deg, #450a0a 0%, #3b0764 100%); color: white;",
+          crown: "👑", title: "Vua Do Người Pháp Lập", titleStyle: "color:#e9d5ff;",
+          name: "Vua Đồng Khánh", nameStyle: "color:white;",
+          realName: "Nguyễn Phúc Ưng Kỷ · 1864 – 1889", realNameStyle: "color:#d6d3d1;",
+          years: "📅 Ở ngôi: 1885 – 1889", yearsStyle: "background:rgba(0,0,0,0.4); color:#e9d5ff;",
+          note: "Anh của vua Hàm Nghi. Sang Khâm sứ Pháp thụ phong ngày 19-9-1885; triều đình ông cùng quân Pháp đánh dẹp Cần Vương."
+        },
+        officials: []
+      },
+
       // ── Vua Thành Thái ──
       {
         king: {
@@ -1380,6 +1394,20 @@ const DYNASTY_DATA = [
           realName: "Nguyễn Phúc Vĩnh San · 1900 – 1945", realNameStyle: "color:#d6d3d1;",
           years: "📅 Ở ngôi: 1907 – 1916", yearsStyle: "background:rgba(0,0,0,0.4); color:#e9d5ff;",
           note: "Đêm 2-5-1916 rời Hoàng thành theo cuộc khởi nghĩa của Thái Phiên, Trần Cao Vân. Việc bại lộ, ông bị đày sang Réunion, tử nạn máy bay cuối năm 1945."
+        },
+        officials: []
+      },
+
+      // ── Vua Khải Định ──
+      {
+        king: {
+          href: "nhan-vat/vua-khai-dinh.html",
+          cardStyle: "border-color: rgba(155,28,28,0.5); background: linear-gradient(135deg, #450a0a 0%, #3b0764 100%); color: white;",
+          crown: "👑", title: "Ông Vua Của Thời Bảo Hộ", titleStyle: "color:#e9d5ff;",
+          name: "Vua Khải Định", nameStyle: "color:white;",
+          realName: "Nguyễn Phúc Bửu Đảo · 1885 – 1925", realNameStyle: "color:#d6d3d1;",
+          years: "📅 Ở ngôi: 1916 – 1925", yearsStyle: "background:rgba(0,0,0,0.4); color:#e9d5ff;",
+          note: "Con vua Đồng Khánh. Bãi trường chữ Hán năm 1919, sang Pháp năm 1922, bị Phan Châu Trinh gửi thư kể bảy tội."
         },
         officials: []
       },
