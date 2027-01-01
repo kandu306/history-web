@@ -17,3 +17,17 @@ Nguồn: LSVN tập 10; báo Tiền Phong (2005, 2013), VOV (2026) đọc qua c�
 | Khu Hérault | LSVN10, chú thích dẫn Trần Văn Giàu: có **nhiều** người vô tội | Đưa vào bài tổng quan |
 | Vụ Ôn Như Hầu | LSVN10 (một phía) | Ghi "bộ sử chép", "lời kể từ phía người thắng" |
 | Nhà 34 Hoàng Diệu | Chỉ có Tiền Phong 2013 (tóm tắt đơn của bà và lời phóng viên), chưa có tiếng nói phía giữ nhà | Kể theo nguồn, ghi rõ |
+
+## Đợt 2
+
+Nguồn: LSVN tập 10.
+
+| Điểm | Sử liệu | Trang đang viết |
+|---|---|---|
+| Nổ súng 2-9 ở Sài Gòn | LSVN10: lính nấp trong nhà thờ Đức Bà bắn; 47 người Việt chết và bị thương, 7 người Pháp chết | Theo bộ sử, ghi rõ chưa đối chiếu phía Pháp |
+| "Vườn không nhà trống" | Đoạn đã đọc tả bất hợp tác, phá điện nước, tản cư | Kể bằng việc làm, không gắn tên chiến thuật |
+| Bài hát của Tạ Thanh Sơn (trang cũ) | Chưa kiểm | Bỏ |
+| "Tôi ký bản án tử hình" (trang cũ) | Không thấy trong LSVN10 | Bỏ |
+| "Hơn là nhịn một tí..." (trang cũ) | Không thấy trong đoạn đã đọc | Bỏ |
+| Tạm ước | LSVN10 chỉ trích Điều 9 và phần mở đầu | Không kể nội dung các điều chưa đọc |
+| Trang Pháp và Tưởng | Nói về hai lực lượng, không phải một người | Không chấm 3 Gốc, 3 Độc |

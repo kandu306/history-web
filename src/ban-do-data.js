@@ -985,7 +985,7 @@ const DATABASE = {
     category: "Quy Luật Lịch Sử 10",
     title: "Dĩ bất biến ứng vạn biến — Nhượng bộ có tính toán",
     period: "Pattern Quy luật",
-    desc: "1945–1946: Đồng thời 3 kẻ thù, ngân khố rỗng, chính quyền chưa có kinh nghiệm. Sách lược sống còn: xác định 'bất biến' (quân đội, an ninh, tuyên truyền — không nhường bao giờ) và 'vạn biến' (lương thực, tiền Quan kim, 70 ghế QH hình thức — có thể nhường). Hòa Tưởng đuổi Tưởng mà không tốn một viên đạn. Hiệp định Sơ bộ mua 9 tháng hòa bình bằng nhân nhượng kỹ thuật. Tạm ước Fontainebleau mua thêm 3 tháng để chuẩn bị Việt Bắc. Mỗi ngày hòa bình có giá cụ thể — và đáng bỏ ra.",
+    desc: "1945-1946: Chính phủ non trẻ cùng lúc đối mặt nhiều khó khăn. Với quân Tưởng ở miền Bắc, họ nhượng tiền bạc và ghế trong chính quyền để tránh đánh nhau. Với Pháp, Chính phủ ký Hiệp định Sơ bộ và Tạm ước để miền Bắc tạm tránh chiến tranh, đồng thời chuẩn bị kháng chiến.",
     lessons: [
       { name: "Hòa Tưởng Đánh Pháp", url: "bai-hoc/khang-chien-hoa-tuong-danh-phap.html" },
       { name: "Hiệp Định Sơ Bộ & Tạm Ước", url: "bai-hoc/khang-chien-hiep-dinh-so-bo-tam-uoc.html" },
