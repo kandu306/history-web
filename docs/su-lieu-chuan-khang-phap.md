@@ -49,3 +49,15 @@ Nguồn: LSVN tập 10.
 | "Không có gì quý hơn độc lập, tự do" 17-7-1966 | Tập 13 | |
 | Câu "ham muốn tột bậc" | nhandan.vn (Hà Đăng, 19-5-2010), dẫn Cứu Quốc 21-1-1946 | Trang cũ ghi nhầm là Di chúc 1969 |
 | Di chúc: hỏa táng, ngày mất, thông báo 151-TB/TW ngày 19-8-1989 | vietnamnet.vn (Trần Đình Huỳnh, 25-8-2014) | Giờ mất lệch: tập 13 ghi 9 giờ 27, bài VietNamNet ghi 9 giờ 47. Trang không ghi giờ |
+
+## Đợt 4: Toàn quốc kháng chiến, 60 ngày đêm, Trung đoàn Thủ đô, Văn Cao
+
+| Dữ kiện | Nguồn | Ghi chú |
+|---|---|---|
+| Hải Phòng, Lạng Sơn 20-11; chỉ thị 12-12; trả lời báo 13-12; Hàng Bún, Yên Ninh; tối hậu thư 18 và 19-12 | Tập 10, tr. 173-179 | Bỏ con số "6.000 thường dân" của trang cũ: không thấy trong tập 10 |
+| 20 giờ (20 giờ 3) ngày 19-12, phía Việt Nam đánh trước | Tập 10, tr. 179, 190, 195 | Giờ phát Lời kêu gọi (đêm 19 hay sáng 20): trang không ghi |
+| Thường dân Pháp bị giết, bị bắt; Tønnesson | Wikipedia "Battle of Hanoi"; dannyreviews.com/h/Vietnam_1946.html | Số liệu lệch nhau, trang không ghi số (bài Wikipedia ghi phía Pháp chết 160 lính, 100 thường dân; chỉ khoảng 2.000 trong chừng 10.000 tự vệ tham chiến, lệch với tập 10). Chưa đọc sách gốc |
+| Lực lượng hai bên, diễn biến 60 ngày, rút ngày 17-2 | Tập 10, tr. 190-205 | "Hơn 2.000 địch", "gần 200 trận" là số của phía Việt Nam; bỏ "24 giờ Morlière tuyên bố" (nguồn chỉ nói Pháp hy vọng) |
+| Văn Cao: sinh, mất, Tiến quân ca, đội vũ trang, hiến tặng 2016, giải thưởng 1996 | nhandan.vn (bài tự kể; special/Van-Cao), daidoanket.vn; tập 9, 10 | Địa chỉ căn gác ghi khác nhau (45 Nguyễn Thượng Hiền, 171 Mongrand) |
+| Văn Cao sau Nhân Văn - Giai Phẩm; bài thơ 2-1956; vụ Đỗ Đức Phin | RFA (2006); vi.wikipedia "Văn Cao" | RFA ghi bị đưa ra khỏi ban chấp hành, Wikipedia ghi được "chấp nhận cho rút". Mức độ ngừng sáng tác còn tranh cãi |
+| Trang bài học Sông Lô ghi Văn Cao "chứng kiến từ bờ sông" | Chưa thấy nguồn | Sửa ở đợt 5 |
