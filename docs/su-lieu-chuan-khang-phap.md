@@ -31,3 +31,21 @@ Nguồn: LSVN tập 10.
 | "Hơn là nhịn một tí..." (trang cũ) | Không thấy trong đoạn đã đọc | Bỏ |
 | Tạm ước | LSVN10 chỉ trích Điều 9 và phần mở đầu | Không kể nội dung các điều chưa đọc |
 | Trang Pháp và Tưởng | Nói về hai lực lượng, không phải một người | Không chấm 3 Gốc, 3 Độc |
+
+## Đợt 3: trang Hồ Chí Minh
+
+| Dữ kiện | Nguồn | Ghi chú |
+|---|---|---|
+| 1911 tới Marseille tháng 7, xin học Trường Thuộc địa tháng 9 | Quinn-Judge; bài học nha-nguyen-nguyen-ai-quoc | Năm sinh: chính thức 1890; Quinn-Judge dẫn lời khai của bà Thanh gợi 1892 hoặc 1893. Không đưa lên trang |
+| Yêu sách 1919, Lênin và Tours 1920 | Tập 8, tr. 402-406 | |
+| Hội VNCMTN 1925, Đường Kách mệnh 1927, hợp nhất đầu 1930 | Tập 8 | |
+| Hội nghị 10-1930 phê phán hội nghị hợp nhất | Tập 9, chương về Hội nghị Trung ương 10-1930 | |
+| Bắt ở Hồng Kông 6-6-1931, tự do đầu 1933 | Tập 9 | |
+| Vị trí lung lay ở Liên Xô; vai trò bị phóng đại | Quinn-Judge, phỏng vấn BBC in đầu sách | Là nhận định của tác giả |
+| Về nước 28-1-1941; bị giam 29-8-1942 đến 13-9-1943 | Tập 9, tr. 627, 646 | Tập 9 ghi "qua 30 nhà tù của 13 huyện"; trang chỉ ghi "nhiều" |
+| Thư cứu đói, lời kêu gọi kháng chiến | Tập 10 | |
+| Cải cách ruộng đất, sửa sai, số hộ quy sai, đánh giá của Bộ Chính trị | Tập 12, tr. 38-48 | Câu của Hồ Chí Minh dẫn Toàn tập tập 8, tr. 254. Số hộ lấy từ 2.035 xã, số trâu bò từ 421 xã |
+| Ký sắc lệnh 149-SL (12-4-1953), 197-SL ban bố Luật (19-12-1953) | Tập 11 | |
+| "Không có gì quý hơn độc lập, tự do" 17-7-1966 | Tập 13 | |
+| Câu "ham muốn tột bậc" | nhandan.vn (Hà Đăng, 19-5-2010), dẫn Cứu Quốc 21-1-1946 | Trang cũ ghi nhầm là Di chúc 1969 |
+| Di chúc: hỏa táng, ngày mất, thông báo 151-TB/TW ngày 19-8-1989 | vietnamnet.vn (Trần Đình Huỳnh, 25-8-2014) | Giờ mất lệch: tập 13 ghi 9 giờ 27, bài VietNamNet ghi 9 giờ 47. Trang không ghi giờ |
