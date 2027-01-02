@@ -61,3 +61,16 @@ Nguồn: LSVN tập 10.
 | Văn Cao: sinh, mất, Tiến quân ca, đội vũ trang, hiến tặng 2016, giải thưởng 1996 | nhandan.vn (bài tự kể; special/Van-Cao), daidoanket.vn; tập 9, 10 | Địa chỉ căn gác ghi khác nhau (45 Nguyễn Thượng Hiền, 171 Mongrand) |
 | Văn Cao sau Nhân Văn - Giai Phẩm; bài thơ 2-1956; vụ Đỗ Đức Phin | RFA (2006); vi.wikipedia "Văn Cao" | RFA ghi bị đưa ra khỏi ban chấp hành, Wikipedia ghi được "chấp nhận cho rút". Mức độ ngừng sáng tác còn tranh cãi |
 | Trang bài học Sông Lô ghi Văn Cao "chứng kiến từ bờ sông" | Chưa thấy nguồn | Sửa ở đợt 5 |
+
+## Đợt 5
+
+| Điểm | Nguồn nói gì | Cách xử lý trên trang |
+|------|--------------|------------------------|
+| Thương vong Việt Bắc 1947 | LSVN tập 10: Pháp chết 3.300, bị thương 3.900; Việt Nam hy sinh 200, bị thương và mất tích 168. Shrader (qua Wikipedia tiếng Anh): Pháp chết 242, bị thương 586, mất tích 43; ước tính phương Tây: Việt Minh chết 7.200, bị bắt 1.000. Bách khoa quân sự (qua Wikipedia): Việt Nam chết 260 | Ghi số hai phía; không nêu con số 260 |
+| Ngày kết thúc hành quân Léa | Wikipedia: 8-11; tập 10: lệnh rút 19-11, cả chiến dịch đến 21-12 | Dùng mốc tập 10 |
+| Trận Bông Lau | Tập 10: Tiểu đoàn 249, Trung đoàn 28; 27 xe; 94 Âu–Phi, 55 lính người Việt. Trang cũ ghi Trung đoàn 174, 30 xe, 240 lính | Theo tập 10 |
+| Đại hội thi đua 1952 | Wikipedia, SGGP: đại hội đầu tiên. Tập 11 gọi đại hội 30-4 đến 6-5-1952 là "lần thứ hai" | Không ghi lần thứ mấy |
+| Badôka | Tập 10: xưởng Giang Tiên xuất xưởng 4 khẩu tháng 11-1946. SGGP: chế tạo đầu năm 1947 | Dùng mốc tập 10, coi là thành quả chung |
+| Quê Trần Đại Nghĩa | Các nguồn ghi xã Chánh Hiệp, Chấn Hiệp, Hòa Hiệp | Chỉ ghi huyện Tam Bình |
+| Trận chùa Trầm 3-1947; ông sang Đức 1942 | Chỉ thấy ở Wikipedia tiếng Việt (chuyện sang Đức SGGP cũng nhắc, không ghi năm) | Giữ, ghi nguồn cuối trang |
+
