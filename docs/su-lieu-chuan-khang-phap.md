@@ -74,3 +74,21 @@ Nguồn: LSVN tập 10.
 | Quê Trần Đại Nghĩa | Các nguồn ghi xã Chánh Hiệp, Chấn Hiệp, Hòa Hiệp | Chỉ ghi huyện Tam Bình |
 | Trận chùa Trầm 3-1947; ông sang Đức 1942 | Chỉ thấy ở Wikipedia tiếng Việt (chuyện sang Đức SGGP cũng nhắc, không ghi năm) | Giữ, ghi nguồn cuối trang |
 
+## Đợt 6 — Bảo Đại, Đại đoàn 308, Biên giới 1950
+
+Các điểm nguồn lệch nhau hoặc chưa kiểm được (không đưa khối lệch lên trang).
+
+| Điểm | Các nguồn ghi | Trên trang |
+|---|---|---|
+| Valluy nhận chức | tập 10: 7-1946; Wikipedia tiếng Pháp: 4-1946 rồi 7-1946 | 7-1946 |
+| Valluy rời chức | tập 10: bị triệu hồi; Wikipedia: tự xin thôi (1948) | theo tập 10, ghi rõ nguồn |
+| La Văn Cầu sinh | 1932 (VnExpress, Lưu trữ); 1931 (Wikipedia tiếng Việt) | 1932 |
+| Đơn vị La Văn Cầu | Trung đoàn 174; VnExpress ghi thuộc Đại đoàn 316 | Trung đoàn 174 |
+| Bảy anh hùng 1952 | có nguồn ghi "Anh hùng LLVT"; danh sách có cả anh hùng lao động (chưa kiểm) | "bảy Anh hùng đầu tiên" |
+| Đồn Đu | tập 10: huyện Đồng Hỷ; Wikipedia: huyện Phú Lương | chỉ ghi tỉnh Thái Nguyên |
+| Thương vong Pháp | tập 10: 8.296 bị diệt và bắt; en.wikipedia: 4.800 chết, mất tích | ghi cả hai |
+| Thương vong Việt Nam | báo cáo Việt Minh: 1.000 và 1.550; ước tính phương Tây: 9.000 | ghi cả hai, qua en.wikipedia |
+| Kế hoạch Revers | tập 10 và nguồn Pháp đều ghi đề nghị rút đồn biên giới | đã ghi |
+| Hồ Chí Minh khoác áo cho tù binh | chưa tìm được nguồn | không đưa |
+| Đại đoàn 308 đã đánh trước tháng 10-1950 hay chưa | chưa kiểm | không khẳng định "trận đầu" |
+
