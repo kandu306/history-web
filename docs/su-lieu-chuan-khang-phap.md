@@ -92,3 +92,15 @@ Các điểm nguồn lệch nhau hoặc chưa kiểm được (không đưa kh�
 | Hồ Chí Minh khoác áo cho tù binh | chưa tìm được nguồn | không đưa |
 | Đại đoàn 308 đã đánh trước tháng 10-1950 hay chưa | chưa kiểm | không khẳng định "trận đầu" |
 
+## Đợt 7 — Võ Nguyên Giáp, Trường Chinh, Phạm Văn Đồng
+
+| Điểm | Các nguồn ghi | Trên trang |
+|---|---|---|
+| Số người bị xử tử trong cải cách ruộng đất | tập 12 không nêu; en.wikipedia: 800 – 200.000; Moïse 13.500; Szalontai 1.337; Vũ Tường: có thể trên 13.500 | nêu khoảng và từng tác giả; chưa đọc công trình gốc |
+| Số hộ quy sai | tập 12: 31.844/63.113 hộ (2.035 xã); vi.wikipedia: 123.266/172.008 người (71,66%) | theo tập 12, ghi rõ phạm vi |
+| Hồ Chí Minh khóc ở Quốc hội | vi.wikipedia có ghi, chưa kiểm | không đưa |
+| Trường Chinh sau khi từ chức đứng đầu sửa sai | vi.wikipedia; tập 12 không nêu | ghi rõ nguồn |
+| Công hàm 1958 (Phạm Văn Đồng) | vi.wikipedia có bàn | chủ ý không đưa: thuộc giai đoạn sau, cần trang riêng nếu viết |
+| Nguyễn Thị Minh Khai và gia đình Võ Nguyên Giáp | trang cũ ghi sai | bỏ |
+| Vĩ tuyến 13 | gv (en.wikipedia): Tạ Quang Bửu, 28-6; tập 11: 14 (9-7), 16 (13-7) | nêu 14, 16, 17 theo tập 11 |
+
